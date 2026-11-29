@@ -1458,21 +1458,6 @@
     "created_date": "2026-04-17"
   },
   {
-    "name": "Claude Marketplace Manager",
-    "url": "https://github.com/danielrosehill/Claude-Marketplace-Manager-Plugin",
-    "description": "Run several plugin marketplaces as one estate: one registry, status, alignment audit, GitHub version-drift checks, moving plugins between marketplaces, registering new ones, and dated estate snapshots.",
-    "tags": [
-      "Agent Workspace",
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-11-29",
-    "slug": "claude-marketplace-manager",
-    "created_date": "2026-11-29"
-  },
-  {
     "name": "Claude MCP Guidelines",
     "url": "https://github.com/danielrosehill/Claude-MCP-Guidelines",
     "description": "Home-folder CLAUDE.md snippet giving an agent guidance on which MCP server to reach for.",
@@ -3873,6 +3858,20 @@
     "created_date": "2026-11-17"
   },
   {
+    "name": "Marketplace Estate",
+    "url": "https://github.com/danielrosehill/Marketplace-Estate",
+    "description": "Run several plugin marketplaces as one estate: one registry, status, alignment audit, GitHub version-drift checks, moving plugins between marketplaces, registering new ones, and dated estate snapshots.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-29",
+    "slug": "marketplace-estate",
+    "created_date": "2026-11-29"
+  },
+  {
     "name": "Marketplace Guide",
     "url": "https://github.com/danielrosehill/Claude-Marketplace-Guide-Plugin",
     "description": "Start here: browse these plugins by theme, find one for a task, see what's new. Reads the live manifest.",
@@ -4874,20 +4873,6 @@
     "created_date": "2026-08-19"
   },
   {
-    "name": "Skill Cherry Picker",
-    "url": "https://github.com/danielrosehill/Skill-Cherry-Picker",
-    "description": "Cherry-pick agent skills from other plugins and repos, or gather your own, into your own public or private plugin, with licence checks, attribution and provenance.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-11-29",
-    "slug": "skill-cherry-picker",
-    "created_date": "2026-11-29"
-  },
-  {
     "name": "Skill Creation Research",
     "url": "https://github.com/danielrosehill/Skill-Creation-Research",
     "description": "Research and notes on designing and authoring Claude Code skills.",
@@ -4917,6 +4902,20 @@
     "added_date": "2026-11-13",
     "slug": "skill-genie",
     "created_date": "2026-10-21"
+  },
+  {
+    "name": "Skill Packaging",
+    "url": "https://github.com/danielrosehill/Skill-Packaging",
+    "description": "Skill packaging: gather agent skills from other people's plugins and repos, or your own, into your own public or private plugin, with licence checks, attribution and provenance.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-29",
+    "slug": "skill-packaging",
+    "created_date": "2026-11-29"
   },
   {
     "name": "Skill This",

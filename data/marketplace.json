@@ -5572,15 +5572,15 @@
       ]
     },
     {
-      "name": "skill-cherry-picker",
-      "displayName": "Skill Cherry Picker",
+      "name": "skill-packaging",
+      "displayName": "Skill Packaging",
       "source": {
         "source": "github",
-        "repo": "danielrosehill/Skill-Cherry-Picker"
+        "repo": "danielrosehill/Skill-Packaging"
       },
-      "description": "Cherry-pick agent skills from other plugins and repos, or gather your own, into your own public or private plugin, with licence checks, attribution and provenance.",
+      "description": "Skill packaging: gather agent skills from other people's plugins and repos, or your own, into your own public or private plugin, with licence checks, attribution and provenance.",
       "category": "AI & Context",
-      "version": "1.1.0",
+      "version": "2.0.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5596,15 +5596,15 @@
       ]
     },
     {
-      "name": "claude-marketplace-manager",
-      "displayName": "Claude Marketplace Manager",
+      "name": "marketplace-estate",
+      "displayName": "Marketplace Estate",
       "source": {
         "source": "github",
-        "repo": "danielrosehill/Claude-Marketplace-Manager-Plugin"
+        "repo": "danielrosehill/Marketplace-Estate"
       },
       "description": "Run several plugin marketplaces as one estate: one registry, status, alignment audit, GitHub version-drift checks, moving plugins between marketplaces, registering new ones, and dated estate snapshots.",
       "category": "AI & Context",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",

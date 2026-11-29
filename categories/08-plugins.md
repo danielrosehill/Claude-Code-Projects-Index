@@ -1225,8 +1225,8 @@ Turn a phone into a macropad for host operations with Macro Deck 3: install the 
 
 ## Marketplace
 
-### Claude Marketplace Manager
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Marketplace-Manager-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+### Marketplace Estate
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Marketplace-Estate) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Run several plugin marketplaces as one estate: one registry, status, alignment audit, GitHub version-drift checks, moving plugins between marketplaces, registering new ones, and dated estate snapshots.
 
@@ -1641,17 +1641,17 @@ Seed a machine with Daniel Rosehill's public channels: Claude Code marketplaces,
 
 ## Skills
 
-### Skill Cherry Picker
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Skill-Cherry-Picker) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-Cherry-pick agent skills from other plugins and repos, or gather your own, into your own public or private plugin, with licence checks, attribution and provenance.
-
----
-
 ### Skill Genie
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Skill-Genie) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Proactive skill development inside a live workflow. Ask 'should this become a skill?' before every task: a five-step checklist (repeatable, automatable, already ours, already someone else's, else create and validate it), an order of operations when skill and task are asked for together (task first by default, writing delegated to a subagent), a reindex skill that makes a new skill available at once, a go-out-then-in skill (take private skills public as a generic plugin, then graft your details back as an overlay), plus an installer that puts the heuristic in your user-level CLAUDE.md / AGENTS.md.
+
+---
+
+### Skill Packaging
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Skill-Packaging) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Skill packaging: gather agent skills from other people's plugins and repos, or your own, into your own public or private plugin, with licence checks, attribution and provenance.
 
 ---
 

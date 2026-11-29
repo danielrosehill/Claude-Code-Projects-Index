@@ -1,5 +1,5 @@
 {
-  "last_built": "2026-11-29T14:35:18",
+  "last_built": "2026-11-29T14:44:16",
   "total_repos": 388,
   "total_tags": 22,
   "repo_manifest": {
@@ -101,7 +101,6 @@
     "Claude Israel": "b21f08e356a5cf32cfe306edb6fe1e27",
     "Claude Konsole Launcher": "6b6e993a96be798aa670dc66b3c0d891",
     "Claude Linux Desktop Manager Notes 0426": "3cf2cb93287673d8f27f3ca55eea73f6",
-    "Claude Marketplace Manager": "5d982a965f546968cbce9644bfa68d05",
     "Claude MCP Guidelines": "ba8336f3e31c76f08b26e68789465cc6",
     "Claude MD Chunk": "0fd98cddb2e996ebb054051738eddbc5",
     "Claude MD Experiments": "a01e2875dc92e2dfd3b2bc6a595d271f",
@@ -263,6 +262,7 @@
     "Long Form Content Workspace Template": "c45f52dd5beac972d77abf6f432522e6",
     "Maccabi Online Skills": "cb02af098f5efdbf0f6d471b4962fd9f",
     "Macro Deck": "4a89483cac00001964b74f7630f0e844",
+    "Marketplace Estate": "525eb076d30e56713769f7107e257c96",
     "Marketplace Guide": "ee78ee2f74c3a7581e557102755aed71",
     "Matrix Client": "bfb6d61f6809e1ccfacab33f3c17fc7c",
     "MCPM Claude Code Docs": "fa5fab7f544ebc1eadb07ea4723e0010",
@@ -331,9 +331,9 @@
     "Server Management Plugin": "f1f0f1f09e8834f41cb0a8e80657c04a",
     "Shopping": "ad36f0d01ef979cef2846d5cd2294c8e",
     "Site Skill Builder": "3e2174a83c1a8818efaa688ae19b2136",
-    "Skill Cherry Picker": "0c1caa21d9258dfa29de4b347064a74b",
     "Skill Creation Research": "88f0c50ab8e90e60823d055a1fcf2523",
     "Skill Genie": "9a720cec3f6e60f3b57abe8c52f42895",
+    "Skill Packaging": "7da21bc6eda22858bd85ac9b46b2b90f",
     "Skill This": "a1edf9cda231b9391c1200f441a1965b",
     "Skills Pusher": "0eeaa8252f7bdbb184fbb30bff141fac",
     "Smart Home": "ec370eebfe2043dd5a25133b334a01cf",
@@ -393,80 +393,6 @@
     "Zigbee Home Maintenance": "ba03f10b0b08bea540fa518f15073dc5"
   },
   "history": [
-    {
-      "date": "2026-08-20T00:36:34",
-      "changes": [
-        {
-          "type": "added",
-          "repos": [
-            "Amazon",
-            "Book Writing",
-            "Breakout Claude",
-            "Claude Sops",
-            "Kdp Publishing",
-            "Obd Diagnostics",
-            "Personal Context",
-            "Procurement Tools",
-            "Site Skill Builder",
-            "Travel Packing"
-          ]
-        },
-        {
-          "type": "removed",
-          "repos": [
-            "Purchasing"
-          ]
-        },
-        {
-          "type": "modified",
-          "repos": [
-            "AI Attribution",
-            "AI Engineering",
-            "Audio Production",
-            "Budgeting",
-            "Career",
-            "Claude Pa",
-            "Claude Transcription",
-            "Contact Support",
-            "Content Writing",
-            "Daniel Rosehill",
-            "Debugging",
-            "Desktop Manager",
-            "Dev Tools",
-            "Filesystem Organiser",
-            "Freight Vol Calculator",
-            "HP5200 Printer",
-            "Ideation Planning",
-            "Image Production",
-            "Israel Opening Hours",
-            "Knowledge Documentation",
-            "Label Printer",
-            "Legal Investigative",
-            "Media Library",
-            "Netek Disconnect",
-            "PR & Media Work",
-            "Personal Planning",
-            "Research Space",
-            "Resource List Builder",
-            "Rtl Email",
-            "Security Checkup",
-            "Shopping",
-            "Smart Home",
-            "Spamhole",
-            "Spec Led Certification",
-            "Stack Evaluator",
-            "Style Switcher",
-            "Sysadmin Homelab",
-            "System Recovery Mode",
-            "Technical Docs",
-            "Therapy Tracking",
-            "Video Editing",
-            "Workspace Foundational"
-          ]
-        }
-      ],
-      "total_repos": 241
-    },
     {
       "date": "2026-10-08T11:43:14",
       "changes": [
@@ -1706,6 +1632,26 @@
             "Oleh Kit",
             "Text Transformations",
             "Transcription Pipeline"
+          ]
+        }
+      ],
+      "total_repos": 388
+    },
+    {
+      "date": "2026-11-29T14:44:16",
+      "changes": [
+        {
+          "type": "added",
+          "repos": [
+            "Marketplace Estate",
+            "Skill Packaging"
+          ]
+        },
+        {
+          "type": "removed",
+          "repos": [
+            "Claude Marketplace Manager",
+            "Skill Cherry Picker"
           ]
         }
       ],
