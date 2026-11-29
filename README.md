@@ -1101,7 +1101,7 @@ PR and media monitoring — scan coverage, summarize press, draft responses, com
 ### Transcription Pipeline
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Transcription-Pipeline) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe (OpenRouter/Gemini Flash, AssemblyAI, Gemini, local Whisper/Parakeet), clean, label speakers, reshape (spec, minutes, to-do, blog, 206 bundled text-transformation prompts), Typst PDF, save. Batch mode runs several files concurrently. Preferences in a plain file.
+Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe (OpenRouter/Gemini Flash, AssemblyAI, Gemini, local Whisper/Parakeet), clean, label speakers, reshape (spec, minutes, to-do, blog, 206 prompts via text-transformations), Typst PDF, save. Batch mode runs several files concurrently. Preferences in a plain file.
 
 ---
 
@@ -1649,6 +1649,15 @@ Plan small custom models and fine-tunes, then save training recipes privately an
 
 ---
 
+## Flowchart
+
+### Decision Flowcharts
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Decision-Flowcharts) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Decision flowcharts from protocols: one YAML spec to themed Typst PDF, SVG, Mermaid and interactive step-through HTML for websites.
+
+---
+
 ## Forecasting
 
 ### Geopol Sim
@@ -1961,6 +1970,13 @@ Maccabi Online (Israel health fund) portal: meds, appointments, doctor messages,
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/netek-disconnect-plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Cancel Israeli service subscriptions (ניתוק) through netek.co.il — mobile, internet, landline, TV, international calling, water bars, newspapers and credit cards across 55 providers. Resolves the provider and exact Hebrew service string, validates the Israeli ID checksum and address, shows the exact request before sending, and submits only on explicit confirmation. Falls back to filling the form in Chrome when the API changes. Uses Netek's own private, undocumented backend — not a published API.
+
+---
+
+### Oleh Kit
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Oleh-Kit) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Hebrew bureaucracy for olim: official Hebrew PDFs (pension, tax, bank, Bituach Leumi) to English PDFs saved beside the original, Kol Zchut rights explained in English, verified olim resources, and setup for the Israeli skills that matter after aliyah.
 
 ---
 
@@ -2529,7 +2545,7 @@ Turn a workflow into a reusable skill, or improve an existing one with what you 
 ### Sop Writer
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-SOP-Writer-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Project-scoped authoring tools for Standard Operating Procedures and decision flowcharts. Scaffold from templates, embed Mermaid/D2 diagrams, compile to printable PDFs via Typst, and assemble multi-document binders with TOC and page numbers.
+SOP documents in Typst: scaffold Standard Operating Procedures, compile to printable PDFs, assemble binders with TOC; flowcharts via decision-flowcharts.
 
 ---
 
@@ -2593,6 +2609,13 @@ Generate taxonomy and lookup tables (countries, currencies, languages, US states
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Novelty-Text-Editor-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Rewrite text in deliberately ridiculous styles — Shakespearean, medieval, archaic, chaos-case, over-salesy, platitude-stuffed, pseudobot, plus length transforms (elongate / truncate). Nine no-config skills for stylistic mischief.
+
+---
+
+### Text Transformations
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Text-Transformations) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+206 text-transformation prompts: dictation or any text to email, minutes, SOP, cover letter, JSON/CSV/YAML/.ics, tone shifts, Hebrew, novelty styles. Search an index, apply one prompt.
 
 ---
 

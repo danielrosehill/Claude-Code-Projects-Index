@@ -2158,6 +2158,20 @@
     "created_date": "2026-04-28"
   },
   {
+    "name": "Decision Flowcharts",
+    "url": "https://github.com/danielrosehill/Decision-Flowcharts",
+    "description": "Decision flowcharts from protocols: one YAML spec to themed Typst PDF, SVG, Mermaid and interactive step-through HTML for websites.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-29",
+    "slug": "decision-flowcharts",
+    "created_date": "2026-11-29"
+  },
+  {
     "name": "Declaude",
     "url": "https://github.com/danielrosehill/Declaude",
     "description": "Personalized text rewriting rules that consolidate into a slash command for refining AI-generated documentation.",
@@ -4219,6 +4233,20 @@
     "created_date": "2026-08-12"
   },
   {
+    "name": "Oleh Kit",
+    "url": "https://github.com/danielrosehill/Oleh-Kit",
+    "description": "Hebrew bureaucracy for olim: official Hebrew PDFs (pension, tax, bank, Bituach Leumi) to English PDFs saved beside the original, Kol Zchut rights explained in English, verified olim resources, and setup for the Israeli skills that matter after aliyah.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-29",
+    "slug": "oleh-kit",
+    "created_date": "2026-11-29"
+  },
+  {
     "name": "OpenRouter Batch Notes",
     "url": "https://github.com/danielrosehill/OpenRouter-Batch-Notes",
     "description": "Agent-written research notebook on batch inference via OpenRouter: Batch API mechanics, batch versus sync pricing and known traps.",
@@ -4906,7 +4934,7 @@
   {
     "name": "Sop Writer",
     "url": "https://github.com/danielrosehill/Claude-SOP-Writer-Plugin",
-    "description": "Project-scoped authoring tools for Standard Operating Procedures and decision flowcharts. Scaffold from templates, embed Mermaid/D2 diagrams, compile to printable PDFs via Typst, and assemble multi-document binders with TOC and page numbers.",
+    "description": "SOP documents in Typst: scaffold Standard Operating Procedures, compile to printable PDFs, assemble binders with TOC; flowcharts via decision-flowcharts.",
     "tags": [
       "Plugin"
     ],
@@ -5276,6 +5304,20 @@
     "created_date": "2026-05-03"
   },
   {
+    "name": "Text Transformations",
+    "url": "https://github.com/danielrosehill/Text-Transformations",
+    "description": "206 text-transformation prompts: dictation or any text to email, minutes, SOP, cover letter, JSON/CSV/YAML/.ics, tone shifts, Hebrew, novelty styles. Search an index, apply one prompt.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-29",
+    "slug": "text-transformations",
+    "created_date": "2026-11-29"
+  },
+  {
     "name": "The User Voice Types",
     "url": "https://github.com/danielrosehill/The-User-Voice-Types",
     "description": "CLAUDE.md snippets and slash commands telling Claude to silently infer around transcription errors from voice typing and stray keystrokes from one-handed or distracted typing.",
@@ -5339,7 +5381,7 @@
   {
     "name": "Transcription Pipeline",
     "url": "https://github.com/danielrosehill/Transcription-Pipeline",
-    "description": "Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe (OpenRouter/Gemini Flash, AssemblyAI, Gemini, local Whisper/Parakeet), clean, label speakers, reshape (spec, minutes, to-do, blog, 206 bundled text-transformation prompts), Typst PDF, save. Batch mode runs several files concurrently. Preferences in a plain file.",
+    "description": "Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe (OpenRouter/Gemini Flash, AssemblyAI, Gemini, local Whisper/Parakeet), clean, label speakers, reshape (spec, minutes, to-do, blog, 206 prompts via text-transformations), Typst PDF, save. Batch mode runs several files concurrently. Preferences in a plain file.",
     "tags": [
       "Documentation",
       "Plugin"
