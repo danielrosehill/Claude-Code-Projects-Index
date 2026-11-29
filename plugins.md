@@ -191,7 +191,7 @@ PR and media monitoring — scan coverage, summarize press, draft responses, com
 ### Transcription Pipeline
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Transcription-Pipeline) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe (OpenRouter/Gemini Flash, AssemblyAI, Gemini, local Whisper/Parakeet), clean, label speakers, reshape (spec, minutes, to-do, blog, 206 prompts via text-transformations), Typst PDF, save. Batch mode runs several files concurrently. Preferences in a plain file.
+Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe (OpenRouter/Gemini Flash, AssemblyAI, Gemini, local Whisper/Parakeet), clean, label speakers, reshape (spec, minutes, to-do, blog, 275 prompts via text-transformations), Typst PDF, save. Batch mode runs several files concurrently. Preferences in a plain file.
 
 ---
 
@@ -623,6 +623,15 @@ Request your data exports from SaaS providers (ChatGPT, Reddit, X, Facebook, Lin
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Browser-Data-Capture-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Streamline programmatic data ingestion against sites and apps that don't ship a documented API — capture network traffic (HAR, mitmproxy, or live tab via claude-in-chrome), map endpoints, infer schemas, and produce a draft OpenAPI spec you can build a stable client against. Ships skills for per-domain map documents, version-controlled storage in a private GitHub repo, and good-faith vulnerability disclosure if a finding turns up incidentally. White-hat use only.
+
+---
+
+## Data Transformation
+
+### Data Transformations
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Data-Transformations) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+30 data-transformation prompts (CSV/JSON/SQL conversion, analysis, extraction, schema design, visualisation) applied to any data or file.
 
 ---
 
@@ -1066,7 +1075,7 @@ Cancel Israeli service subscriptions (ניתוק) through netek.co.il — mobile
 ### Oleh Kit
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Oleh-Kit) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Hebrew bureaucracy for olim: official Hebrew PDFs (pension, tax, bank, Bituach Leumi) to English PDFs saved beside the original, Kol Zchut rights explained in English, verified olim resources, and setup for the Israeli skills that matter after aliyah.
+Hebrew bureaucracy for olim: official Hebrew PDFs (pension, tax, bank, Bituach Leumi) to English PDFs saved beside the original, Kol Zchut rights explained in English, verified olim resources, a guide to Israeli plugins (Green Invoice first), handy Hebrew AI bookmarks, and setup for the Israeli skills that matter after aliyah.
 
 ---
 
@@ -1213,6 +1222,15 @@ Scaffold new LLM Council projects from existing templates (Template, Grounded, D
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Macro-Deck-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Turn a phone into a macropad for host operations with Macro Deck 3: install the host, connect its MCP server, build decks from a spec, and keep decks in a private git repo.
+
+---
+
+## Marketplace
+
+### Claude Marketplace Manager
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Marketplace-Manager-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Run several plugin marketplaces as one estate: one registry, status, alignment audit, GitHub version-drift checks, moving plugins between marketplaces, registering new ones, and dated estate snapshots.
 
 ---
 
@@ -1542,6 +1560,15 @@ Capture mid-task ideas, bugs and asks into sprints, keep going. Triages each ite
 
 ---
 
+## Prompt Engineering
+
+### Prompt Engineering Library
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Prompt-Engineering-Library) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+71 prompt-engineering system prompts (generate, edit, analyse, format) and 10 snippets, with skills to improve and assemble prompts.
+
+---
+
 ## Proxmox
 
 ### Proxmox Mgmt
@@ -1616,6 +1643,13 @@ Seed a machine with Daniel Rosehill's public channels: Claude Code marketplaces,
 
 ## Skills
 
+### Skill Cherry Picker
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Skill-Cherry-Picker) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Cherry-pick agent skills from other plugins and repos, or gather your own, into your own public or private plugin, with licence checks, attribution and provenance.
+
+---
+
 ### Skill Genie
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Skill-Genie) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
@@ -1627,6 +1661,13 @@ Proactive skill development inside a live workflow. Ask 'should this become a sk
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Skill-This) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Turn a workflow into a reusable skill, or improve an existing one with what you just learned, and publish it.
+
+---
+
+### Skills Pusher
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Skills-Pusher) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Brainstorm new agent skills and plugins: complementary skills for your plugins, skills mined from your chat history, persona/place ideas, wild ideas and MCP combos.
 
 ---
 
@@ -1705,7 +1746,7 @@ Rewrite text in deliberately ridiculous styles — Shakespearean, medieval, arch
 ### Text Transformations
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Text-Transformations) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-206 text-transformation prompts: dictation or any text to email, minutes, SOP, cover letter, JSON/CSV/YAML/.ics, tone shifts, Hebrew, novelty styles. Search an index, apply one prompt.
+275 text-transformation prompts in 15 categories: dictation or any text to email, minutes, SOP, JSON/CSV/.ics, tone shifts, extraction, Hebrew, novelty. Search an index, apply one prompt.
 
 ---
 

@@ -1458,6 +1458,21 @@
     "created_date": "2026-04-17"
   },
   {
+    "name": "Claude Marketplace Manager",
+    "url": "https://github.com/danielrosehill/Claude-Marketplace-Manager-Plugin",
+    "description": "Run several plugin marketplaces as one estate: one registry, status, alignment audit, GitHub version-drift checks, moving plugins between marketplaces, registering new ones, and dated estate snapshots.",
+    "tags": [
+      "Agent Workspace",
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-29",
+    "slug": "claude-marketplace-manager",
+    "created_date": "2026-11-29"
+  },
+  {
     "name": "Claude MCP Guidelines",
     "url": "https://github.com/danielrosehill/Claude-MCP-Guidelines",
     "description": "Home-folder CLAUDE.md snippet giving an agent guidance on which MCP server to reach for.",
@@ -2098,6 +2113,20 @@
     "added_date": "2026-04-27",
     "slug": "data-annotation",
     "created_date": "2026-04-27"
+  },
+  {
+    "name": "Data Transformations",
+    "url": "https://github.com/danielrosehill/Data-Transformations",
+    "description": "30 data-transformation prompts (CSV/JSON/SQL conversion, analysis, extraction, schema design, visualisation) applied to any data or file.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-29",
+    "slug": "data-transformations",
+    "created_date": "2026-11-29"
   },
   {
     "name": "Data Visualisation And Publishing",
@@ -4235,9 +4264,11 @@
   {
     "name": "Oleh Kit",
     "url": "https://github.com/danielrosehill/Oleh-Kit",
-    "description": "Hebrew bureaucracy for olim: official Hebrew PDFs (pension, tax, bank, Bituach Leumi) to English PDFs saved beside the original, Kol Zchut rights explained in English, verified olim resources, and setup for the Israeli skills that matter after aliyah.",
+    "description": "Hebrew bureaucracy for olim: official Hebrew PDFs (pension, tax, bank, Bituach Leumi) to English PDFs saved beside the original, Kol Zchut rights explained in English, verified olim resources, a guide to Israeli plugins (Green Invoice first), handy Hebrew AI bookmarks, and setup for the Israeli skills that matter after aliyah.",
     "tags": [
-      "Plugin"
+      "Documentation",
+      "Plugin",
+      "Tool"
     ],
     "category": "Plugins",
     "category_slug": "plugins",
@@ -4483,6 +4514,20 @@
     "added_date": "2026-04-27",
     "slug": "programmatic-doc-generation",
     "created_date": "2026-04-27"
+  },
+  {
+    "name": "Prompt Engineering Library",
+    "url": "https://github.com/danielrosehill/Prompt-Engineering-Library",
+    "description": "71 prompt-engineering system prompts (generate, edit, analyse, format) and 10 snippets, with skills to improve and assemble prompts.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-29",
+    "slug": "prompt-engineering-library",
+    "created_date": "2026-11-29"
   },
   {
     "name": "Proxmox Mgmt",
@@ -4829,6 +4874,20 @@
     "created_date": "2026-08-19"
   },
   {
+    "name": "Skill Cherry Picker",
+    "url": "https://github.com/danielrosehill/Skill-Cherry-Picker",
+    "description": "Cherry-pick agent skills from other plugins and repos, or gather your own, into your own public or private plugin, with licence checks, attribution and provenance.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-29",
+    "slug": "skill-cherry-picker",
+    "created_date": "2026-11-29"
+  },
+  {
     "name": "Skill Creation Research",
     "url": "https://github.com/danielrosehill/Skill-Creation-Research",
     "description": "Research and notes on designing and authoring Claude Code skills.",
@@ -4873,6 +4932,20 @@
     "added_date": "2026-11-05",
     "slug": "skill-this",
     "created_date": "2026-11-05"
+  },
+  {
+    "name": "Skills Pusher",
+    "url": "https://github.com/danielrosehill/Skills-Pusher",
+    "description": "Brainstorm new agent skills and plugins: complementary skills for your plugins, skills mined from your chat history, persona/place ideas, wild ideas and MCP combos.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-29",
+    "slug": "skills-pusher",
+    "created_date": "2026-11-29"
   },
   {
     "name": "Smart Home",
@@ -5306,7 +5379,7 @@
   {
     "name": "Text Transformations",
     "url": "https://github.com/danielrosehill/Text-Transformations",
-    "description": "206 text-transformation prompts: dictation or any text to email, minutes, SOP, cover letter, JSON/CSV/YAML/.ics, tone shifts, Hebrew, novelty styles. Search an index, apply one prompt.",
+    "description": "275 text-transformation prompts in 15 categories: dictation or any text to email, minutes, SOP, JSON/CSV/.ics, tone shifts, extraction, Hebrew, novelty. Search an index, apply one prompt.",
     "tags": [
       "Plugin"
     ],
@@ -5381,7 +5454,7 @@
   {
     "name": "Transcription Pipeline",
     "url": "https://github.com/danielrosehill/Transcription-Pipeline",
-    "description": "Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe (OpenRouter/Gemini Flash, AssemblyAI, Gemini, local Whisper/Parakeet), clean, label speakers, reshape (spec, minutes, to-do, blog, 206 prompts via text-transformations), Typst PDF, save. Batch mode runs several files concurrently. Preferences in a plain file.",
+    "description": "Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe (OpenRouter/Gemini Flash, AssemblyAI, Gemini, local Whisper/Parakeet), clean, label speakers, reshape (spec, minutes, to-do, blog, 275 prompts via text-transformations), Typst PDF, save. Batch mode runs several files concurrently. Preferences in a plain file.",
     "tags": [
       "Documentation",
       "Plugin"

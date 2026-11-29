@@ -132,7 +132,7 @@
       },
       "description": "Prompt engineering \u2014 craft, eval, catalog, version, search prompts, with library/factory variants.",
       "category": "AI & Context",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -646,9 +646,9 @@
         "source": "github",
         "repo": "danielrosehill/Transcription-Pipeline"
       },
-      "description": "Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe (OpenRouter/Gemini Flash, AssemblyAI, Gemini, local Whisper/Parakeet), clean, label speakers, reshape (spec, minutes, to-do, blog, 206 prompts via text-transformations), Typst PDF, save. Batch mode runs several files concurrently. Preferences in a plain file.",
+      "description": "Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe (OpenRouter/Gemini Flash, AssemblyAI, Gemini, local Whisper/Parakeet), clean, label speakers, reshape (spec, minutes, to-do, blog, 275 prompts via text-transformations), Typst PDF, save. Batch mode runs several files concurrently. Preferences in a plain file.",
       "category": "Media Editing",
-      "version": "3.4.0",
+      "version": "3.4.1",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -673,9 +673,9 @@
         "source": "github",
         "repo": "danielrosehill/Text-Transformations"
       },
-      "description": "206 text-transformation prompts: dictation or any text to email, minutes, SOP, cover letter, JSON/CSV/YAML/.ics, tone shifts, Hebrew, novelty styles. Search an index, apply one prompt.",
+      "description": "275 text-transformation prompts in 15 categories: dictation or any text to email, minutes, SOP, JSON/CSV/.ics, tone shifts, extraction, Hebrew, novelty. Search an index, apply one prompt.",
       "category": "Documentation & Writing",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -2551,7 +2551,7 @@
       },
       "description": "Rewrite text in deliberately ridiculous styles \u2014 Shakespearean, medieval, archaic, chaos-case, over-salesy, platitude-stuffed, pseudobot, plus length transforms (elongate / truncate). Nine no-config skills for stylistic mischief.",
       "category": "Documentation & Writing",
-      "version": "1.0.0",
+      "version": "1.1.1",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -4673,7 +4673,7 @@
       },
       "description": "The Public Plugin, Private Overlay standard for agent plugins, aligned with Anthropic's plugin and skill guidance: one public generic plugin, the user's own content in a consistent overlay folder outside ~/.claude, caches in CLAUDE_PLUGIN_DATA, secrets in sensitive userConfig. audit-plugins audits a publisher's marketplaces and plugins against it (leaks of personal particulars or secrets, storage rules, overlay conformance, skill limits, version drift) and brings them into line in approved batches. check-guidance re-reads the Anthropic docs the standard quotes and proposes updates when they change.",
       "category": "Repo Scaffolding & Retrofitting",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5528,9 +5528,9 @@
         "source": "github",
         "repo": "danielrosehill/Oleh-Kit"
       },
-      "description": "Hebrew bureaucracy for olim: official Hebrew PDFs (pension, tax, bank, Bituach Leumi) to English PDFs saved beside the original, Kol Zchut rights explained in English, verified olim resources, and setup for the Israeli skills that matter after aliyah.",
+      "description": "Hebrew bureaucracy for olim: official Hebrew PDFs (pension, tax, bank, Bituach Leumi) to English PDFs saved beside the original, Kol Zchut rights explained in English, verified olim resources, a guide to Israeli plugins (Green Invoice first), handy Hebrew AI bookmarks, and setup for the Israeli skills that matter after aliyah.",
       "category": "Regional",
-      "version": "1.1.0",
+      "version": "1.3.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5545,6 +5545,128 @@
         "translation",
         "bureaucracy",
         "kol-zchut"
+      ]
+    },
+    {
+      "name": "skills-pusher",
+      "displayName": "Skills Pusher",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Skills-Pusher"
+      },
+      "description": "Brainstorm new agent skills and plugins: complementary skills for your plugins, skills mined from your chat history, persona/place ideas, wild ideas and MCP combos.",
+      "category": "AI & Context",
+      "version": "1.1.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "skills",
+        "plugins",
+        "brainstorming",
+        "ideation",
+        "chat-history"
+      ]
+    },
+    {
+      "name": "skill-cherry-picker",
+      "displayName": "Skill Cherry Picker",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Skill-Cherry-Picker"
+      },
+      "description": "Cherry-pick agent skills from other plugins and repos, or gather your own, into your own public or private plugin, with licence checks, attribution and provenance.",
+      "category": "AI & Context",
+      "version": "1.1.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "skills",
+        "plugins",
+        "vendoring",
+        "licensing",
+        "attribution"
+      ]
+    },
+    {
+      "name": "claude-marketplace-manager",
+      "displayName": "Claude Marketplace Manager",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Claude-Marketplace-Manager-Plugin"
+      },
+      "description": "Run several plugin marketplaces as one estate: one registry, status, alignment audit, GitHub version-drift checks, moving plugins between marketplaces, registering new ones, and dated estate snapshots.",
+      "category": "AI & Context",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "marketplace",
+        "plugin-management",
+        "audit",
+        "version-drift"
+      ]
+    },
+    {
+      "name": "data-transformations",
+      "displayName": "Data Transformations",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Data-Transformations"
+      },
+      "description": "30 data-transformation prompts (CSV/JSON/SQL conversion, analysis, extraction, schema design, visualisation) applied to any data or file.",
+      "category": "Data & Datasets",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "data-transformation",
+        "prompts",
+        "csv",
+        "json",
+        "sql",
+        "data-extraction",
+        "schema"
+      ]
+    },
+    {
+      "name": "prompt-engineering-library",
+      "displayName": "Prompt Engineering Library",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Prompt-Engineering-Library"
+      },
+      "description": "71 prompt-engineering system prompts (generate, edit, analyse, format) and 10 snippets, with skills to improve and assemble prompts.",
+      "category": "AI & Context",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "prompt-engineering",
+        "system-prompts",
+        "prompt-library",
+        "prompt-snippets",
+        "meta-prompts",
+        "llm"
       ]
     }
   ]

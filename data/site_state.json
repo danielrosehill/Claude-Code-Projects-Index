@@ -1,6 +1,6 @@
 {
-  "last_built": "2026-11-29T14:09:54",
-  "total_repos": 383,
+  "last_built": "2026-11-29T14:35:18",
+  "total_repos": 388,
   "total_tags": 22,
   "repo_manifest": {
     "Adb Ops": "eac6b257680fdf22edc3aab5756d5735",
@@ -101,6 +101,7 @@
     "Claude Israel": "b21f08e356a5cf32cfe306edb6fe1e27",
     "Claude Konsole Launcher": "6b6e993a96be798aa670dc66b3c0d891",
     "Claude Linux Desktop Manager Notes 0426": "3cf2cb93287673d8f27f3ca55eea73f6",
+    "Claude Marketplace Manager": "5d982a965f546968cbce9644bfa68d05",
     "Claude MCP Guidelines": "ba8336f3e31c76f08b26e68789465cc6",
     "Claude MD Chunk": "0fd98cddb2e996ebb054051738eddbc5",
     "Claude MD Experiments": "a01e2875dc92e2dfd3b2bc6a595d271f",
@@ -144,6 +145,7 @@
     "Daniel Rosehill": "0c766ca41941ad8745889686e07a1835",
     "Data Analyst": "14abaa41fb1aab6cceba71b0e93d5b9c",
     "Data Annotation": "b1f6a7c3934b13212219a548c85afd5a",
+    "Data Transformations": "ca2d1dc831ca38c33a4ce7de7b2eb3c9",
     "Data Visualisation And Publishing": "df8495ad6f5f3ae65685ba67aa574826",
     "Data Wrangler": "6adc5a7c8d88b06511d4c43a8d99cacd",
     "Debugging": "e7e1b5067a5cd1a87b08bb4f65c473da",
@@ -288,7 +290,7 @@
     "Obfuscation Tools": "0a137613124d285423b3860b2747a56c",
     "Obs Mgmt": "4a768b4522c004decc8285c91365c485",
     "Obsidian Research Vault Template": "d5a19744fe579b919417bf2c03155cda",
-    "Oleh Kit": "1938cfde6632d376ae4b6df951483435",
+    "Oleh Kit": "23bbaea1768454ee7b3992b0cfade225",
     "OpenRouter Batch Notes": "2105af9b75148c33940ee81c26e4f67c",
     "Opnsense Mgmt": "89c7b8fbf6e6ff6dd6cfe2ea4a45aa11",
     "Ops Notebook Template": "acec08db1f07a3f2389eefd8fb07fb24",
@@ -305,6 +307,7 @@
     "Private And Public Claude MD": "9ce45ac8195ae67866f3328dcbcc0797",
     "Procurement Tools": "ee6d5b844c3dcb870b4a5964d27c73cc",
     "Programmatic Doc Generation": "213cb643413b00dc56f68d2af85f0a3e",
+    "Prompt Engineering Library": "6ee892fe839350687bdf4ac1d15e9d13",
     "Proxmox Mgmt": "8352d6cf5ebe933848c0d9e107058874",
     "Pseudospam Filter": "7ef17e205ea12c83e0dd7f4f41e8d666",
     "Public Plugin Private Overlay": "d4c65a1c9b6bc90e3a6b1c5cb718de42",
@@ -328,9 +331,11 @@
     "Server Management Plugin": "f1f0f1f09e8834f41cb0a8e80657c04a",
     "Shopping": "ad36f0d01ef979cef2846d5cd2294c8e",
     "Site Skill Builder": "3e2174a83c1a8818efaa688ae19b2136",
+    "Skill Cherry Picker": "0c1caa21d9258dfa29de4b347064a74b",
     "Skill Creation Research": "88f0c50ab8e90e60823d055a1fcf2523",
     "Skill Genie": "9a720cec3f6e60f3b57abe8c52f42895",
     "Skill This": "a1edf9cda231b9391c1200f441a1965b",
+    "Skills Pusher": "0eeaa8252f7bdbb184fbb30bff141fac",
     "Smart Home": "ec370eebfe2043dd5a25133b334a01cf",
     "Smithery Claude Code MCP Jumpstarter": "01f067df002274e3998e42b9d019b8f5",
     "Snap It": "8870924ec11cff9758a741ae306599c0",
@@ -360,12 +365,12 @@
     "Test Project Ideator": "dc073bb52b5224043f0d1895151a92f2",
     "Text Corpus Analysis": "58308cb1cded69bccdb3356173af9693",
     "Text To Speech Toolkit": "6b61fd420e803d9f0b782af5d12a29a5",
-    "Text Transformations": "f99ef26a9a6e2b3e06819cc09ac075d8",
+    "Text Transformations": "e06deb0250676e5287783e9480812e62",
     "The User Voice Types": "eaea4f805e8773944cb9e351263b44b6",
     "Therapy Tracking": "6f1c5276dc6adec577b8cb2b25894717",
     "Timemark": "78b7750184830d33b851a392d3339dae",
     "Tooling": "c02af55bd8d666253b178673631c5448",
-    "Transcription Pipeline": "d5099352602816376b1c413f50b578d7",
+    "Transcription Pipeline": "7a91e4d5750ab007ca55bffe3db55b65",
     "Travel Packing": "cc8d06af178d31ad9565332773198ede",
     "Tts Tools": "ff7b52c3e54ba6e8ec92b81fa55f183c",
     "Typst Document Generator": "27140972f6bef7e57ccf498058f77e07",
@@ -388,18 +393,6 @@
     "Zigbee Home Maintenance": "ba03f10b0b08bea540fa518f15073dc5"
   },
   "history": [
-    {
-      "date": "2026-08-12T20:37:26",
-      "changes": [
-        {
-          "type": "added",
-          "repos": [
-            "Claude Tooling Prior Art"
-          ]
-        }
-      ],
-      "total_repos": 232
-    },
     {
       "date": "2026-08-20T00:36:34",
       "changes": [
@@ -1693,6 +1686,30 @@
         }
       ],
       "total_repos": 383
+    },
+    {
+      "date": "2026-11-29T14:35:18",
+      "changes": [
+        {
+          "type": "added",
+          "repos": [
+            "Claude Marketplace Manager",
+            "Data Transformations",
+            "Prompt Engineering Library",
+            "Skill Cherry Picker",
+            "Skills Pusher"
+          ]
+        },
+        {
+          "type": "modified",
+          "repos": [
+            "Oleh Kit",
+            "Text Transformations",
+            "Transcription Pipeline"
+          ]
+        }
+      ],
+      "total_repos": 388
     }
   ]
 }
