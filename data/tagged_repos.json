@@ -341,6 +341,21 @@
     "created_date": "2026-04-30"
   },
   {
+    "name": "AI Studio Builder",
+    "url": "https://github.com/danielrosehill/Google-AI-Studio-Builder-Claude-Plugin",
+    "description": "Google AI Studio Build apps: write the spec prompt, create and iterate the app in a signed-in browser, verify the preview, export the code (ZIP or GitHub sync) and publish to Cloud Run. Includes a Gemini Live camera + voice prompt block. Browser automation (no Build API); the mechanics doc is dated so drift is easy to fix.",
+    "tags": [
+      "Automation",
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-29",
+    "slug": "ai-studio-builder",
+    "created_date": "2026-11-29"
+  },
+  {
     "name": "AI Tools Plugin",
     "url": "https://github.com/danielrosehill/ai-tools-plugin",
     "description": "Early standalone Claude Code plugin with slash commands for AI tool management and MCP server configuration.",
@@ -701,9 +716,9 @@
     "created_date": "2026-11-18"
   },
   {
-    "name": "Brainstorm Solutions",
-    "url": "https://github.com/danielrosehill/brainstorm-solutions-plugin",
-    "description": "When you hit a wall, spin up a research workspace to brainstorm solutions \u2014 captures the blocker, what you tried, and kicks off deep research",
+    "name": "Brainstorm",
+    "url": "https://github.com/danielrosehill/Brainstorm",
+    "description": "Brainstorm N ideas grounded in your context, then tick which to pursue: general, tools/plugins, career (companies, roles, transitions) and blockers (brainstorm-solutions: get past a wall, seed a research workspace).",
     "tags": [
       "Agent Workspace",
       "Plugin",
@@ -712,9 +727,9 @@
     "category": "Plugins",
     "category_slug": "plugins",
     "category_group": "Technical",
-    "added_date": "2026-04-16",
-    "slug": "brainstorm-solutions",
-    "created_date": "2026-04-10"
+    "added_date": "2026-11-29",
+    "slug": "brainstorm",
+    "created_date": "2026-11-29"
   },
   {
     "name": "Browser Data Capture",
@@ -2575,6 +2590,21 @@
     "created_date": "2026-07-30"
   },
   {
+    "name": "Gemini Skill Builder",
+    "url": "https://github.com/danielrosehill/Gemini-App-Skills-Claude-Plugin",
+    "description": "Gemini app skills: create, update, list, inspect and delete them by driving gemini.google.com/customize/skills in a browser (Google has no API for them). Uploads a SKILL.md folder or converts a Claude Code skill (flat files; PDF, CSV, PY, TXT, MD, images), and migrates a Gem to a skill. Browser automation: expect breakage when the UI changes; the mechanics doc is dated so drift is easy to fix.",
+    "tags": [
+      "Automation",
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-29",
+    "slug": "gemini-skill-builder",
+    "created_date": "2026-11-29"
+  },
+  {
     "name": "General Dev Plugin",
     "url": "https://github.com/danielrosehill/general-dev-plugin",
     "description": "Early standalone Claude Code plugin with slash commands and agents for code generation, refactoring and general development.",
@@ -2691,6 +2721,21 @@
     "added_date": "2026-10-19",
     "slug": "github-index-maintainer",
     "created_date": "2026-03-27"
+  },
+  {
+    "name": "Github Ops",
+    "url": "https://github.com/danielrosehill/GitHub-Ops-Plugin",
+    "description": "GitHub master repos, bulk ops and safe repo primitives: master repos with app/site repos as submodules (new or consolidated), plugin + companion workspace and template repos, bulk topics/visibility/archive/rename, bulk pull/push, exists/list/create/delete.",
+    "tags": [
+      "Agent Workspace",
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-29",
+    "slug": "github-ops",
+    "created_date": "2026-11-29"
   },
   {
     "name": "Github Repo Org Question",
@@ -3720,7 +3765,7 @@
   {
     "name": "Long Form Content",
     "url": "https://github.com/danielrosehill/Long-Form-Content-Plugin",
-    "description": "Produce books, long-form research reports, screenplays and audiobooks with teams of subagents. One pipeline (definition, planning, parallel unit drafting, review), then a production stage per type: print handoff, PDF, Fountain, or spoken script + per-chapter TTS + chaptered m4b. Consistency is carried by a style guide, per-unit briefs and a continuity ledger, and a seam reviewer checks every join between units. Successor to book-writing.",
+    "description": "Produce books, long-form research reports, screenplays and audiobooks with teams of subagents. One pipeline (definition, planning, parallel unit drafting, review), then a production stage per type: print handoff, PDF, Fountain, or spoken script + per-chapter TTS + chaptered m4b. Consistency is carried by a style guide, per-unit briefs and a continuity ledger, and a seam reviewer checks every join between units. Researched non-fiction route (per-chapter fact files, cut-only fact verifiers) and a supervised OpenRouter route with a dated model ledger. Successor to book-writing.",
     "tags": [
       "Automation",
       "Documentation",
@@ -4032,7 +4077,7 @@
   {
     "name": "News Brief",
     "url": "https://github.com/danielrosehill/News-Brief",
-    "description": "Daily, breaking and SITREP news briefs from RSS whitelists. Ships the Israel Breaking package; build packages for any geography.",
+    "description": "On-demand news monitoring: daily, breaking and SITREP briefs from RSS whitelists, topic scans, translated press reviews of foreign-language media, OSINT briefs with Telegram and X. PDF to Drive or email.",
     "tags": [
       "Plugin"
     ],
@@ -4873,6 +4918,20 @@
     "created_date": "2026-04-30"
   },
   {
+    "name": "Spd Helper",
+    "url": "https://github.com/danielrosehill/SPD-Helper",
+    "description": "Sensory processing support: resources, PubMed studies, OTs and other practitioners, a curated best-of list. Non-judgmental, with or without a diagnosis (ADHD, autism, other).",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-29",
+    "slug": "spd-helper",
+    "created_date": "2026-11-29"
+  },
+  {
     "name": "Spec Led Certification",
     "url": "https://github.com/danielrosehill/spec-led-certification-plugin",
     "description": "Choose a professional certification specification-first rather than market-first. create-workspace stands the search up as a private GitHub repo instantiated from the Spec-Led-Certification template, so it survives the machine and its git history shows when the scorecard was frozen relative to when the research ran. Three entry points for the three situations \u2014 start-search onboards and runs the full intake, rerun-search archives the previous run and reports what moved in the market, update-profile changes what is stored about you and marks the scorecard stale. Intake writes five dated profile files \u2014 subject, current position read from evidence, learning preferences, objectives and standing positions, money and time \u2014 a weighted scorecard is derived from those alone and frozen before any credential is looked up, then candidates are scored against it with a source tier and confidence tag on every number. Hard requirements exclude rather than score down. Emits a ranked comparison and a Typst PDF whose figures are computed from the CSVs at compile time. All state is written to the working directory, never to an agent memory store.",
@@ -5384,7 +5443,7 @@
   {
     "name": "Useful User Manuals",
     "url": "https://github.com/danielrosehill/Useful-User-Manuals",
-    "description": "Product manuals cut to what you need: your language, no warranty boilerplate, or a one-task how-to PDF. Fetches the official PDF, trims pages, rewrites via OCR, and cites the original in every output.",
+    "description": "Product manuals cut to what you need: your language, no warranty boilerplate, or a one-task how-to PDF. Fetches the official PDF, trims pages, rewrites via OCR, and cites the original in every output; also turns photos of a foreign-language booklet into a simple English step-by-step manual.",
     "tags": [
       "Plugin"
     ],

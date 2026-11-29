@@ -453,7 +453,16 @@ Bluetooth on Linux from the command line, because the desktop pairing dialogs ar
 ### Long Form Content
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Long-Form-Content-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Produce books, long-form research reports, screenplays and audiobooks with teams of subagents. One pipeline (definition, planning, parallel unit drafting, review), then a production stage per type: print handoff, PDF, Fountain, or spoken script + per-chapter TTS + chaptered m4b. Consistency is carried by a style guide, per-unit briefs and a continuity ledger, and a seam reviewer checks every join between units. Successor to book-writing.
+Produce books, long-form research reports, screenplays and audiobooks with teams of subagents. One pipeline (definition, planning, parallel unit drafting, review), then a production stage per type: print handoff, PDF, Fountain, or spoken script + per-chapter TTS + chaptered m4b. Consistency is carried by a style guide, per-unit briefs and a continuity ledger, and a seam reviewer checks every join between units. Researched non-fiction route (per-chapter fact files, cut-only fact verifiers) and a supervised OpenRouter route with a dated model ledger. Successor to book-writing.
+
+---
+
+## Brainstorming
+
+### Brainstorm
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Brainstorm) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Brainstorm N ideas grounded in your context, then tick which to pursue: general, tools/plugins, career (companies, roles, transitions) and blockers (brainstorm-solutions: get past a wall, seed a research workspace).
 
 ---
 
@@ -755,6 +764,15 @@ Freight volume arithmetic from a product's external dimensions — retrieves and
 
 ---
 
+## Gemini
+
+### Gemini Skill Builder
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Gemini-App-Skills-Claude-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Gemini app skills: create, update, list, inspect and delete them by driving gemini.google.com/customize/skills in a browser (Google has no API for them). Uploads a SKILL.md folder or converts a Claude Code skill (flat files; PDF, CSV, PY, TXT, MD, images), and migrates a Gem to a skill. Browser automation: expect breakage when the UI changes; the mechanics doc is dated so drift is easy to fix.
+
+---
+
 ## Gimp
 
 ### Gimp
@@ -780,10 +798,26 @@ Semantic GitHub repo discovery for reusable components. Search, rank, overview, 
 
 ---
 
+### Github Ops
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/GitHub-Ops-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+GitHub master repos, bulk ops and safe repo primitives: master repos with app/site repos as submodules (new or consolidated), plugin + companion workspace and template repos, bulk topics/visibility/archive/rename, bulk pull/push, exists/list/create/delete.
+
+---
+
 ### Start Here
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Start-Here) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Find, navigate and download Daniel Rosehill's GitHub repositories: search all 1,000+ public repos, find the curated topic index for a subject, and clone one repo or a filtered set. Reads the Start-Here index JSON instead of crawling GitHub.
+
+---
+
+## Google AI Studio
+
+### AI Studio Builder
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Google-AI-Studio-Builder-Claude-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Google AI Studio Build apps: write the spec prompt, create and iterate the app in a signed-in browser, verify the preview, export the code (ZIP or GitHub sync) and publish to Cloud Run. Includes a Gemini Live camera + voice prompt block. Browser automation (no Build API); the mechanics doc is dated so drift is easy to fix.
 
 ---
 
@@ -1214,7 +1248,7 @@ Trace an IoT device's cloud egress, document it, lock it down: IP cameras, OPNse
 ### News Brief
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/News-Brief) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Daily, breaking and SITREP news briefs from RSS whitelists. Ships the Israel Breaking package; build packages for any geography.
+On-demand news monitoring: daily, breaking and SITREP briefs from RSS whitelists, topic scans, translated press reviews of foreign-language media, OSINT briefs with Telegram and X. PDF to Drive or email.
 
 ---
 
@@ -1301,13 +1335,6 @@ Browser-driven AliExpress shopping assistant for Claude in Chrome. Bundles users
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/audio-voice-id-plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Speaker diarization, voice enrollment, and identification for audio files — builds a local voiceprint library with optional cloud replication.
-
----
-
-### Brainstorm Solutions
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/brainstorm-solutions-plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-When you hit a wall, spin up a research workspace to brainstorm solutions — captures the blocker, what you tried, and kicks off deep research
 
 ---
 
@@ -1551,6 +1578,15 @@ Capture geo-restricted web content (articles, prices) via the user's own localho
 
 ---
 
+## Sensory Processing
+
+### Spd Helper
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/SPD-Helper) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Sensory processing support: resources, PubMed studies, OTs and other practitioners, a curated best-of list. Non-judgmental, with or without a diagnosis (ADHD, autism, other).
+
+---
+
 ## Setup
 
 ### Tooling
@@ -1744,7 +1780,7 @@ Host security for Ubuntu desktops and servers: ufw firewall (setup, status, scop
 ### Useful User Manuals
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Useful-User-Manuals) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Product manuals cut to what you need: your language, no warranty boilerplate, or a one-task how-to PDF. Fetches the official PDF, trims pages, rewrites via OCR, and cites the original in every output.
+Product manuals cut to what you need: your language, no warranty boilerplate, or a one-task how-to PDF. Fetches the official PDF, trims pages, rewrites via OCR, and cites the original in every output; also turns photos of a foreign-language booklet into a simple English step-by-step manual.
 
 ---
 
