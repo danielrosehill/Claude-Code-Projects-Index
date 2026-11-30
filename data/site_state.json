@@ -1,5 +1,5 @@
 {
-  "last_built": "2026-11-30T17:41:20",
+  "last_built": "2026-11-30T17:46:49",
   "total_repos": 375,
   "total_tags": 22,
   "repo_manifest": {
@@ -173,7 +173,7 @@
     "Filesystem Organiser": "77017bd64020cd801ec153cb8bd43b8f",
     "Flow Control": "680cd539df9b5cf1207e82c287c5c816",
     "Folder Tree Templates": "bebc05b9f086426f17bf6e0a027d93cf",
-    "Frame Extraction": "0a6a38de7954753c19a983bbe090bd10",
+    "Frame Extraction": "872840d841b8fa2a2bbcbfe514460f3c",
     "Freight Vol Calculator": "dceb7d9ec335154216e610eb7c3078b9",
     "Gemini Skill Builder": "885269b38e59d4fc466cd3db4dc6fb60",
     "General Dev Plugin": "32455802bf42d53b19c150a64bff59e1",
@@ -380,31 +380,6 @@
     "Zigbee Home Maintenance": "ba03f10b0b08bea540fa518f15073dc5"
   },
   "history": [
-    {
-      "date": "2026-10-15T12:30:31",
-      "changes": [
-        {
-          "type": "added",
-          "repos": [
-            "Custom Model Planning"
-          ]
-        },
-        {
-          "type": "modified",
-          "repos": [
-            "Conda Manager",
-            "Filesystem Organisation",
-            "Grainger",
-            "Learning",
-            "Linux Desktop Mgmt",
-            "Linux Server Mgmt",
-            "Tech Research",
-            "User Manual"
-          ]
-        }
-      ],
-      "total_repos": 266
-    },
     {
       "date": "2026-10-19T14:17:44",
       "changes": [
@@ -1643,6 +1618,18 @@
             "Noise Pollution Analysis",
             "Procurement Tools",
             "Shopping"
+          ]
+        }
+      ],
+      "total_repos": 375
+    },
+    {
+      "date": "2026-11-30T17:46:49",
+      "changes": [
+        {
+          "type": "modified",
+          "repos": [
+            "Frame Extraction"
           ]
         }
       ],

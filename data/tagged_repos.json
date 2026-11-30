@@ -2531,7 +2531,7 @@
   {
     "name": "Frame Extraction",
     "url": "https://github.com/danielrosehill/Frame-Extraction-Plugin",
-    "description": "Video frames: interval, random, keyframes, scene cuts, exact frame lookup, provenance stamps, contact sheets, GUI viewer.",
+    "description": "Video frames: interval, random, keyframes, scene cuts, exact lookup, cropping, provenance stamps, contact sheets, GUI viewer.",
     "tags": [
       "Plugin",
       "Tool"

@@ -154,7 +154,7 @@ Audio production — normalize, VAD, transcribe, diarize, podcast assembly, with
 ### Frame Extraction
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Frame-Extraction-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Video frames: interval, random, keyframes, scene cuts, exact frame lookup, provenance stamps, contact sheets, GUI viewer.
+Video frames: interval, random, keyframes, scene cuts, exact lookup, cropping, provenance stamps, contact sheets, GUI viewer.
 
 ---
 
