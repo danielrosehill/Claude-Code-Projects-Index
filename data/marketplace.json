@@ -8,7 +8,7 @@
   },
   "metadata": {
     "description": "A consolidated collection of Claude Code plugins for workflows across research, media, sysadmin, personal planning, dev tools, and more. Each plugin bundles primitives + a provisioning skill for domain-specific workspaces.",
-    "version": "2.0.3"
+    "version": "2.1.2"
   },
   "plugins": [
     {
@@ -84,7 +84,7 @@
         "source": "github",
         "repo": "danielrosehill/Claude-Shopping-Plugin"
       },
-      "description": "Region-specific consumer shopping primitives \u2014 find products, compare local vendors, check availability, and generate ranked purchase recommendations. Ships variant scaffolds per supported region and a provisioning skill for fresh shopping workspaces. Marketplace-specific research (Amazon, AliExpress, B&H Photo, Sweetwater, Grainger) now lives in dedicated per-marketplace plugins; the marketplace-plugins skill is the roster.",
+      "description": "Region-specific consumer shopping primitives \u2014 find products, compare local vendors, check availability, and generate ranked purchase recommendations. Ships variant scaffolds per supported region and a provisioning skill for fresh shopping workspaces. Marketplace-specific research (Amazon, AliExpress, B&H Photo) now lives in dedicated per-marketplace plugins; the marketplace-plugins skill is the roster.",
       "category": "Marketing & Shopping",
       "version": "2.2.0",
       "author": {
@@ -199,7 +199,7 @@
       },
       "description": "Image production \u2014 editing, format conversion, batch ops, and filesystem organisation by resolution, aspect ratio, orientation, format, EXIF time, camera, plus dedupe and metadata scrubbing.",
       "category": "Media Editing",
-      "version": "2.4.2",
+      "version": "2.5.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -267,7 +267,7 @@
       },
       "description": "Smart home \u2014 Home Assistant and Plex media server ops, with HA/media-server workspace variants. Multi-room audio is in home-audio.",
       "category": "Staging",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -289,7 +289,7 @@
       },
       "description": "Debugging \u2014 capture logs, isolate issue, diagnose error, track bugs, with code/system/issue variants. Includes a KDE hotkey utility for capturing live system bugs.",
       "category": "Linux Sysadmin",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -351,7 +351,7 @@
         "source": "github",
         "repo": "danielrosehill/procurement-tools-plugin"
       },
-      "description": "Product research and procurement skills with a particular focus on technical specification conformance \u2014 does this part actually meet the requirement, and can you show your working. Marketplace-agnostic: spec definition from a vague want or a photograph, annotated search vocabulary, versioned spec-as-code, manufacturer datasheet retrieval, UPC/EAN/GTIN lookup from a trading name, cross-region part-number equivalence, conformance evaluation matrices, bills of materials and RFQ packages. A seller quote loop: identify vendors and workshops, shortlist reputable sellers, message them by WhatsApp or email (with a reference photo when fit matters), check replies, compare quotes. Plus the surrounding process: intake, research, compare, evaluate, recommend, market-check, spec-driven market landscape surveys, live price/delivery scanning through your own VPN egress, preference memory and hardware-rig profiling. Hands off to the marketplace-specific plugins (shopping, israel-shopping, amazon, aliexpress-israel-skills) once a question becomes about a particular shop.",
+      "description": "Product research and procurement skills with a particular focus on technical specification conformance \u2014 does this part actually meet the requirement, and can you show your working. Marketplace-agnostic: spec definition from a vague want or a photograph, annotated search vocabulary, versioned spec-as-code, manufacturer datasheet retrieval, UPC/EAN/GTIN lookup from a trading name, cross-region part-number equivalence, conformance evaluation matrices, bills of materials and RFQ packages. A seller quote loop: identify vendors and workshops, shortlist reputable sellers, message them by WhatsApp or email (with a reference photo when fit matters), check replies, compare quotes. Plus the surrounding process: intake, research, compare, evaluate, recommend, market-check, spec-driven market landscape surveys, live price/delivery scanning through your own VPN egress, preference memory and hardware-rig profiling. Hands off to the marketplace-specific plugins (shopping, israel-shopping, amazon, aliexpress-shopper) once a question becomes about a particular shop.",
       "category": "Marketing & Shopping",
       "version": "2.8.0",
       "author": {
@@ -439,28 +439,6 @@
         "documentation",
         "knowledge",
         "wiki"
-      ]
-    },
-    {
-      "name": "personal-planning",
-      "displayName": "Personal Planning",
-      "source": {
-        "source": "github",
-        "repo": "danielrosehill/Claude-Personal-Planning-Plugin"
-      },
-      "description": "Personal life planning \u2014 log entries, review progress, set goals, with diary/health/family/house-search/preparedness/personal-dev/inbox variants.",
-      "category": "Personal Productivity",
-      "version": "1.1.0",
-      "author": {
-        "name": "Daniel Rosehill",
-        "email": "public@danielrosehill.com",
-        "url": "https://danielrosehill.com"
-      },
-      "license": "MIT",
-      "tags": [
-        "personal",
-        "planning",
-        "wellbeing"
       ]
     },
     {
@@ -700,7 +678,7 @@
       },
       "description": "Convert GitHub repos into polished content (PDF, white paper, internal doc, public-docs publication) via Typst, with optional AI banner generation and multi-target publishing.",
       "category": "Documentation & Writing",
-      "version": "1.1.4",
+      "version": "1.1.6",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -723,7 +701,7 @@
         "source": "github",
         "repo": "danielrosehill/Claude-Israel-Shopping-Plugin"
       },
-      "description": "Israeli shopping workflows \u2014 find-product orchestrator that runs every channel at once (Zap vendor tables, trusted vendors per category, .co.il search, Amazon-to-Israel and AliExpress landed cost, KSP/Ivory branch stock); tech retailers (Ivory, KSP, Bug, TMS, Plonter), pro-audio specialists (KZPro, Speed of Sound, Halilit, Kley Zemer), Hebrew term resolution, ILS conversion, RRP checks, PN cross-reference, brand identification, and compare-to-local for AliExpress items (AliExpress itself: companion plugin aliexpress-israel-skills).",
+      "description": "Israeli shopping workflows \u2014 find-product orchestrator that runs every channel at once (Zap vendor tables, trusted vendors per category, .co.il search, Amazon-to-Israel and AliExpress landed cost, KSP/Ivory branch stock); tech retailers (Ivory, KSP, Bug, TMS, Plonter), pro-audio specialists (KZPro, Speed of Sound, Halilit, Kley Zemer), Hebrew term resolution, ILS conversion, RRP checks, PN cross-reference, brand identification, and compare-to-local for AliExpress items (AliExpress itself: companion plugin aliexpress-shopper).",
       "category": "Personal Productivity",
       "version": "1.14.1",
       "author": {
@@ -791,30 +769,6 @@
       ]
     },
     {
-      "name": "task-queuer",
-      "displayName": "Task Queuer",
-      "source": {
-        "source": "github",
-        "repo": "danielrosehill/Claude-Task-Queuer-Plugin"
-      },
-      "description": "Repo-based task queueing system with categorisation and prioritisation. Scaffolds a planning/ folder, logs tasks (single, batch list, or voice-transcribed), buckets them by category, and hands prioritised work off to the repo's orchestration agent.",
-      "category": "Repo Scaffolding & Retrofitting",
-      "version": "1.1.0",
-      "author": {
-        "name": "Daniel Rosehill",
-        "email": "public@danielrosehill.com",
-        "url": "https://danielrosehill.com"
-      },
-      "license": "MIT",
-      "tags": [
-        "task-management",
-        "queue",
-        "planning",
-        "repo-scaffold",
-        "orchestration"
-      ]
-    },
-    {
       "name": "github-explorer",
       "displayName": "Github Explorer",
       "source": {
@@ -872,7 +826,7 @@
       },
       "description": "Operational commands and a skill for working with the Green Invoice MCP server \u2014 invoices, clients, expenses, and monthly summaries.",
       "category": "Personal Productivity",
-      "version": "1.0.0",
+      "version": "1.3.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -1100,15 +1054,15 @@
       ]
     },
     {
-      "name": "data-wrangler",
-      "displayName": "Claude Data Wrangler",
+      "name": "data-utils",
+      "displayName": "Data Utils",
       "source": {
         "source": "github",
-        "repo": "danielrosehill/Claude-Data-Wrangler-plugin"
+        "repo": "danielrosehill/Data-Utils-Plugin"
       },
       "description": "Data cleaning, enrichment, restructuring, packaging, and documentation skills for tabular and JSON datasets (no visualisation). 31 skills covering ISO standardisation, PII detection/synthesis, data dictionaries, SQL/graph/vector/HF/GeoJSON/API targets, date & Unicode hygiene, header & numeric-precision standardisation, multilingual header localisation, incremental upstream sync, and Typst-rendered PDF documents of the data.",
       "category": "Data & Datasets",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -1150,31 +1104,6 @@
         "charts",
         "reporting",
         "publishing"
-      ]
-    },
-    {
-      "name": "data-analyst",
-      "displayName": "Claude Data Analyst",
-      "source": {
-        "source": "github",
-        "repo": "danielrosehill/Claude-Data-Analyst-plugin"
-      },
-      "description": "First-pass data analysis toolkit: correlations, PII flagging, anomalies, hypothesis tests, data dictionaries, and trend analysis on a dataset in a folder.",
-      "category": "Data & Datasets",
-      "version": "1.4.0",
-      "author": {
-        "name": "Daniel Rosehill",
-        "email": "public@danielrosehill.com",
-        "url": "https://danielrosehill.com"
-      },
-      "license": "MIT",
-      "tags": [
-        "data-analysis",
-        "eda",
-        "statistics",
-        "pii",
-        "anomaly-detection",
-        "data-dictionary"
       ]
     },
     {
@@ -1226,30 +1155,6 @@
         "curation",
         "indexing",
         "github"
-      ]
-    },
-    {
-      "name": "daniel-rosehill",
-      "displayName": "Daniel Rosehill \u2014 Profiles & Work",
-      "source": {
-        "source": "github",
-        "repo": "danielrosehill/Daniel-Rosehill-Claude-Plugin"
-      },
-      "description": "Jump to Daniel Rosehill's public work from Claude Code \u2014 profiles (LinkedIn, X, GitHub, YouTube, npm, Kaggle, DeviantArt, Pexels), blog, Hugging Face, public repos by recency/stars/A\u2013Z, bio, resume download, and contact/newsletter pages. Also refreshes this marketplace's local cache. A directory of one person's published output, not personal configuration.",
-      "category": "Personal Productivity",
-      "version": "1.2.0",
-      "author": {
-        "name": "Daniel Rosehill",
-        "email": "public@danielrosehill.com",
-        "url": "https://danielrosehill.com"
-      },
-      "license": "MIT",
-      "tags": [
-        "profiles",
-        "directory",
-        "bio",
-        "portfolio",
-        "danielrosehill"
       ]
     },
     {
@@ -1511,7 +1416,7 @@
       },
       "description": "Manage a Home Assistant instance via SSH and the HA REST API \u2014 guided first-run onboarding, automation/entity authoring, service calls, TTS testing, and log review. Per-host config is stored outside the plugin so the same install works across multiple Home Assistant environments.",
       "category": "Network & Smart Home",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -1559,7 +1464,7 @@
       },
       "description": "Look up Jewish texts and references through Sefaria's public REST API (no key, no MCP) \u2014 Tanakh, Talmud, Mishnah, Halakha, Kabbalah, commentary, dictionaries, and topics. Includes nikkud add/strip skills (Dicta nakdan + removenikud APIs, offline regex, unikud fallback).",
       "category": "Research & Learning",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -2292,30 +2197,6 @@
       ]
     },
     {
-      "name": "dev-debugger",
-      "displayName": "Dev Debugger",
-      "source": {
-        "source": "github",
-        "repo": "danielrosehill/dev-debugger-plugin"
-      },
-      "description": "Bug-ticket workflow for development repos \u2014 capture bugs into planning/bugs/, dispatch specialist remediation agents (reproducer, diagnoser, patcher, fix-documenter), document fixes, and ship releases.",
-      "category": "Repo Scaffolding & Retrofitting",
-      "version": "2.0.0",
-      "author": {
-        "name": "Daniel Rosehill",
-        "email": "public@danielrosehill.com",
-        "url": "https://danielrosehill.com"
-      },
-      "license": "MIT",
-      "tags": [
-        "debugging",
-        "bugs",
-        "remediation",
-        "agents",
-        "dev-tools"
-      ]
-    },
-    {
       "name": "visual-communications",
       "displayName": "Visual Communications",
       "source": {
@@ -2416,30 +2297,6 @@
       ]
     },
     {
-      "name": "lan-print-scan",
-      "displayName": "Network CUPS",
-      "source": {
-        "source": "github",
-        "repo": "danielrosehill/LAN-Print-Scan-Plugin"
-      },
-      "description": "Print and scan on a local network: discover printers, keep a registry, add driverless CUPS queues, typeset Typst printouts, scan over eSCL, and share it all from one server.",
-      "category": "Network & Smart Home",
-      "version": "2.0.0",
-      "author": {
-        "name": "Daniel Rosehill",
-        "email": "public@danielrosehill.com",
-        "url": "https://danielrosehill.com"
-      },
-      "license": "MIT",
-      "tags": [
-        "printing",
-        "scanning",
-        "cups",
-        "escl",
-        "homelab"
-      ]
-    },
-    {
       "name": "tech-comms-diagrams",
       "displayName": "Tech-Comms-Diagrams",
       "source": {
@@ -2489,30 +2346,6 @@
         "ntag",
         "mifare",
         "hardware"
-      ]
-    },
-    {
-      "name": "background-removal",
-      "displayName": "Background Removal",
-      "source": {
-        "source": "github",
-        "repo": "danielrosehill/Claude-Background-Removal-Plugin"
-      },
-      "description": "Remove image backgrounds via rembg \u2014 single-pass, two-pass cleanup, batch mode, and KDE Dolphin right-click integration.",
-      "category": "Media Editing",
-      "version": "1.0.0",
-      "author": {
-        "name": "Daniel Rosehill",
-        "email": "public@danielrosehill.com",
-        "url": "https://danielrosehill.com"
-      },
-      "license": "MIT",
-      "tags": [
-        "image",
-        "background-removal",
-        "rembg",
-        "kde",
-        "dolphin"
       ]
     },
     {
@@ -2897,28 +2730,6 @@
       ]
     },
     {
-      "name": "document-nudge",
-      "displayName": "Document Nudge",
-      "source": {
-        "source": "github",
-        "repo": "danielrosehill/Claude-Document-Nudge"
-      },
-      "description": "Nudges Claude to document decisions, todos, sprints, and handovers into a structured planning/ tree by default \u2014 without being asked each turn. Ships a home-level CLAUDE.md snippet plus /nudge-install and /nudge-scaffold slash commands.",
-      "category": "Documentation & Writing",
-      "version": "0.2.0",
-      "author": {
-        "name": "Daniel Rosehill",
-        "email": "public@danielrosehill.com",
-        "url": "https://danielrosehill.com"
-      },
-      "license": "MIT",
-      "tags": [
-        "planning",
-        "documentation",
-        "workflow"
-      ]
-    },
-    {
       "name": "easy-effects-manager",
       "displayName": "Easy Effects Manager",
       "source": {
@@ -2940,31 +2751,6 @@
         "easyeffects",
         "voice",
         "dictation"
-      ]
-    },
-    {
-      "name": "aliexpress-israel-skills",
-      "displayName": "AliExpress Israel Skills",
-      "source": {
-        "source": "github",
-        "repo": "danielrosehill/Aliexpress-Israel-Skills"
-      },
-      "description": "AliExpress shopping skills for Israel-based buyers \u2014 honest deep search that resolves true SKU prices behind anchored and bundle cards, fast-delivery-to-Israel filter, locale preference with drift guard (default EN/USD), Choice-first search, Israeli-reviews filter, landed cost, findings export (JSON/Markdown/PDF) and the $75 de-minimis across listings and cart.",
-      "category": "Personal Productivity",
-      "version": "1.19.0",
-      "author": {
-        "name": "Daniel Rosehill",
-        "email": "public@danielrosehill.com",
-        "url": "https://danielrosehill.com"
-      },
-      "license": "MIT",
-      "tags": [
-        "aliexpress",
-        "shopping",
-        "israel",
-        "ils",
-        "choice",
-        "vat"
       ]
     },
     {
@@ -3024,7 +2810,7 @@
       },
       "description": "Design and print labels from Claude Code. Turns \"four labels for the wine bottles with a wine icon\" into a finished label: Iconify icon search (filled icons first), fonts by name with automatic download (IBM Plex Sans Bold by default), auto two-line wrap, icon-left/icon-top/QR layouts and saved styles, sized to the loaded media (Brother DK and TZe, NIIMBOT die-cut; live tape detection on bridge and hub printers). Prints through pluggable backends: CUPS, ptouch-print, brother_ql, a USB print bridge (P-touch or niimblue-node for NIIMBOT) or a LAN Print Hub. Printers, styles and templates live in the user's own Label-Templates repo, created from a public template. Also bundles the original P-touch MCP server.",
       "category": "Hardware & Maker",
-      "version": "2.0.0",
+      "version": "2.2.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -3302,7 +3088,7 @@
       },
       "description": "Run many Claude sessions: handover, layouts, crash restore, notify and remote machines. Start sessions, hand work over with a confirmed receipt, tile Konsole, restore after a crash, guard against losing windows, reach the user by desktop or phone, and work on other machines.",
       "category": "QA & Agent Sessions",
-      "version": "0.15.0",
+      "version": "0.15.1",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -3480,7 +3266,7 @@
       },
       "description": "A workflow planning and time management template with agent definitions and slash commands for managing daily, weekly, and monthly schedules while maintaining connections between immediate tasks and longer-term objectives.",
       "category": "Personal Productivity",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -3515,23 +3301,6 @@
       "description": "Evaluate AI models for a real job, starting from start-eval: define the objective and workload, draw candidates from the live OpenRouter catalogue, and run wide and shallow (many models, about two outputs each). Covers in-repo and agent-run eval spaces, framework CLIs, image, RAG, agent, speech and regression evals, private annotation and human feedback Spaces, and findings through to articles. Keeps a private index of the user's own evals with their eval-specific skills (my-evals, eval-skill).",
       "category": "QA & Agent Sessions",
       "version": "0.14.0",
-      "author": {
-        "name": "Daniel Rosehill",
-        "email": "public@danielrosehill.com",
-        "url": "https://danielrosehill.com"
-      },
-      "license": "MIT"
-    },
-    {
-      "name": "grainger",
-      "displayName": "Grainger",
-      "source": {
-        "source": "github",
-        "repo": "danielrosehill/Claude-Grainger-Plugin"
-      },
-      "description": "Grainger.com (US industrial MRO) product research \u2014 typeahead and category discovery from a script, price and spec verification from the signed-in browser. Encodes the mapped /ta/v3, /tap/v2 and __PRELOADED_STATE__ surfaces, the facet grammar that filters a category, per-branch stock counts across ~325 branches, and the three distinct ways Grainger refuses a request while returning HTTP 200.",
-      "category": "Marketing & Shopping",
-      "version": "0.1.1",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -3697,7 +3466,7 @@
       },
       "description": "Browser-driven AliExpress shopping assistant for Claude in Chrome. Bundles userscripts (Find Similar, Hide Combo Deals) and skills/commands that drive aliexpress.com directly in the user's browser session \u2014 search, read current listing, compare open tabs, apply filters, hide bundles, and find similar items. Scope is global aliexpress.com (any locale/currency) and visual/interactive shopping, not headless scraping or programmatic API flows.",
       "category": "Marketing & Shopping",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -3889,7 +3658,7 @@
       },
       "description": "Find, navigate and download Daniel Rosehill's GitHub repositories: search all 1,000+ public repos, find the curated topic index for a subject, and clone one repo or a filtered set. Reads the Start-Here index JSON instead of crawling GitHub.",
       "category": "Git & GitHub",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -3935,7 +3704,7 @@
         "repo": "danielrosehill/Claude-Agent-Exchange"
       },
       "description": "Two-way file exchange between you and Claude: from-human/ and from-agent/ folders, a CLAUDE.md block so Claude uses them unprompted, and a small explorer app (with launcher) locked to that folder, with new-file badges and read receipts.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -3987,7 +3756,7 @@
         "repo": "danielrosehill/Skill-Genie"
       },
       "description": "Proactive skill development inside a live workflow. Ask 'should this become a skill?' before every task: a five-step checklist (repeatable, automatable, already ours, already someone else's, else create and validate it), an order of operations when skill and task are asked for together (task first by default, writing delegated to a subagent), a reindex skill that makes a new skill available at once, a go-out-then-in skill (take private skills public as a generic plugin, then graft your details back as an overlay), plus an installer that puts the heuristic in your user-level CLAUDE.md / AGENTS.md.",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -4012,7 +3781,7 @@
       },
       "description": "Free-key finder + shortcut builder for Ubuntu: probe keys, audit bindings, bind text macros. Checks and installs ydotool/input-remapper, records lsusb IDs, finds non-conflicting keys across KDE, GNOME, input-remapper, keyd and hwdb, and binds by the route that works on X11 or Wayland, then verifies.",
       "category": "Linux Sysadmin",
-      "version": "0.2.1",
+      "version": "0.3.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -4114,7 +3883,7 @@
       },
       "description": "Auto-/clear on a new task: local ONNX classifier moves unrelated prompts to a fresh session. claudehook trial launcher, install, toggle, update-model, remove.",
       "category": "AI & Context",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -4242,7 +4011,7 @@
       },
       "description": "Capture mid-task ideas, bugs and asks into sprints, keep going. Triages each item (category, priority P0-P3) into the current sprint, next sprint, backlog or ideas in an in-repo planning/ scaffold, then resumes the task in hand. Also plans sprints, gates releases until the sprint is done, answers what's next and resumes the latest sprint in a fresh session.",
       "category": "Repo Scaffolding & Retrofitting",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -4267,9 +4036,9 @@
         "source": "github",
         "repo": "danielrosehill/Noise-Pollution-Analysis"
       },
-      "description": "Document indoor noise pollution and analyse recordings with ffmpeg, sox and aubio: hums, tones, drone, impacts, isolation from background.",
+      "description": "Noise analysis: A/C-weighted metrics, spectra, impacts, charts and PDF reports; compare window open vs closed, isolate hums, detect beat, log samples.",
       "category": "Media Editing",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -4395,7 +4164,7 @@
       },
       "description": "Unofficial Guava Health API client: log meds, symptoms and readings, review data, for you and dependents on a family plan. CLI + optional MCP server; DIY NFC tags as a side feature. Not made by Guava.",
       "category": "Health",
-      "version": "0.3.0",
+      "version": "0.8.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -4421,7 +4190,7 @@
       },
       "description": "Trace an IoT device's cloud egress, document it, lock it down: IP cameras, OPNsense, packet capture, whois, block rules, verify.",
       "category": "Privacy & Security",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -4512,29 +4281,6 @@
       ]
     },
     {
-      "name": "skill-this",
-      "displayName": "Skill-This",
-      "source": {
-        "source": "github",
-        "repo": "danielrosehill/Skill-This"
-      },
-      "description": "Turn a workflow into a reusable skill, or improve an existing one with what you just learned, and publish it.",
-      "category": "AI & Context",
-      "version": "0.7.0",
-      "author": {
-        "name": "Daniel Rosehill",
-        "email": "public@danielrosehill.com",
-        "url": "https://danielrosehill.com"
-      },
-      "license": "MIT",
-      "tags": [
-        "skills",
-        "plugins",
-        "workflow-capture",
-        "authoring"
-      ]
-    },
-    {
       "name": "network-playbook",
       "displayName": "Network Playbook",
       "source": {
@@ -4586,32 +4332,6 @@
       ]
     },
     {
-      "name": "input-device-mapper",
-      "displayName": "Input Device Mapper",
-      "source": {
-        "source": "github",
-        "repo": "danielrosehill/Input-Device-Mapper-Plugin"
-      },
-      "description": "Identify a Linux input device (gamepad, macro pad, pedal, remote), map each button to its evdev code one press at a time, and look devices up in a shared mapping library.",
-      "category": "Linux Sysadmin",
-      "version": "0.2.0",
-      "author": {
-        "name": "Daniel Rosehill",
-        "email": "public@danielrosehill.com",
-        "url": "https://danielrosehill.com"
-      },
-      "license": "MIT",
-      "tags": [
-        "linux",
-        "evdev",
-        "udev",
-        "gamepad",
-        "macropad",
-        "input",
-        "button-mapping"
-      ]
-    },
-    {
       "name": "remote-video-editing",
       "displayName": "Remote Video Editing",
       "source": {
@@ -4620,7 +4340,7 @@
       },
       "description": "Video editing and rendering on rented cloud GPUs (Modal): offload heavy jobs like AI voice cleanup from a local machine.",
       "category": "Media Editing",
-      "version": "1.4.1",
+      "version": "1.4.2",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -4644,7 +4364,7 @@
       },
       "description": "Unofficial Hugging Face publisher skills for AI agents: create datasets, models and Spaces (static, Gradio, Docker), set visibility, build explainer Spaces from templates you can override, keep collections, review and decide access requests on gated repos (only the users you name), mint DOIs, take a Hub inventory, convert loose audio datasets to parquet, curate sentence-dataset lists, use Storage Buckets over S3, and contact support. Your account, orgs, naming style and policies live in a private profile outside the plugin (setup). Companion: hf-research.",
       "category": "Data & Datasets",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -4938,30 +4658,6 @@
       ]
     },
     {
-      "name": "hf3d",
-      "source": {
-        "source": "github",
-        "repo": "danielrosehill/HF3D-Plugin"
-      },
-      "description": "Publish 3D assets (GLB/glTF/OBJ/STL) to Hugging Face as a browsable dataset, build a 3D viewer Space, optional Sketchfab mirror.",
-      "version": "1.2.0",
-      "author": {
-        "name": "Daniel Rosehill",
-        "email": "public@danielrosehill.com",
-        "url": "https://danielrosehill.com"
-      },
-      "license": "MIT",
-      "tags": [
-        "3d",
-        "glb",
-        "hugging-face",
-        "dataset",
-        "sketchfab"
-      ],
-      "displayName": "HF3D",
-      "category": "Data & Datasets"
-    },
-    {
       "name": "feedback",
       "displayName": "Feedback",
       "source": {
@@ -4970,7 +4666,7 @@
       },
       "description": "Voice-first feedback on a PDF, list or diagram: talk, get anchored, structured feedback. Click a spot on a document and speak (or type); comments are pinned to page, line and paragraph, transcribed through any OpenAI-compatible ASR endpoint (self-hosted Whisper/Parakeet or hosted) and returned to the agent in reading order, with per-comment outcomes and rounds. Also list forms (one answer per item, notes, autosave) and clickable Graphviz diagram review. Formerly feedback-panel.",
       "category": "AI & Context",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -4985,55 +4681,6 @@
         "human-in-the-loop",
         "forms",
         "diagram"
-      ]
-    },
-    {
-      "name": "ha-device-metadata",
-      "displayName": "HA Device Metadata",
-      "source": {
-        "source": "github",
-        "repo": "danielrosehill/HA-Device-Metadata-Plugin"
-      },
-      "description": "HA device inventory: install, auto-scan, fill metadata",
-      "category": "Network & Smart Home",
-      "version": "1.1.0",
-      "author": {
-        "name": "Daniel Rosehill",
-        "email": "public@danielrosehill.com",
-        "url": "https://danielrosehill.com"
-      },
-      "license": "MIT",
-      "tags": [
-        "home-assistant",
-        "hacs",
-        "device-inventory",
-        "metadata",
-        "lights",
-        "zigbee"
-      ]
-    },
-    {
-      "name": "ha-alarmo",
-      "displayName": "HA Alarmo",
-      "source": {
-        "source": "github",
-        "repo": "danielrosehill/HA-Alarmo-Plugin"
-      },
-      "description": "Alarmo alarm for HA: sensors, sirens, users, arm",
-      "category": "Network & Smart Home",
-      "version": "1.1.0",
-      "author": {
-        "name": "Daniel Rosehill",
-        "email": "public@danielrosehill.com",
-        "url": "https://danielrosehill.com"
-      },
-      "license": "MIT",
-      "tags": [
-        "home-assistant",
-        "alarmo",
-        "alarm",
-        "security",
-        "sirens"
       ]
     },
     {
@@ -5056,30 +4703,6 @@
         "shopping",
         "marketplace",
         "bh-photo",
-        "price-check",
-        "pro-audio"
-      ]
-    },
-    {
-      "name": "sweetwater",
-      "displayName": "Sweetwater",
-      "source": {
-        "source": "github",
-        "repo": "danielrosehill/Sweetwater-Plugin"
-      },
-      "description": "Sweetwater (sweetwater.com) marketplace research \u2014 price, stock, item ID, Certified Open Box and Gear Exchange offers read from Exa's cache because live pages sit behind a HUMAN/PerimeterX wall, with parsers for its spaced price markup, financing traps and discontinued pages, and cache-age warnings on every figure.",
-      "category": "Marketing & Shopping",
-      "version": "1.0.0",
-      "author": {
-        "name": "Daniel Rosehill",
-        "email": "public@danielrosehill.com",
-        "url": "https://danielrosehill.com"
-      },
-      "license": "MIT",
-      "tags": [
-        "shopping",
-        "marketplace",
-        "sweetwater",
         "price-check",
         "pro-audio"
       ]
@@ -5580,7 +5203,7 @@
       },
       "description": "Skill packaging: gather agent skills from other people's plugins and repos, or your own, into your own public or private plugin, with licence checks, attribution and provenance.",
       "category": "AI & Context",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5602,9 +5225,9 @@
         "source": "github",
         "repo": "danielrosehill/Marketplace-Estate"
       },
-      "description": "Run several plugin marketplaces as one estate: one registry, status, alignment audit, GitHub version-drift checks, moving plugins between marketplaces, registering new ones, and dated estate snapshots.",
+      "description": "Run several Claude Code plugin marketplaces as one estate: registry, status, alignment audit, version drift, moves, snapshots with activity signals and a Sheet export, and merge proposals reviewed in a form.",
       "category": "AI & Context",
-      "version": "1.1.0",
+      "version": "1.3.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5668,6 +5291,78 @@
         "meta-prompts",
         "llm"
       ]
+    },
+    {
+      "name": "dehashed",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/DeHashed-Plugin"
+      },
+      "description": "DeHashed v2 API: exact-match breach search for emails, usernames, domains and phones, plus k-anonymity password checks. Needs DEHASHED_API_KEY.",
+      "version": "1.1.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "dehashed",
+        "breach",
+        "osint",
+        "privacy",
+        "security"
+      ],
+      "category": "Privacy & Security",
+      "displayName": "DeHashed \u2014 breach search"
+    },
+    {
+      "name": "image-osint",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Image-OSINT-Plugin"
+      },
+      "description": "Photo time series: align handheld shots, dated grids, analyst annotations and PDF imagery assessments (DISK + LightGlue on Modal).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "osint",
+        "imagery",
+        "change-detection",
+        "annotation",
+        "report"
+      ],
+      "category": "Research & Learning",
+      "displayName": "Image OSINT \u2014 photo time series"
+    },
+    {
+      "name": "frame-extraction",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Frame-Extraction-Plugin"
+      },
+      "description": "Video frames: interval, random, keyframes, scene cuts, exact frame lookup, provenance stamps, contact sheets, GUI viewer.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "video",
+        "frames",
+        "ffmpeg",
+        "forensics",
+        "scene-detection"
+      ],
+      "category": "Media Editing",
+      "displayName": "Frame Extraction"
     }
   ]
 }

@@ -452,21 +452,6 @@
     "created_date": "2026-04-25"
   },
   {
-    "name": "Aliexpress Israel Skills",
-    "url": "https://github.com/danielrosehill/Aliexpress-Israel-Skills",
-    "description": "AliExpress shopping skills for Israel-based buyers \u2014 honest deep search that resolves true SKU prices behind anchored and bundle cards, fast-delivery-to-Israel filter, locale preference with drift guard (default EN/USD), Choice-first search, Israeli-reviews filter, landed cost, findings export (JSON/Markdown/PDF) and the $75 de-minimis across listings and cart.",
-    "tags": [
-      "Documentation",
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-08-03",
-    "slug": "aliexpress-israel-skills",
-    "created_date": "2026-07-23"
-  },
-  {
     "name": "Aliexpress Shopper",
     "url": "https://github.com/danielrosehill/Aliexpress-Shopper",
     "description": "Browser-driven AliExpress shopping assistant for Claude in Chrome. Bundles userscripts (Find Similar, Hide Combo Deals) and skills/commands that drive aliexpress.com directly in the user's browser session \u2014 search, read current listing, compare open tabs, apply filters, hide bundles, and find similar items. Scope is global aliexpress.com (any locale/currency) and visual/interactive shopping, not headless scraping or programmatic API flows.",
@@ -581,21 +566,6 @@
     "added_date": "2026-10-22",
     "slug": "avp-music-video",
     "created_date": "2026-10-22"
-  },
-  {
-    "name": "Background Removal",
-    "url": "https://github.com/danielrosehill/Claude-Background-Removal-Plugin",
-    "description": "Remove image backgrounds via rembg \u2014 single-pass, two-pass cleanup, batch mode, and KDE Dolphin right-click integration.",
-    "tags": [
-      "Plugin",
-      "Tool"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-04-30",
-    "slug": "background-removal",
-    "created_date": "2026-04-30"
   },
   {
     "name": "Backup Planner",
@@ -2056,35 +2026,6 @@
     "created_date": "2026-10-15"
   },
   {
-    "name": "Daniel Rosehill",
-    "url": "https://github.com/danielrosehill/Daniel-Rosehill-Claude-Plugin",
-    "description": "Jump to Daniel Rosehill's public work from Claude Code \u2014 profiles (LinkedIn, X, GitHub, YouTube, npm, Kaggle, DeviantArt, Pexels), blog, Hugging Face, public repos by recency/stars/A\u2013Z, bio, resume download, and contact/newsletter pages. Also refreshes this marketplace's local cache. A directory of one person's published output, not personal configuration.",
-    "tags": [
-      "Configuration",
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-04-25",
-    "slug": "daniel-rosehill",
-    "created_date": "2026-04-25"
-  },
-  {
-    "name": "Data Analyst",
-    "url": "https://github.com/danielrosehill/Claude-Data-Analyst-plugin",
-    "description": "First-pass data analysis toolkit: correlations, PII flagging, anomalies, hypothesis tests, data dictionaries, and trend analysis on a dataset in a folder.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-10-19",
-    "slug": "data-analyst",
-    "created_date": "2026-04-23"
-  },
-  {
     "name": "Data Annotation",
     "url": "https://github.com/danielrosehill/Data-Annotation-Plugin",
     "description": "General-purpose data labelling and annotation: design annotation schemas, set up annotation UIs (Label Studio, private Hugging Face Spaces), set up individual jobs, run human, model or voice annotation, and pull results back. Private settings live in a user overlay.",
@@ -2114,6 +2055,21 @@
     "created_date": "2026-11-29"
   },
   {
+    "name": "Data Utils",
+    "url": "https://github.com/danielrosehill/Data-Utils-Plugin",
+    "description": "Data cleaning, enrichment, restructuring, packaging, and documentation skills for tabular and JSON datasets (no visualisation). 31 skills covering ISO standardisation, PII detection/synthesis, data dictionaries, SQL/graph/vector/HF/GeoJSON/API targets, date & Unicode hygiene, header & numeric-precision standardisation, multilingual header localisation, incremental upstream sync, and Typst-rendered PDF documents of the data.",
+    "tags": [
+      "Documentation",
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-30",
+    "slug": "data-utils",
+    "created_date": "2026-11-30"
+  },
+  {
     "name": "Data Visualisation And Publishing",
     "url": "https://github.com/danielrosehill/Claude-Data-Visualisation-And-Publishing-Plugin",
     "description": "Create static and interactive data visualisations for reports, repos, and data storytelling. Purpose-organised inventory of 60+ validated open-source tools as a head start \u2014 static figures (Matplotlib, Seaborn, ggplot2), web charts (Chart.js, ECharts, Plotly.js, ApexCharts, Highcharts), high-perf (uPlot, Perspective, Lightweight Charts), bespoke (D3, Observable Plot, Vega/Vega-Lite, visx, Victory), Python/R apps (Bokeh, Dash, Altair, Streamlit, Gradio, Shiny, D-Tale, Briefer, Preswald), storytelling (Vizzu, VChart, vue-data-ui, SandDance), graphs (G6, sigma.js, Cytoscape, Gephi, Graphviz, GoJS, 3d-force-graph, Constellation), maps (deck.gl, react-map-gl, Leaflet, MapLibre, OpenLayers, folium, react-globe.gl), mobile (fl_chart, F2), BI (Superset, Metabase, Grafana, Kibana, Redash, Chartbrew), diagrams-as-code (Mermaid, PlantUML), domain-specific (Iris, QuantInvestStrats, XCharts, BizCharts, Tablesaw).",
@@ -2125,21 +2081,6 @@
     "category_group": "Technical",
     "added_date": "2026-04-23",
     "slug": "data-visualisation-and-publishing",
-    "created_date": "2026-04-23"
-  },
-  {
-    "name": "Data Wrangler",
-    "url": "https://github.com/danielrosehill/Claude-Data-Wrangler-plugin",
-    "description": "Data cleaning, enrichment, restructuring, packaging, and documentation skills for tabular and JSON datasets (no visualisation). 31 skills covering ISO standardisation, PII detection/synthesis, data dictionaries, SQL/graph/vector/HF/GeoJSON/API targets, date & Unicode hygiene, header & numeric-precision standardisation, multilingual header localisation, incremental upstream sync, and Typst-rendered PDF documents of the data.",
-    "tags": [
-      "Documentation",
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-10-19",
-    "slug": "data-wrangler",
     "created_date": "2026-04-23"
   },
   {
@@ -2216,6 +2157,20 @@
     "created_date": "2026-04-28"
   },
   {
+    "name": "Dehashed",
+    "url": "https://github.com/danielrosehill/DeHashed-Plugin",
+    "description": "DeHashed v2 API: exact-match breach search for emails, usernames, domains and phones, plus k-anonymity password checks. Needs DEHASHED_API_KEY.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-30",
+    "slug": "dehashed",
+    "created_date": "2026-11-30"
+  },
+  {
     "name": "Desktop Ops Workspace Template",
     "url": "https://github.com/danielrosehill/desktop-ops-workspace-template",
     "description": "Per-machine, local-first SQLite log of everything the agent installed, fixed or diagnosed on a Linux desktop, so later sessions can query history before acting. Pairs with `linux-desktop-plugin`.",
@@ -2231,21 +2186,6 @@
     "added_date": "2026-10-19",
     "slug": "desktop-ops-workspace-template",
     "created_date": "2026-04-17"
-  },
-  {
-    "name": "Dev Debugger",
-    "url": "https://github.com/danielrosehill/dev-debugger-plugin",
-    "description": "Bug-ticket workflow for development repos \u2014 capture bugs into planning/bugs/, dispatch specialist remediation agents (reproducer, diagnoser, patcher, fix-documenter), document fixes, and ship releases.",
-    "tags": [
-      "Automation",
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-04-30",
-    "slug": "dev-debugger",
-    "created_date": "2026-04-18"
   },
   {
     "name": "Dev Project Docs",
@@ -2366,21 +2306,6 @@
     "added_date": "2026-08-10",
     "slug": "document-as-you-go",
     "created_date": "2026-07-25"
-  },
-  {
-    "name": "Document Nudge",
-    "url": "https://github.com/danielrosehill/Claude-Document-Nudge",
-    "description": "Nudges Claude to document decisions, todos, sprints, and handovers into a structured planning/ tree by default \u2014 without being asked each turn. Ships a home-level CLAUDE.md snippet plus /nudge-install and /nudge-scaffold slash commands.",
-    "tags": [
-      "Plugin",
-      "Slash Commands"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-10-19",
-    "slug": "document-nudge",
-    "created_date": "2026-05-06"
   },
   {
     "name": "Document To Markdown",
@@ -2604,6 +2529,21 @@
     "created_date": "2026-11-17"
   },
   {
+    "name": "Frame Extraction",
+    "url": "https://github.com/danielrosehill/Frame-Extraction-Plugin",
+    "description": "Video frames: interval, random, keyframes, scene cuts, exact frame lookup, provenance stamps, contact sheets, GUI viewer.",
+    "tags": [
+      "Plugin",
+      "Tool"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-30",
+    "slug": "frame-extraction",
+    "created_date": "2026-11-30"
+  },
+  {
     "name": "Freight Vol Calculator",
     "url": "https://github.com/danielrosehill/Freight-Vol-Calculator",
     "description": "Freight volume arithmetic from a product's external dimensions \u2014 retrieves and cross-checks dimensions from a supplier listing, then pallet quantity across 11 pallet standards, container loads palletised or floor-loaded for 20 ft / 40 ft / HC / reefer / 13.6 m trailer with stated buffers and payload limits, master-carton permutations ranked by units per container, and freight cost per unit from rates you supply. Reproduces published trade figures; holds no rate data and makes no network call.",
@@ -2825,21 +2765,6 @@
     "created_date": "2026-11-10"
   },
   {
-    "name": "Grainger",
-    "url": "https://github.com/danielrosehill/Claude-Grainger-Plugin",
-    "description": "Grainger.com (US industrial MRO) product research \u2014 typeahead and category discovery from a script, price and spec verification from the signed-in browser. Encodes the mapped /ta/v3, /tap/v2 and __PRELOADED_STATE__ surfaces, the facet grammar that filters a category, per-branch stock counts across ~325 branches, and the three distinct ways Grainger refuses a request while returning HTTP 200.",
-    "tags": [
-      "Plugin",
-      "Research"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-10-08",
-    "slug": "grainger",
-    "created_date": "2026-08-17"
-  },
-  {
     "name": "Greeninvoice Ops",
     "url": "https://github.com/danielrosehill/Claude-Green-Invoice-Ops-Plugin",
     "description": "Operational commands and a skill for working with the Green Invoice MCP server \u2014 invoices, clients, expenses, and monthly summaries.",
@@ -2870,34 +2795,6 @@
     "added_date": "2026-11-04",
     "slug": "guava-health",
     "created_date": "2026-11-03"
-  },
-  {
-    "name": "Ha Alarmo",
-    "url": "https://github.com/danielrosehill/HA-Alarmo-Plugin",
-    "description": "Alarmo alarm for HA: sensors, sirens, users, arm",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-11-21",
-    "slug": "ha-alarmo",
-    "created_date": "2026-11-21"
-  },
-  {
-    "name": "Ha Device Metadata",
-    "url": "https://github.com/danielrosehill/HA-Device-Metadata-Plugin",
-    "description": "HA device inventory: install, auto-scan, fill metadata",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-11-21",
-    "slug": "ha-device-metadata",
-    "created_date": "2026-11-21"
   },
   {
     "name": "Habits",
@@ -2984,20 +2881,6 @@
     "added_date": "2026-11-13",
     "slug": "hf-publisher-tools",
     "created_date": "2026-11-13"
-  },
-  {
-    "name": "Hf3d",
-    "url": "https://github.com/danielrosehill/HF3D-Plugin",
-    "description": "Publish 3D assets (GLB/glTF/OBJ/STL) to Hugging Face as a browsable dataset, build a 3D viewer Space, optional Sketchfab mirror.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-11-18",
-    "slug": "hf3d",
-    "created_date": "2026-11-18"
   },
   {
     "name": "Home Assistant Mgmt",
@@ -3135,6 +3018,20 @@
     "created_date": "2026-09-17"
   },
   {
+    "name": "Image Osint",
+    "url": "https://github.com/danielrosehill/Image-OSINT-Plugin",
+    "description": "Photo time series: align handheld shots, dated grids, analyst annotations and PDF imagery assessments (DISK + LightGlue on Modal).",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-11-30",
+    "slug": "image-osint",
+    "created_date": "2026-11-30"
+  },
+  {
     "name": "Image Production",
     "url": "https://github.com/danielrosehill/Claude-Image-Production-Plugin",
     "description": "Image production \u2014 editing, format conversion, batch ops, and filesystem organisation by resolution, aspect ratio, orientation, format, EXIF time, camera, plus dedupe and metadata scrubbing.",
@@ -3161,20 +3058,6 @@
     "added_date": "2026-11-21",
     "slug": "imagemeter",
     "created_date": "2026-11-21"
-  },
-  {
-    "name": "Input Device Mapper",
-    "url": "https://github.com/danielrosehill/Input-Device-Mapper-Plugin",
-    "description": "Identify a Linux input device (gamepad, macro pad, pedal, remote), map each button to its evdev code one press at a time, and look devices up in a shared mapping library.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-11-13",
-    "slug": "input-device-mapper",
-    "created_date": "2026-11-13"
   },
   {
     "name": "IP Cam Lockdown",
@@ -3408,7 +3291,7 @@
   {
     "name": "Israel Shopping",
     "url": "https://github.com/danielrosehill/Claude-Israel-Shopping-Plugin",
-    "description": "Israeli shopping workflows \u2014 find-product orchestrator that runs every channel at once (Zap vendor tables, trusted vendors per category, .co.il search, Amazon-to-Israel and AliExpress landed cost, KSP/Ivory branch stock); tech retailers (Ivory, KSP, Bug, TMS, Plonter), pro-audio specialists (KZPro, Speed of Sound, Halilit, Kley Zemer), Hebrew term resolution, ILS conversion, RRP checks, PN cross-reference, brand identification, and compare-to-local for AliExpress items (AliExpress itself: companion plugin aliexpress-israel-skills).",
+    "description": "Israeli shopping workflows \u2014 find-product orchestrator that runs every channel at once (Zap vendor tables, trusted vendors per category, .co.il search, Amazon-to-Israel and AliExpress landed cost, KSP/Ivory branch stock); tech retailers (Ivory, KSP, Bug, TMS, Plonter), pro-audio specialists (KZPro, Speed of Sound, Halilit, Kley Zemer), Hebrew term resolution, ILS conversion, RRP checks, PN cross-reference, brand identification, and compare-to-local for AliExpress items (AliExpress itself: companion plugin aliexpress-shopper).",
     "tags": [
       "Automation",
       "Documentation",
@@ -3568,20 +3451,6 @@
     "added_date": "2026-08-03",
     "slug": "label-printer",
     "created_date": "2026-07-30"
-  },
-  {
-    "name": "LAN Print Scan",
-    "url": "https://github.com/danielrosehill/LAN-Print-Scan-Plugin",
-    "description": "Print and scan on a local network: discover printers, keep a registry, add driverless CUPS queues, typeset Typst printouts, scan over eSCL, and share it all from one server.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-11-07",
-    "slug": "lan-print-scan",
-    "created_date": "2026-04-30"
   },
   {
     "name": "Laptop Search 1126",
@@ -3860,7 +3729,7 @@
   {
     "name": "Marketplace Estate",
     "url": "https://github.com/danielrosehill/Marketplace-Estate",
-    "description": "Run several plugin marketplaces as one estate: one registry, status, alignment audit, GitHub version-drift checks, moving plugins between marketplaces, registering new ones, and dated estate snapshots.",
+    "description": "Run several Claude Code plugin marketplaces as one estate: registry, status, alignment audit, version drift, moves, snapshots with activity signals and a Sheet export, and merge proposals reviewed in a form.",
     "tags": [
       "Plugin"
     ],
@@ -4161,7 +4030,7 @@
   {
     "name": "Noise Pollution Analysis",
     "url": "https://github.com/danielrosehill/Noise-Pollution-Analysis",
-    "description": "Document indoor noise pollution and analyse recordings with ffmpeg, sox and aubio: hums, tones, drone, impacts, isolation from background.",
+    "description": "Noise analysis: A/C-weighted metrics, spectra, impacts, charts and PDF reports; compare window open vs closed, isolate hums, detect beat, log samples.",
     "tags": [
       "Plugin"
     ],
@@ -4368,20 +4237,6 @@
     "created_date": "2026-08-14"
   },
   {
-    "name": "Personal Planning",
-    "url": "https://github.com/danielrosehill/Claude-Personal-Planning-Plugin",
-    "description": "Personal life planning \u2014 log entries, review progress, set goals, with diary/health/family/house-search/preparedness/personal-dev/inbox variants.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-04-19",
-    "slug": "personal-planning",
-    "created_date": "2026-04-19"
-  },
-  {
     "name": "Perspective Finder Prompt",
     "url": "https://github.com/danielrosehill/Perspective-Finder-Prompt",
     "description": "Claude Code workspace for finding people who hold specific viewpoints within a policy debate, surfacing voices that keyword search misses.",
@@ -4486,7 +4341,7 @@
   {
     "name": "Procurement Tools",
     "url": "https://github.com/danielrosehill/procurement-tools-plugin",
-    "description": "Product research and procurement skills with a particular focus on technical specification conformance \u2014 does this part actually meet the requirement, and can you show your working. Marketplace-agnostic: spec definition from a vague want or a photograph, annotated search vocabulary, versioned spec-as-code, manufacturer datasheet retrieval, UPC/EAN/GTIN lookup from a trading name, cross-region part-number equivalence, conformance evaluation matrices, bills of materials and RFQ packages. A seller quote loop: identify vendors and workshops, shortlist reputable sellers, message them by WhatsApp or email (with a reference photo when fit matters), check replies, compare quotes. Plus the surrounding process: intake, research, compare, evaluate, recommend, market-check, spec-driven market landscape surveys, live price/delivery scanning through your own VPN egress, preference memory and hardware-rig profiling. Hands off to the marketplace-specific plugins (shopping, israel-shopping, amazon, aliexpress-israel-skills) once a question becomes about a particular shop.",
+    "description": "Product research and procurement skills with a particular focus on technical specification conformance \u2014 does this part actually meet the requirement, and can you show your working. Marketplace-agnostic: spec definition from a vague want or a photograph, annotated search vocabulary, versioned spec-as-code, manufacturer datasheet retrieval, UPC/EAN/GTIN lookup from a trading name, cross-region part-number equivalence, conformance evaluation matrices, bills of materials and RFQ packages. A seller quote loop: identify vendors and workshops, shortlist reputable sellers, message them by WhatsApp or email (with a reference photo when fit matters), check replies, compare quotes. Plus the surrounding process: intake, research, compare, evaluate, recommend, market-check, spec-driven market landscape surveys, live price/delivery scanning through your own VPN egress, preference memory and hardware-rig profiling. Hands off to the marketplace-specific plugins (shopping, israel-shopping, amazon, aliexpress-shopper) once a question becomes about a particular shop.",
     "tags": [
       "Documentation",
       "Plugin",
@@ -4845,7 +4700,7 @@
   {
     "name": "Shopping",
     "url": "https://github.com/danielrosehill/Claude-Shopping-Plugin",
-    "description": "Region-specific consumer shopping primitives \u2014 find products, compare local vendors, check availability, and generate ranked purchase recommendations. Ships variant scaffolds per supported region and a provisioning skill for fresh shopping workspaces. Marketplace-specific research (Amazon, AliExpress, B&H Photo, Sweetwater, Grainger) now lives in dedicated per-marketplace plugins; the marketplace-plugins skill is the roster.",
+    "description": "Region-specific consumer shopping primitives \u2014 find products, compare local vendors, check availability, and generate ranked purchase recommendations. Ships variant scaffolds per supported region and a provisioning skill for fresh shopping workspaces. Marketplace-specific research (Amazon, AliExpress, B&H Photo) now lives in dedicated per-marketplace plugins; the marketplace-plugins skill is the roster.",
     "tags": [
       "Agent Workspace",
       "Plugin",
@@ -4916,21 +4771,6 @@
     "added_date": "2026-11-29",
     "slug": "skill-packaging",
     "created_date": "2026-11-29"
-  },
-  {
-    "name": "Skill This",
-    "url": "https://github.com/danielrosehill/Skill-This",
-    "description": "Turn a workflow into a reusable skill, or improve an existing one with what you just learned, and publish it.",
-    "tags": [
-      "Automation",
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-11-05",
-    "slug": "skill-this",
-    "created_date": "2026-11-05"
   },
   {
     "name": "Skills Pusher",
@@ -5168,21 +5008,6 @@
     "created_date": "2026-04-29"
   },
   {
-    "name": "Sweetwater",
-    "url": "https://github.com/danielrosehill/Sweetwater-Plugin",
-    "description": "Sweetwater (sweetwater.com) marketplace research \u2014 price, stock, item ID, Certified Open Box and Gear Exchange offers read from Exa's cache because live pages sit behind a HUMAN/PerimeterX wall, with parsers for its spaced price markup, financing traps and discontinued pages, and cache-age warnings on every figure.",
-    "tags": [
-      "Plugin",
-      "Research"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-11-21",
-    "slug": "sweetwater",
-    "created_date": "2026-11-21"
-  },
-  {
     "name": "Synology Manager Plugin",
     "url": "https://github.com/danielrosehill/synology-manager-plugin",
     "description": "Claude Code plugin for administering a Synology NAS over SSH, with guided first-run setup, persistent context and commands for shares, volumes, mounts and storage monitoring.",
@@ -5246,20 +5071,6 @@
     "added_date": "2026-04-30",
     "slug": "system-recovery-mode",
     "created_date": "2025-12-27"
-  },
-  {
-    "name": "Task Queuer",
-    "url": "https://github.com/danielrosehill/Claude-Task-Queuer-Plugin",
-    "description": "Repo-based task queueing system with categorisation and prioritisation. Scaffolds a planning/ folder, logs tasks (single, batch list, or voice-transcribed), buckets them by category, and hands prioritised work off to the repo's orchestration agent.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-04-20",
-    "slug": "task-queuer",
-    "created_date": "2026-04-20"
   },
   {
     "name": "Tasker Adb",

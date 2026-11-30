@@ -1,6 +1,6 @@
 {
-  "last_built": "2026-11-29T14:44:16",
-  "total_repos": 388,
+  "last_built": "2026-11-30T17:41:20",
+  "total_repos": 375,
   "total_tags": 22,
   "repo_manifest": {
     "Adb Ops": "eac6b257680fdf22edc3aab5756d5735",
@@ -33,7 +33,6 @@
     "AI-Human Attribution Adder": "0f8c884ee31a88612916cc412b208443",
     "Air Quality Toolkit": "d8f31dae90df0b1915c0ca5d7ccc5648",
     "AliExpress Israel Skill": "2d3056b59359df9ed8d8bf391053e540",
-    "Aliexpress Israel Skills": "f0720a3b953d282c52eee5d51f68ae05",
     "Aliexpress Shopper": "25526c71577e36de8d08bb485337b596",
     "Amazon": "d8ca80f97f2ed4338619ff7338aa09e4",
     "An Ode To Claude": "422143d78a3227a2cbee891c66497559",
@@ -42,7 +41,6 @@
     "Audio Production": "cf30b214be46f858a187eec9108eff26",
     "Audio Voice Id": "842dbb86ff21e351f1acf9ea183080ba",
     "Avp Music Video": "611250c44dacf459e91673e4a98fc4c2",
-    "Background Removal": "c767b293ede07ee91ac10d3821b4e84e",
     "Backup Planner": "6d71b5559a4988abc7d0ef406089c001",
     "Bash Alias Manager Claude": "22b7f92646f7baf85170424537d3512b",
     "Batch ClaudeMD Repo Creator": "16273bde7f75761a1b3c815888174e4a",
@@ -141,19 +139,17 @@
     "Cool Claude Code Stuff": "2f55aa29b1e2494720692bbabf23be78",
     "Copyq Scripting": "1b01a6b99355e7331f07f721e87c2a10",
     "Custom Model Planning": "3aaef70a07f9ac3e7caa8aa33f2697ce",
-    "Daniel Rosehill": "0c766ca41941ad8745889686e07a1835",
-    "Data Analyst": "14abaa41fb1aab6cceba71b0e93d5b9c",
     "Data Annotation": "b1f6a7c3934b13212219a548c85afd5a",
     "Data Transformations": "ca2d1dc831ca38c33a4ce7de7b2eb3c9",
+    "Data Utils": "0acce3ee4ce0c04d771428630792cb87",
     "Data Visualisation And Publishing": "df8495ad6f5f3ae65685ba67aa574826",
-    "Data Wrangler": "6adc5a7c8d88b06511d4c43a8d99cacd",
     "Debugging": "e7e1b5067a5cd1a87b08bb4f65c473da",
     "Decision Evaluation Framework": "4b92ef13f512620aab55a9d67077b4c7",
     "Decision Flowcharts": "e6130e33eb3a8b3710d3db049a89d153",
     "Declaude": "d65e21c47285dc215b1898443438bb31",
     "Declutter Genie": "77ffe2a78edf5647183771fa3968ea35",
+    "Dehashed": "3cc7ac24294def17efcedea676631c1e",
     "Desktop Ops Workspace Template": "915e1aa7b93c309d0c111c919caaf066",
-    "Dev Debugger": "0be9c835b4a28ae9caf3339484f88b41",
     "Dev Project Docs": "973dab38c72220408d5e42edaf9c4b2a",
     "Dev Tools": "eba628b060b8232b41c874cd1e6b6733",
     "Device Mappings": "74d357aaaee80388f41455e05762bc6f",
@@ -162,7 +158,6 @@
     "Digital Evidence": "550c884fd9b646ee98d396038b15dc21",
     "Docker Manager": "f47524a56580d73b25c4e72ad7f4c77d",
     "Document As You Go": "3d20716e56604fa27f3ebe7175c54dfc",
-    "Document Nudge": "aae9a0e0186fb4b91bf406b8d4efcd07",
     "Document To Markdown": "bf9676967af5920c67d0ab2ab66640ad",
     "Docx Redline": "481e462614af3f43986d6841e4301a48",
     "Dolphin AI Actions": "8e6c2a6127daaceafb11ecf060f117dc",
@@ -178,6 +173,7 @@
     "Filesystem Organiser": "77017bd64020cd801ec153cb8bd43b8f",
     "Flow Control": "680cd539df9b5cf1207e82c287c5c816",
     "Folder Tree Templates": "bebc05b9f086426f17bf6e0a027d93cf",
+    "Frame Extraction": "0a6a38de7954753c19a983bbe090bd10",
     "Freight Vol Calculator": "dceb7d9ec335154216e610eb7c3078b9",
     "Gemini Skill Builder": "885269b38e59d4fc466cd3db4dc6fb60",
     "General Dev Plugin": "32455802bf42d53b19c150a64bff59e1",
@@ -193,18 +189,14 @@
     "Google Photos": "5af0bcb2fbd47d451ad4357c297c1cbc",
     "Gpg Ops": "6de7fedde850480ce5555fc272982baa",
     "GPU Research Notebook": "278d9af95d7a437ca955cab8a2b8e20a",
-    "Grainger": "d840e099d570ed7b27caf8200c8e35a2",
     "Greeninvoice Ops": "43f54468e0caf3feadd51f14a415d201",
     "Guava Health": "1f85b7d4504800d7226c2b415a52a905",
-    "Ha Alarmo": "75dbb0bb62af15a385463a4e05ccb336",
-    "Ha Device Metadata": "dc5e65ae21985eaa8ac15ba905d90d32",
     "Habits": "197480381c7131c2228c7160b7a51911",
     "Hardware Auth Keys": "0a82445576d87c69881febeab5e50ebb",
     "Hardware Id Annotation": "9a7fea455678d47632e1ce0da185919f",
     "Hardware Spec Assembly": "e1f98860f643a9b5f5dafe20dc6c2ce9",
     "Hebrew AI Tools": "c8acb0a39924db0d1985b35ed9685eac",
     "Hf Publisher Tools": "8f0be6c4708ef035d8167509b1f28310",
-    "Hf3d": "8a6b921cfccc2a4eed848faf1974f87b",
     "Home Assistant Mgmt": "e0969d8c4b1ed27ce6d7e2e381d0078a",
     "Home Audio": "31790a5c24db5abda4504bb02b9b438f",
     "Home Folder Claude MD": "8e7493a949dd49650b312776b34a557f",
@@ -214,9 +206,9 @@
     "Html Email Designer": "7c0eceb8bde7d5bc3c6c4bb1e6fdf094",
     "Ideation Planning": "cce213dee7e20f23ecf74b51ace6c18b",
     "Ikea Israel": "6007b18ce7c9d22d95a9bc53178871ee",
+    "Image Osint": "1cfd0eacfb385de42edf11e4deff9f42",
     "Image Production": "2565e454e2cb5552695464cdcc23f726",
     "Imagemeter": "9c89a30117fdc0bb82b962d6c4b780be",
-    "Input Device Mapper": "004c759472fe94ff2006081a9901890d",
     "IP Cam Lockdown": "ede0175dcd89233cd62ebab3a6043cb8",
     "Israel Agent Skills": "a3d394e8cd027a3d4b944cd54a2021a9",
     "Israel Agent Skills Dev Index": "e50519415281a38eafcf12fa2a2ca57d",
@@ -232,7 +224,7 @@
     "Israel Post": "9f491d0aea21042f4f0bf704db788d72",
     "Israel Property Research Skills": "88ce078357d5850cb071ee0b22c7e34c",
     "Israel Research Skills": "a6eb328bce649ef1e9c3516e0d451450",
-    "Israel Shopping": "fbf34048c797832396bcfc503d97b53e",
+    "Israel Shopping": "48c57005eb5036c509d3b13ad968fd5b",
     "Jewish Texts Reference": "c21fa42033876f7dff243b19c9bb1048",
     "Jewish Utilities": "c2e1de5b4b64159c3bceadc6e5e7fde9",
     "Kaizen": "167068d1bd01adc2c1a544c1f811e290",
@@ -243,7 +235,6 @@
     "Kdp Publishing": "4b822c7a227ca1d88dfef735e378167e",
     "Knowledge Documentation": "1fe7a5449377b3d49396171fa3425400",
     "Label Printer": "4f80a3346288cbc2b63f04eaca1c4d66",
-    "LAN Print Scan": "24d1505198fbcebc12722f5e1f49846e",
     "Laptop Search 1126": "c9049229df39f4595ea929f193a87abe",
     "Learning": "bdd5fc3bf3541fd8ce6c699c6bbd7dcc",
     "Legal Investigative": "81e63590037a6a40de7d2185dfcc215b",
@@ -262,7 +253,7 @@
     "Long Form Content Workspace Template": "c45f52dd5beac972d77abf6f432522e6",
     "Maccabi Online Skills": "cb02af098f5efdbf0f6d471b4962fd9f",
     "Macro Deck": "4a89483cac00001964b74f7630f0e844",
-    "Marketplace Estate": "525eb076d30e56713769f7107e257c96",
+    "Marketplace Estate": "ffb1fa0501b846dff8211a09ada27a6a",
     "Marketplace Guide": "ee78ee2f74c3a7581e557102755aed71",
     "Matrix Client": "bfb6d61f6809e1ccfacab33f3c17fc7c",
     "MCPM Claude Code Docs": "fa5fab7f544ebc1eadb07ea4723e0010",
@@ -283,7 +274,7 @@
     "News Brief": "692eb6b57bc00f73f30ed8ed9878ee12",
     "Nfc Ops": "5544aa35d39ac7d727060b9f01fb74e5",
     "No Wheel Inventions": "614fc5725b5efc3d6fedb8b58a65f35d",
-    "Noise Pollution Analysis": "eb417ec01611a6c494e6d938696edea3",
+    "Noise Pollution Analysis": "bd1019caeb251c99fb5fd7887dd90430",
     "Non-Code Claude Code": "3ba4e338aa928549e7934531a98394db",
     "Novelty Text Editor": "3fb14bc82bd53d49087d05849e53d5fa",
     "Obd Diagnostics": "38855030276e0fe3191602de86e4ff0f",
@@ -297,7 +288,6 @@
     "Panel Of Claude": "1cf459e6224c37aac761a65e21de2c54",
     "Passive Aggressive Pa": "1bc6bba608737dc37ecaba218a5e6419",
     "Personal Context": "d399681cd615db1e2b4d9a4445e82d8f",
-    "Personal Planning": "088b188492390a67cc3df4e50f2e5216",
     "Perspective Finder Prompt": "4d4cfbac30d8f064e291934e8e32ca4a",
     "Pipewire Audio": "579c0230ef9b687b967a9619063c1e00",
     "Plugin Vault": "f087cc7a66bec4e08c1e3f63b1d52a97",
@@ -305,7 +295,7 @@
     "PR & Media Work": "344e9495f091a75a7ee98f8813a8cf07",
     "Print Shop": "e97833e3c365c843a577404c8288c39d",
     "Private And Public Claude MD": "9ce45ac8195ae67866f3328dcbcc0797",
-    "Procurement Tools": "ee6d5b844c3dcb870b4a5964d27c73cc",
+    "Procurement Tools": "b1ce409d019a2a2a01f96630383f40c2",
     "Programmatic Doc Generation": "213cb643413b00dc56f68d2af85f0a3e",
     "Prompt Engineering Library": "6ee892fe839350687bdf4ac1d15e9d13",
     "Proxmox Mgmt": "8352d6cf5ebe933848c0d9e107058874",
@@ -329,12 +319,11 @@
     "Screenshotting": "9dfd927e8551ae151da6a2e5dbff9b01",
     "Security Auditor": "77317fdc048c7c0e5682c6980b34894a",
     "Server Management Plugin": "f1f0f1f09e8834f41cb0a8e80657c04a",
-    "Shopping": "ad36f0d01ef979cef2846d5cd2294c8e",
+    "Shopping": "9ad3cc28e0b3c7ae74431d3d5a717d5d",
     "Site Skill Builder": "3e2174a83c1a8818efaa688ae19b2136",
     "Skill Creation Research": "88f0c50ab8e90e60823d055a1fcf2523",
     "Skill Genie": "9a720cec3f6e60f3b57abe8c52f42895",
     "Skill Packaging": "7da21bc6eda22858bd85ac9b46b2b90f",
-    "Skill This": "a1edf9cda231b9391c1200f441a1965b",
     "Skills Pusher": "0eeaa8252f7bdbb184fbb30bff141fac",
     "Smart Home": "ec370eebfe2043dd5a25133b334a01cf",
     "Smithery Claude Code MCP Jumpstarter": "01f067df002274e3998e42b9d019b8f5",
@@ -351,12 +340,10 @@
     "Start Here": "3b4714f2e82e4c0ab9acd825f979240f",
     "State Of Claude Context 0426": "d1954ace494ebcf5c241dc0518ff125e",
     "Style Switcher": "a19ce335d9769ba05a27a69176b924b5",
-    "Sweetwater": "a3fec78ecdf6a838d1e99673a209c49e",
     "Synology Manager Plugin": "ef37282d35d5dddfe8c21c5f053e88a5",
     "Synology Mgmt": "53d362861bcb1d7228f846ef286bb079",
     "Synthetic Data": "f6f6ff4c3f38e289240204a5d41384b6",
     "System Recovery Mode": "e4b1bf9ffc77ed4ee768e4d57e2ef632",
-    "Task Queuer": "72bc01386d56ff7202b305be7a5ed115",
     "Tasker Adb": "1b9e52a8cf7a1591031af7ff8d57917b",
     "Taxonomy Creation": "e057e1a0d53bc9ee8ecb3404080856ea",
     "Teach This Repo": "96067f394d2e0e3ee6b11024123477e0",
@@ -393,49 +380,6 @@
     "Zigbee Home Maintenance": "ba03f10b0b08bea540fa518f15073dc5"
   },
   "history": [
-    {
-      "date": "2026-10-08T11:43:14",
-      "changes": [
-        {
-          "type": "added",
-          "repos": [
-            "Anonymisation Assistant",
-            "Audio Voice Id",
-            "Brainstorm Solutions",
-            "Chatgpt Importer",
-            "Conda Manager",
-            "Context Toolkit",
-            "Diary Planner",
-            "Docker Manager",
-            "Eml Toolkit",
-            "Eval Runner",
-            "Filesystem Organisation",
-            "Github Research",
-            "Grainger",
-            "Hebrew Correspondence",
-            "Ikea Israel",
-            "Kaizen",
-            "Learning",
-            "Linux Desktop Mgmt",
-            "Linux Server Mgmt",
-            "Mqtt Observability",
-            "Stack Search",
-            "Tech Research",
-            "Timemark",
-            "User Manual"
-          ]
-        },
-        {
-          "type": "modified",
-          "repos": [
-            "Aliexpress Shopper",
-            "Israel Agent Skills",
-            "Procurement Tools"
-          ]
-        }
-      ],
-      "total_repos": 265
-    },
     {
       "date": "2026-10-15T12:30:31",
       "changes": [
@@ -1656,6 +1600,53 @@
         }
       ],
       "total_repos": 388
+    },
+    {
+      "date": "2026-11-30T17:41:20",
+      "changes": [
+        {
+          "type": "added",
+          "repos": [
+            "Data Utils",
+            "Dehashed",
+            "Frame Extraction",
+            "Image Osint"
+          ]
+        },
+        {
+          "type": "removed",
+          "repos": [
+            "Aliexpress Israel Skills",
+            "Background Removal",
+            "Daniel Rosehill",
+            "Data Analyst",
+            "Data Wrangler",
+            "Dev Debugger",
+            "Document Nudge",
+            "Grainger",
+            "Ha Alarmo",
+            "Ha Device Metadata",
+            "Hf3d",
+            "Input Device Mapper",
+            "LAN Print Scan",
+            "Personal Planning",
+            "Skill This",
+            "Sweetwater",
+            "Task Queuer"
+          ]
+        },
+        {
+          "type": "modified",
+          "repos": [
+            "Israel Shopping",
+            "Marketplace Estate",
+            "Noise Pollution Analysis",
+            "Procurement Tools",
+            "Shopping"
+          ]
+        }
+      ],
+      "total_repos": 375
     }
   ]
 }
