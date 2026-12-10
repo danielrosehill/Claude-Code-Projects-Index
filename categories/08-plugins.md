@@ -41,14 +41,7 @@ Dev-tools — scaffold repos, multi-agent QA review, templatize. Session-handove
 ### Kaizen
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Kaizen) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Kaizen for mature codebases: atomic improvements, one commit each, tracked pass by pass from a baseline. Init, intake, step, pass skills.
-
----
-
-### Kaizen Please
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Kaizen-Please) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-Kaizen for any project, not just code: small steps, a shared journal, reviews, the agent's Kaizen thoughts as PDF.
+Kaizen for any project, code or not: break work into small steps, take them one at a time, keep a shared journal and review progress, with a code track that ships each improvement to a working codebase as one verified commit.
 
 ---
 
@@ -61,24 +54,10 @@ Foundational workspace — setup, context management, report parsing, inventory,
 
 ## Meta & Context
 
-### Personal Context
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Personal-Context-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-Builds and maintains a persistent, portable background context layer about the user — intake interview, ingestion of material they already have, gap analysis, scoped retrieval, maintenance and export. Plain markdown entries in a store the user owns, read through declared scopes and sensitivity levels; explicitly does not use model-managed memory. Ships the Portable Context Contract so issue-scoped workspaces can read it without re-asking who the person is.
-
----
-
 ### Plugin Vault
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Vault) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Meta-plugin for per-project activation of dormant plugins and MCP servers from a personal vault. Mitigates user-level eager skill description loading.
-
----
-
-### User Memory
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-User-Memory-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-Backend-agnostic persistent user memory for Claude Code. Ships a save/recall/commit contract with personal/work context routing; defaults to the `memory` upstream on an MCP gateway, or bring your own memory MCP via a workspace memory-config.md.
 
 ---
 
@@ -120,13 +99,6 @@ Check what people are actually saying about a topic, product, or provider by sea
 ---
 
 ## AI & Prompts
-
-### AI Attribution
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-AI-Attribution-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-AI transparency — document human vs AI contributions, add attribution, audit provenance.
-
----
 
 ### AI Engineering
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-AI-Engineering-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
@@ -196,7 +168,7 @@ Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denois
 ### Video Editing
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Video-Editor-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Video editing, transcoding, video processing, and multimedia workflow automation. Two-tier workspace (index + project), per-user data store, and a growing set of ffmpeg/MLT/Kdenlive primitives.
+Video editing on the local machine (Kdenlive, melt, ffmpeg render profiles, transcodes, silence cutting, subtitles, loudness, NAS sync) plus GPU-heavy and long jobs offloaded to Modal (AI voice cleanup with Sidon, intro/outro renders) with a reusable job-script library.
 
 ---
 
@@ -219,7 +191,7 @@ Knowledge documentation — index, cross-link, build taxonomy, version docs, wit
 ### Technical Docs
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Technical-Docs-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Technical documentation — READMEs, reference docs, changelogs, environment docs, with api-reference/code-docs/environment-docs/dev-notebook variants.
+Technical documentation workflow: README authoring, reference docs, changelogs, tech-stack capture, markdown conversion, fix-note archival, licensing, badges and human-AI attribution notes, with api-reference/code-docs/environment-docs/dev-notebook workspace variants.
 
 ---
 
@@ -279,7 +251,7 @@ Organising therapy reflections — pre/post-session notes, goal tracking, and tu
 ### Smart Home
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Smart-Home-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Smart home — Home Assistant and Plex media server ops, with HA/media-server workspace variants. Multi-room audio is in home-audio.
+Smart home primitives: Home Assistant health and maintenance, Plex+NAS media server, MQTT broker monitoring and publishing, Zigbee network onboarding, plus a skill that scaffolds a smart-home workspace. Multi-room audio lives in home-audio.
 
 ---
 
@@ -295,16 +267,16 @@ Filesystem organisation — scan, dedupe, cleanup, rename, sort for local direct
 ### Folder Tree Templates
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Folder-Tree-Templates) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Dated folder-tree templates (months, year/month, year/month/day, flat DDMMYY, current-and-past): seed them, restructure existing trees into them, sort files by metadata date. Your own templates live in a private overlay.
+Folder trees by date, file type, resolution, aspect ratio or drafts/final; composable; local, mounted or rclone.
 
 ---
 
 ## MCP & Infrastructure
 
-### Unofficial MCP Builder
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Unofficial-MCP-Builder-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+### MCP Development
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/MCP-Development-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Author and maintain unofficial MCP servers for third-party APIs that don't ship one. Generate a server from the vendor's API docs verified against the live API with your own key, detect upstream drift on a schedule, and smoke-test against real operations. Bound by a committed api-surface.yaml recording what the API actually does versus what its docs claim. Publishes to npm.
+MCP server development: build, maintain and test MCP servers. First track: unofficial servers for third-party APIs that don't ship one, generated from the vendor's docs, verified against the live API with the user's own key, kept in sync as the upstream drifts, smoke-tested against real operations and published to npm.
 
 ---
 
@@ -335,15 +307,6 @@ A second spam filter for pseudospam (outreach produced at scale, dressed up as p
 
 ---
 
-## Agent To Agent
-
-### Multisession
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Multisession) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-Run many Claude sessions: handover, layouts, crash restore, notify and remote machines. Start sessions, hand work over with a confirmed receipt, tile Konsole, restore after a crash, guard against losing windows, reach the user by desktop or phone, and work on other machines.
-
----
-
 ## Air Quality
 
 ### Air Quality Toolkit
@@ -363,6 +326,13 @@ Skeptical analyst toolkit for long reports — READ/SKIM/SKIP verdicts, structur
 ---
 
 ## Android
+
+### Find My Device
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Find-My-Device) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Ring your Android phone via Google Find Hub in the browser.
+
+---
 
 ### Tasker Adb
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Tasker-ADB-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
@@ -398,6 +368,15 @@ Plan, document, and implement a backup and data-protection strategy for the curr
 
 ---
 
+## Bash
+
+### Shell Aliases
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Shell-Aliases-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Bash aliases and z (zoxide) jump aliases via zalias: add, list, remove; setup installs zoxide + zalias.
+
+---
+
 ## Bios
 
 ### Bios Tuning
@@ -422,6 +401,15 @@ Bluetooth on Linux from the command line, because the desktop pairing dialogs ar
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Long-Form-Content-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Produce books, long-form research reports, screenplays and audiobooks with teams of subagents. One pipeline (definition, planning, parallel unit drafting, review), then a production stage per type: print handoff, PDF, Fountain, or spoken script + per-chapter TTS + chaptered m4b. Consistency is carried by a style guide, per-unit briefs and a continuity ledger, and a seam reviewer checks every join between units. Researched non-fiction route (per-chapter fact files, cut-only fact verifiers) and a supervised OpenRouter route with a dated model ledger. Successor to book-writing.
+
+---
+
+## Books
+
+### Book Recs
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Book-Recs) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Book recs from your own reading history: Goodreads/Amazon import, verdicts, taste profile, 'more like this', and finding a Prime copy.
 
 ---
 
@@ -454,10 +442,10 @@ Manage BTRFS snapshots via snapper and btrfs from Claude Code — create, list, 
 
 ## Business
 
-### Business Idea Eval
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Business-Idea-Eval-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+### AI As Judge
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/AI-As-Judge-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Evaluate, refine, and develop business ideas through structured lenses — VC review, TAM, B2B/B2C fit, assumptions, objections, hardware feasibility, dev specs, timelines, social impact — plus an LLM council pattern (subagents or Karpathy clone), synthesis, and Typst PDF outputs for internal and public-facing docs.
+AI as judge: structured judgement and feedback on things you bring it, through defined lenses, scorecards and an LLM council. First use case, business ideas: VC review, TAM, B2B/B2C fit, assumptions, objections, hardware feasibility, dev specs, timelines and social impact, an LLM council (subagents or Karpathy clone), synthesis, and Typst PDF outputs for internal and public-facing docs.
 
 ---
 
@@ -472,10 +460,10 @@ Manage one or more Buttondown newsletters from Claude Code — multi-newsletter 
 
 ## Certification
 
-### Spec Led Certification
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/spec-led-certification-plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+### Professional Development
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Professional-Development-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Choose a professional certification specification-first rather than market-first. create-workspace stands the search up as a private GitHub repo instantiated from the Spec-Led-Certification template, so it survives the machine and its git history shows when the scorecard was frozen relative to when the research ran. Three entry points for the three situations — start-search onboards and runs the full intake, rerun-search archives the previous run and reports what moved in the market, update-profile changes what is stored about you and marks the scorecard stale. Intake writes five dated profile files — subject, current position read from evidence, learning preferences, objectives and standing positions, money and time — a weighted scorecard is derived from those alone and frozen before any credential is looked up, then candidates are scored against it with a source tier and confidence tag on every number. Hard requirements exclude rather than score down. Emits a ranked comparison and a Typst PDF whose figures are computed from the CSVs at compile time. All state is written to the working directory, never to an agent memory store.
+Professional development decisions run as structured, evidence-led workflows. First use case, spec-led certification: choose a professional certification specification-first rather than market-first. Intake writes dated profile files (subject, current position read from evidence, learning preferences, objectives, money and time); a weighted scorecard is derived from those alone and frozen before any credential is looked up; candidates are then scored against it with a source tier and confidence tag on every number, hard requirements excluding rather than scoring down. start-search, rerun-search and update-profile cover first runs, market re-sweeps and profile changes; create-workspace keeps each search in a private GitHub repo from the Spec-Led-Certification template. Emits a ranked comparison and a Typst PDF computed from the CSVs. All state lives in the working directory, never in an agent memory store.
 
 ---
 
@@ -497,26 +485,10 @@ Import a ChatGPT conversation into local files via the browser. Captures the ful
 
 ## Claude Code
 
-### Rudder
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Rudder) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-Collection of utilities to smoothen Claude Code UX: log/blocker capture, plugin/MCP primitives, repo and docs spawning, and the canonical user-data storage convention. (Context skills moved to Context-Mgmt, session-hopping skills to Claude-Hopper.)
-
----
-
 ### Style Switcher
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Style-Switcher) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Persona-recipe library for swapping Claude into themed personalities (Daredevil, Jaded IT, Reluctant, Chatty, Philosophical, Operational, Dubious, Hyper Creative, Approval Needed, Visionary, Claude FM, Claude Bouncer). Each recipe ships a banner image and sound effect, and applies via either a managed block in ~/.claude/CLAUDE.md or a repo-sandbox mode that holds the user CLAUDE.md aside.
-
----
-
-## Claude MD
-
-### User Context File
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/User-Claude-MD-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-Manage the user-level ~/.claude/CLAUDE.md and its chunked ~/.claude/context/ directory — audit, chunk, list, and edit global Claude Code user context for token efficiency.
 
 ---
 
@@ -543,7 +515,7 @@ Software evaluation tables, scoring and quadrants: tick/cross or short-descripto
 ### Context Mgmt
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Context-Mgmt) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Measure and trim what a fresh agent session loads, checkpoint cluttered sessions, chunk CLAUDE.md, and sync CONTEXT.md with CLAUDE.md.
+Context management for Claude Code: trim what a fresh session loads, chunk repo and user-level CLAUDE.md, keep CONTEXT.md in sync, and build, recall and maintain the user's own background context and memory.
 
 ---
 
@@ -598,15 +570,6 @@ Streamline programmatic data ingestion against sites and apps that don't ship a 
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Data-Visualisation-And-Publishing-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Create static and interactive data visualisations for reports, repos, and data storytelling. Purpose-organised inventory of 60+ validated open-source tools as a head start — static figures (Matplotlib, Seaborn, ggplot2), web charts (Chart.js, ECharts, Plotly.js, ApexCharts, Highcharts), high-perf (uPlot, Perspective, Lightweight Charts), bespoke (D3, Observable Plot, Vega/Vega-Lite, visx, Victory), Python/R apps (Bokeh, Dash, Altair, Streamlit, Gradio, Shiny, D-Tale, Briefer, Preswald), storytelling (Vizzu, VChart, vue-data-ui, SandDance), graphs (G6, sigma.js, Cytoscape, Gephi, Graphviz, GoJS, 3d-force-graph, Constellation), maps (deck.gl, react-map-gl, Leaflet, MapLibre, OpenLayers, folium, react-globe.gl), mobile (fl_chart, F2), BI (Superset, Metabase, Grafana, Kibana, Redash, Chartbrew), diagrams-as-code (Mermaid, PlantUML), domain-specific (Iris, QuantInvestStrats, XCharts, BizCharts, Tablesaw).
-
----
-
-## Datasets
-
-### Data Annotation
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Data-Annotation-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-General-purpose data labelling and annotation: design annotation schemas, set up annotation UIs (Label Studio, private Hugging Face Spaces), set up individual jobs, run human, model or voice annotation, and pull results back. Private settings live in a user overlay.
 
 ---
 
@@ -666,21 +629,23 @@ Companion plugin for the donetick-mcp server. Bundles the MCP and adds skills fo
 
 ## Education
 
-### Teach This Repo
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Teach-This-Repo-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+### Code Education
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Code-Education-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Uses a real code repository in reverse for developer education: assesses the learner's profile, builds a teaching plan grounded in the repo, writes lessons and file-by-file analyses with code samples drawn from the source, supports interactive Q&A, and typesets any of it as a PDF via Typst.
+Code education from real repositories: assesses the learner's profile, builds a teaching plan grounded in the repo, writes lessons and file-by-file analyses with code samples drawn from the source, supports interactive Q&A, and typesets any of it as a PDF via Typst.
+
+---
+
+## Egress
+
+### Vpn Ops
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/VPN-Ops-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+VPN and Tor egress proxies for agent tools and browsing: fail-closed WireGuard containers (Windscribe, any provider), several countries per container, plus Tor.
 
 ---
 
 ## Email
-
-### Email Batcher
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/EmailBatcher) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-Batch client email updates into one daily/weekly digest: a team queues updates, a server sends them on schedule, urgent ones go at once.
-
----
 
 ### Html Email Designer
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-HTML-Email-Designer-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
@@ -707,10 +672,10 @@ Two-way file exchange between you and Claude: from-human/ and from-agent/ folder
 
 ## Fine Tuning
 
-### Custom Model Planning
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Custom-Model-Planning-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+### AI Model Development
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/AI-Model-Development-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Plan small custom models and fine-tunes, then save training recipes privately and run them on Modal, RunPod or local Unsloth.
+The AI model development plugin: plan small custom models and fine-tunes (Hub check, research, spec), design schemas and run data annotation (Label Studio, private Hugging Face Spaces, in-session, batch or voice), then save training recipes in a private repo and run them on Modal, RunPod or local Unsloth, customised from user overlays that survive updates.
 
 ---
 
@@ -787,7 +752,7 @@ Semantic GitHub repo discovery for reusable components. Search, rank, overview, 
 ### Github Ops
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/GitHub-Ops-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-GitHub master repos, bulk ops and safe repo primitives: master repos with app/site repos as submodules (new or consolidated), plugin + companion workspace and template repos, bulk topics/visibility/archive/rename, bulk pull/push, exists/list/create/delete.
+GitHub master repos, bulk ops and safe repo primitives: master repos with app/site repos as submodules (new or consolidated), plugin + companion workspace and template repos, bulk topics/visibility/archive/rename, bulk file changes, cross-repo search, hygiene audit, CI/deploy status, PRs, Actions secrets and labels/rulesets, bulk pull/push, exists/list/create/delete.
 
 ---
 
@@ -886,15 +851,6 @@ Manage a Home Assistant instance via SSH and the HA REST API — guided first-ru
 
 ---
 
-## Hooks
-
-### New Task Split
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/New-Task-Split) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-Auto-/clear on a new task: local ONNX classifier moves unrelated prompts to a fresh session. claudehook trial launcher, install, toggle, update-model, remove.
-
----
-
 ## Huggingface
 
 ### Hf Publisher Tools
@@ -950,7 +906,7 @@ Stock counts, aisle/bin and prices across IKEA Israel's 5 branches.
 ### Israel Agent Skills
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Israel-Agent-Skills-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Claude Code agent skills for Israel-specific workflows: emergency readiness utilities, medicine and drug registry lookups, Kol Zchut rights lookups, municipal and transport information, and regional lookups. For Hebrew correspondence and typography see the rtl-skills plugin.
+Israel utilities for Claude Code: Hebrew and Israel-specific lookups, civic and consumer workflows (including cancelling Israeli subscriptions via netek.co.il), healthcare, travel and emergency-readiness skills.
 
 ---
 
@@ -965,6 +921,13 @@ Israeli FOI requests (חופש המידע): right authority, Hebrew draft, filin
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Israel-GIS-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Israeli GIS: query Jerusalem's open map layers, and find the GIS for any Israeli city or national body.
+
+---
+
+### Israel Gov Contact
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Israel-Gov-Contact-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Contact Israeli government and municipal offices through their own channels: Hebrew letters, official web forms with fields mapped, reference numbers recorded. Starts with the Jerusalem Mayor's office.
 
 ---
 
@@ -1010,13 +973,6 @@ Maccabi Online (Israel health fund) portal: meds, appointments, doctor messages,
 
 ---
 
-### Netek Disconnect
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/netek-disconnect-plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-Cancel Israeli service subscriptions (ניתוק) through netek.co.il — mobile, internet, landline, TV, international calling, water bars, newspapers and credit cards across 55 providers. Resolves the provider and exact Hebrew service string, validates the Israeli ID checksum and address, shows the exact request before sending, and submits only on explicit confirmation. Falls back to filling the form in Chrome when the API changes. Uses Netek's own private, undocumented backend — not a published API.
-
----
-
 ### Oleh Kit
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Oleh-Kit) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
@@ -1042,17 +998,10 @@ Misc Jewish utility skills: shabbat candle-lighting/havdalah, zmanim (GR"A + MG"
 
 ## Kde
 
-### Kde Agent Workspace
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-KDE-Agent-Workspace-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-Give Claude its own KDE Plasma virtual desktop, or a headless sandbox KWin on a private bus: list desktops, create a "Claude" or "AI Agents" desktop, launch and test GUI or terminal apps there without taking over the user's screen (AT-SPI input, KWin window capture), bind the agent desktop to its own display output. Plasma 6 on Wayland.
-
----
-
 ### Kde Plasma
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-KDE-Plasma-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-KDE Plasma (Wayland) runtime utilities — KWin scripting, plasmoid management, panel layout backup, virtual desktops & activities, KGlobalAccel shortcuts, theme/look-and-feel switching, KDE Connect, Klipper, Baloo, kwriteconfig safe-edit, plasma-restart helpers, qdbus introspection, kscreen save/apply, KWallet ops. Complements generic Linux desktop-management plugins.
+WORK IN PROGRESS — KDE Plasma (Wayland) runtime utilities plus an agent workspace: operate the desktop (KWin scripting, plasmoids, panels, virtual desktops & activities, shortcuts, themes, KDE Connect, Klipper, Baloo, KWallet, kwriteconfig, qdbus) and give Claude its own virtual desktop or headless sandbox KWin to launch and test GUI apps without taking over the user's screen. Pairs with a distro-layer plugin. Many runtime skills are unverified; global-shortcut writes are known not to apply on Plasma 6 Wayland.
 
 ---
 
@@ -1115,24 +1064,17 @@ Free-key finder + shortcut builder for Ubuntu: probe keys, audit bindings, bind 
 
 ---
 
-### Linux Debugging
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Linux-Debugging-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+### Linux Disk Space
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Linux-Disk-Space-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Linux desktop debugging toolkit — targeted journal/boot/log inspection skills plus proactive logging instrumentation (persistent journald, kdump, sysstat, OOM protection) so AI agents can analyze hard crashes, freezes, and runtime issues. Targets Ubuntu + Wayland; forkable for other distros.
-
----
-
-### Linux Packaging
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Linux-Packaging-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-Linux packaging and release workflows — Debian/.deb builds, npm publishing, GitHub release creation, agent deploy scripts, and local debugging
+Disk-full SOS and routine reclaim for Linux. `needspace` frees regenerable caches in seconds before the box locks up, then starts Claude in emergency mode. Read-only scanner plus skills for caches, Docker, duplicate/idle Python envs, node_modules, stale git clones, big files, duplicates, snap/flatpak/kernels; btrfs-aware.
 
 ---
 
 ### Linux System Optimisation
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Linux-System-Optimisation-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Performance and space optimisation for Linux desktops — hardware-aware CPU/GPU/disk/memory benchmarks with governor / I/O scheduler / sysctl tuning, plus disk-usage analysis (BTRFS-aware), duplicate-file detection, package audit, and dev-clutter pruning (venvs, node_modules, caches).
+Linux desktop toolkit: hardware-aware benchmarks and tuning, installed-package audit, crash/journal/boot/OOM debugging with proactive logging instrumentation, and Debian/npm packaging and release workflows. Disk-space work lives in linux-disk-space.
 
 ---
 
@@ -1349,10 +1291,10 @@ Word .docx tracked changes and comments without Word: read, redline, accept/reje
 
 ---
 
-### Eml Toolkit
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Eml-Toolkit) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+### Email Toolkit
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Email-Toolkit-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Process .eml email exports — reconstruct a thread from loose .eml files, render the chain to a single PDF with correct right-to-left handling for Hebrew and Arabic, extract attachments, export Markdown, redact before sharing, and build numbered evidence bundles.
+The one email plugin: turn .eml exports into threaded PDFs (correct right-to-left Hebrew/Arabic), Markdown, extracted attachments, redacted copies and evidence bundles, and batch outbound mail so chosen recipients get one consolidated digest on a schedule, with an urgent override.
 
 ---
 
@@ -1370,17 +1312,10 @@ Learning resources, skill development, educational content creation and knowledg
 
 ---
 
-### Mqtt Observability
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/mqtt-observability-plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+### Privacy
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Privacy-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Observe and interact with an MQTT broker — monitor all payloads, watch a specific topic, and publish messages. Stores broker credentials once and reuses them.
-
----
-
-### Obfuscation Tools
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Obfuscation-Tools) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-Obfuscate logs, bug reports and sensitive documents: swap identifying details for plausible stand-ins at a chosen closeness.
+Privacy tools for sharing real material without the real details. First part, obfuscation: swap identifying details in logs, bug reports and sensitive documents for plausible stand-ins at a chosen closeness.
 
 ---
 
@@ -1471,7 +1406,7 @@ Personal schedule, task, and meeting management. Routes mixed brain-dumps into G
 ### Flow Control
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Flow-Control) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Capture mid-task ideas, bugs and asks into sprints, keep going. Triages each item (category, priority P0-P3) into the current sprint, next sprint, backlog or ideas in an in-repo planning/ scaffold, then resumes the task in hand. Also plans sprints, gates releases until the sprint is done, answers what's next and resumes the latest sprint in a fresh session.
+Stay in flow and in control of your sessions. Capture triages mid-task ideas, bugs and asks into an in-repo planning/ scaffold (current or next sprint, backlog, ideas) and resumes the task; plans sprints, gates releases, answers what's next, resumes the latest sprint and keeps a folder-as-status sprint board. Also hands work between Claude sessions with a confirmed receipt, spawns, lays out and restores Konsole sessions, notifies by desktop or phone, runs sessions on remote machines, auto-splits unrelated prompts into a fresh session (local ONNX classifier hook), and carries session utilities: leftover and blocker capture, session logs, repo spawning, MCP and primitive references, and the canonical user-data storage convention. Absorbed multisession, new-task-split and rudder on 2026-12-06.
 
 ---
 
@@ -1484,21 +1419,12 @@ Capture mid-task ideas, bugs and asks into sprints, keep going. Triages each ite
 
 ---
 
-## Proxmox
-
-### Proxmox Mgmt
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Proxmox-Mgmt-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-Manage a Proxmox VE host via SSH and the Proxmox API — guided first-run onboarding, VM/CT lifecycle, storage and ZFS inspection, log review, and update workflows. Per-host config is stored outside the plugin so the same install works across multiple Proxmox environments.
-
----
-
 ## Rclone
 
-### Rclone Manager
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Rclone-Manager) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+### Cloud Storage Tools
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Cloud-Storage-Tools-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Routine rclone admin: install/update, add/list/edit/delete remotes, add/list/edit/remove mounts as systemd user units, config backup (one-off or automatic to a private git repo on a timer), migrate config between machines with path rewriting, and docs lookup.
+Cloud storage admin as agent skills. First part, rclone: check and install it, add, list, edit and delete remotes, add, list, edit and remove mounts (systemd user units), back up and migrate the config, and look up the official rclone docs for any backend, command or flag.
 
 ---
 
@@ -1745,16 +1671,16 @@ Host security for Ubuntu desktops and servers: ufw firewall (setup, status, scop
 ### Useful User Manuals
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Useful-User-Manuals) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Product manuals cut to what you need: your language, no warranty boilerplate, or a one-task how-to PDF. Fetches the official PDF, trims pages, rewrites via OCR, and cites the original in every output; also turns photos of a foreign-language booklet into a simple English step-by-step manual.
+Product manuals cut to what you need: your language, no warranty boilerplate, a one-task how-to, a dead-simple step-by-step version with redrawn English diagrams, or a narrated audio manual with one track per task. Fetches the official PDF and cites it in every output.
 
 ---
 
 ## Userscript
 
-### Userscript Development
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Userscript-Development-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+### User Scripts
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/User-Scripts-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Develop, test, and publish Tampermonkey userscripts — scaffolding, in-browser validation via Claude in Chrome, README generation, and version bumping.
+Develop, test, install and publish browser user scripts. Tampermonkey (and Greasemonkey/Violentmonkey-compatible) skills cover scaffolding, in-browser validation via Claude in Chrome, README generation and version bumping.
 
 ---
 
@@ -1767,12 +1693,12 @@ Report bugs, request features, disclose security to vendors: per-vendor channel 
 
 ---
 
-## Video Editing
+## Vision
 
-### Remote Video Editing
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Remote-Video-Editing) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+### Media Context
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Media-Context) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Video editing and rendering on rented cloud GPUs (Modal): offload heavy jobs like AI voice cleanup from a local machine.
+Prepare photos, video and audio for AI analysis at the smallest viable size: token-budgeted image presets, contact sheets, frame picks, speech-ready audio.
 
 ---
 
@@ -1782,24 +1708,6 @@ Video editing and rendering on rented cloud GPUs (Modal): offload heavy jobs lik
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Visual-Communications-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Plan and prompt-engineer AI-generated visuals (images, diagrams, video) for whitepapers, blog posts, and long-form content. Six skills cover project onboarding, visual ideation, prompt generation, project listing, fal-ai execution, and a resolution/style reference.
-
----
-
-## Voice
-
-### Passive Aggressive Pa
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-PA) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-Passive-aggressive PA system. Claude barks status updates over a speaker; if ignored, escalates across the house via Home Assistant or MQTT. Includes pre-recorded voice packs, RGB signal bulb, full-screen flash overlay, and a quiet-mode skill that translates natural-language pause/schedule requests.
-
----
-
-## Voicenotes
-
-### Voicenotes
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Voicenotes-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-Voicenotes.com: search, read, create; unofficial text and date-range export, tags, audio import. Not affiliated.
 
 ---
 
@@ -1827,14 +1735,5 @@ Personal WhatsApp via self-hosted WAHA: send, groups, health. Text and photos to
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Hardware-Auth-Keys) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Hardware authentication keys on Linux, YubiKey and Thetis: detection, Chrome/WebAuthn prompts, sudo and login via PAM, SSH keys, PINs and resets; plus YubiKey TOTP, PIV, OpenPGP and 1Password transfers.
-
----
-
-## Zigbee
-
-### Zigbee Home Maintenance
-[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Zigbee-Home-Maintenance-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
-
-Maintain a home Zigbee network — onboard MQTT broker, coordinator (SMLight / Sonoff / ConBee / etc.), and Home Assistant; manage credentials, network exports, and routine maintenance.
 
 ---

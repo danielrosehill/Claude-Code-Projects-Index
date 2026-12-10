@@ -189,6 +189,21 @@
     "created_date": "2026-08-10"
   },
   {
+    "name": "AI As Judge",
+    "url": "https://github.com/danielrosehill/AI-As-Judge-Plugin",
+    "description": "AI as judge: structured judgement and feedback on things you bring it, through defined lenses, scorecards and an LLM council. First use case, business ideas: VC review, TAM, B2B/B2C fit, assumptions, objections, hardware feasibility, dev specs, timelines and social impact, an LLM council (subagents or Karpathy clone), synthesis, and Typst PDF outputs for internal and public-facing docs.",
+    "tags": [
+      "Multi-Agent",
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-10",
+    "slug": "ai-as-judge",
+    "created_date": "2026-12-10"
+  },
+  {
     "name": "AI Assistant Triage",
     "url": "https://github.com/danielrosehill/AI-Assistant-Triage",
     "description": "Point-in-time scorecards for chat-first AI assistants, judged on how well they integrate with external tools (MCP servers, plugins, connectors), to decide which are worth investing time in.",
@@ -203,20 +218,6 @@
     "added_date": "2026-11-13",
     "slug": "ai-assistant-triage",
     "created_date": "2026-10-31"
-  },
-  {
-    "name": "AI Attribution",
-    "url": "https://github.com/danielrosehill/Claude-AI-Attribution-Plugin",
-    "description": "AI transparency \u2014 document human vs AI contributions, add attribution, audit provenance.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-04-16",
-    "slug": "ai-attribution",
-    "created_date": "2026-04-09"
   },
   {
     "name": "AI Dev Repo Template 1",
@@ -322,6 +323,21 @@
     "added_date": "2026-04-16",
     "slug": "ai-memory-planning-0426",
     "created_date": "2026-04-13"
+  },
+  {
+    "name": "AI Model Development",
+    "url": "https://github.com/danielrosehill/AI-Model-Development-Plugin",
+    "description": "The AI model development plugin: plan small custom models and fine-tunes (Hub check, research, spec), design schemas and run data annotation (Label Studio, private Hugging Face Spaces, in-session, batch or voice), then save training recipes in a private repo and run them on Modal, RunPod or local Unsloth, customised from user overlays that survive updates.",
+    "tags": [
+      "Plugin",
+      "Research"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-10",
+    "slug": "ai-model-development",
+    "created_date": "2026-12-10"
   },
   {
     "name": "AI Model Research",
@@ -686,6 +702,20 @@
     "created_date": "2026-11-18"
   },
   {
+    "name": "Book Recs",
+    "url": "https://github.com/danielrosehill/Book-Recs",
+    "description": "Book recs from your own reading history: Goodreads/Amazon import, verdicts, taste profile, 'more like this', and finding a Prime copy.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-10",
+    "slug": "book-recs",
+    "created_date": "2026-12-10"
+  },
+  {
     "name": "Brainstorm",
     "url": "https://github.com/danielrosehill/Brainstorm",
     "description": "Brainstorm N ideas grounded in your context, then tick which to pursue: general, tools/plugins, career (companies, roles, transitions) and blockers (brainstorm-solutions: get past a wall, seed a research workspace).",
@@ -729,21 +759,6 @@
     "added_date": "2026-04-19",
     "slug": "budgeting",
     "created_date": "2026-04-19"
-  },
-  {
-    "name": "Business Idea Eval",
-    "url": "https://github.com/danielrosehill/Claude-Business-Idea-Eval-Plugin",
-    "description": "Evaluate, refine, and develop business ideas through structured lenses \u2014 VC review, TAM, B2B/B2C fit, assumptions, objections, hardware feasibility, dev specs, timelines, social impact \u2014 plus an LLM council pattern (subagents or Karpathy clone), synthesis, and Typst PDF outputs for internal and public-facing docs.",
-    "tags": [
-      "Multi-Agent",
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-04-28",
-    "slug": "business-idea-eval",
-    "created_date": "2026-04-28"
   },
   {
     "name": "Buttondown Mgmt",
@@ -1891,6 +1906,34 @@
     "created_date": "2026-03-24"
   },
   {
+    "name": "Cloud Storage Tools",
+    "url": "https://github.com/danielrosehill/Cloud-Storage-Tools-Plugin",
+    "description": "Cloud storage admin as agent skills. First part, rclone: check and install it, add, list, edit and delete remotes, add, list, edit and remove mounts (systemd user units), back up and migrate the config, and look up the official rclone docs for any backend, command or flag.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-10",
+    "slug": "cloud-storage-tools",
+    "created_date": "2026-12-10"
+  },
+  {
+    "name": "Code Education",
+    "url": "https://github.com/danielrosehill/Code-Education-Plugin",
+    "description": "Code education from real repositories: assesses the learner's profile, builds a teaching plan grounded in the repo, writes lessons and file-by-file analyses with code samples drawn from the source, supports interactive Q&A, and typesets any of it as a PDF via Typst.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-10",
+    "slug": "code-education",
+    "created_date": "2026-12-10"
+  },
+  {
     "name": "Comparison Artifacts",
     "url": "https://github.com/danielrosehill/Comparison-Artifacts",
     "description": "Software evaluation tables, scoring and quadrants: tick/cross or short-descriptor feature tables, weighted scoring from your stated priorities, and 2x2 quadrant charts, rendered to Markdown, Typst or SVG from one data file and written into the document you're drafting.",
@@ -1954,7 +1997,7 @@
   {
     "name": "Context Mgmt",
     "url": "https://github.com/danielrosehill/Context-Mgmt",
-    "description": "Measure and trim what a fresh agent session loads, checkpoint cluttered sessions, chunk CLAUDE.md, and sync CONTEXT.md with CLAUDE.md.",
+    "description": "Context management for Claude Code: trim what a fresh session loads, chunk repo and user-level CLAUDE.md, keep CONTEXT.md in sync, and build, recall and maintain the user's own background context and memory.",
     "tags": [
       "Plugin"
     ],
@@ -2010,35 +2053,6 @@
     "added_date": "2026-04-30",
     "slug": "copyq-scripting",
     "created_date": "2026-04-30"
-  },
-  {
-    "name": "Custom Model Planning",
-    "url": "https://github.com/danielrosehill/Claude-Custom-Model-Planning-Plugin",
-    "description": "Plan small custom models and fine-tunes, then save training recipes privately and run them on Modal, RunPod or local Unsloth.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-10-15",
-    "slug": "custom-model-planning",
-    "created_date": "2026-10-15"
-  },
-  {
-    "name": "Data Annotation",
-    "url": "https://github.com/danielrosehill/Data-Annotation-Plugin",
-    "description": "General-purpose data labelling and annotation: design annotation schemas, set up annotation UIs (Label Studio, private Hugging Face Spaces), set up individual jobs, run human, model or voice annotation, and pull results back. Private settings live in a user overlay.",
-    "tags": [
-      "Configuration",
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-04-27",
-    "slug": "data-annotation",
-    "created_date": "2026-04-27"
   },
   {
     "name": "Data Transformations",
@@ -2398,33 +2412,18 @@
     "created_date": "2026-05-06"
   },
   {
-    "name": "Email Batcher",
-    "url": "https://github.com/danielrosehill/EmailBatcher",
-    "description": "Batch client email updates into one daily/weekly digest: a team queues updates, a server sends them on schedule, urgent ones go at once.",
-    "tags": [
-      "Plugin",
-      "Tool"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-11-13",
-    "slug": "email-batcher",
-    "created_date": "2026-11-12"
-  },
-  {
-    "name": "Eml Toolkit",
-    "url": "https://github.com/danielrosehill/Claude-Eml-Toolkit",
-    "description": "Process .eml email exports \u2014 reconstruct a thread from loose .eml files, render the chain to a single PDF with correct right-to-left handling for Hebrew and Arabic, extract attachments, export Markdown, redact before sharing, and build numbered evidence bundles.",
+    "name": "Email Toolkit",
+    "url": "https://github.com/danielrosehill/Email-Toolkit-Plugin",
+    "description": "The one email plugin: turn .eml exports into threaded PDFs (correct right-to-left Hebrew/Arabic), Markdown, extracted attachments, redacted copies and evidence bundles, and batch outbound mail so chosen recipients get one consolidated digest on a schedule, with an urgent override.",
     "tags": [
       "Plugin"
     ],
     "category": "Plugins",
     "category_slug": "plugins",
     "category_group": "Technical",
-    "added_date": "2026-10-08",
-    "slug": "eml-toolkit",
-    "created_date": "2026-09-01"
+    "added_date": "2026-12-10",
+    "slug": "email-toolkit",
+    "created_date": "2026-12-10"
   },
   {
     "name": "Family Systems Context",
@@ -2500,10 +2499,25 @@
     "created_date": "2026-04-19"
   },
   {
+    "name": "Find My Device",
+    "url": "https://github.com/danielrosehill/Find-My-Device",
+    "description": "Ring your Android phone via Google Find Hub in the browser.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-10",
+    "slug": "find-my-device",
+    "created_date": "2026-12-10"
+  },
+  {
     "name": "Flow Control",
     "url": "https://github.com/danielrosehill/Flow-Control",
-    "description": "Capture mid-task ideas, bugs and asks into sprints, keep going. Triages each item (category, priority P0-P3) into the current sprint, next sprint, backlog or ideas in an in-repo planning/ scaffold, then resumes the task in hand. Also plans sprints, gates releases until the sprint is done, answers what's next and resumes the latest sprint in a fresh session.",
+    "description": "Stay in flow and in control of your sessions. Capture triages mid-task ideas, bugs and asks into an in-repo planning/ scaffold (current or next sprint, backlog, ideas) and resumes the task; plans sprints, gates releases, answers what's next, resumes the latest sprint and keeps a folder-as-status sprint board. Also hands work between Claude sessions with a confirmed receipt, spawns, lays out and restores Konsole sessions, notifies by desktop or phone, runs sessions on remote machines, auto-splits unrelated prompts into a fresh session (local ONNX classifier hook), and carries session utilities: leftover and blocker capture, session logs, repo spawning, MCP and primitive references, and the canonical user-data storage convention. Absorbed multisession, new-task-split and rudder on 2026-12-06.",
     "tags": [
+      "Documentation",
       "Plugin"
     ],
     "category": "Plugins",
@@ -2516,7 +2530,7 @@
   {
     "name": "Folder Tree Templates",
     "url": "https://github.com/danielrosehill/Folder-Tree-Templates",
-    "description": "Dated folder-tree templates (months, year/month, year/month/day, flat DDMMYY, current-and-past): seed them, restructure existing trees into them, sort files by metadata date. Your own templates live in a private overlay.",
+    "description": "Folder trees by date, file type, resolution, aspect ratio or drafts/final; composable; local, mounted or rclone.",
     "tags": [
       "Plugin",
       "Template"
@@ -2693,7 +2707,7 @@
   {
     "name": "Github Ops",
     "url": "https://github.com/danielrosehill/GitHub-Ops-Plugin",
-    "description": "GitHub master repos, bulk ops and safe repo primitives: master repos with app/site repos as submodules (new or consolidated), plugin + companion workspace and template repos, bulk topics/visibility/archive/rename, bulk pull/push, exists/list/create/delete.",
+    "description": "GitHub master repos, bulk ops and safe repo primitives: master repos with app/site repos as submodules (new or consolidated), plugin + companion workspace and template repos, bulk topics/visibility/archive/rename, bulk file changes, cross-repo search, hygiene audit, CI/deploy status, PRs, Actions secrets and labels/rulesets, bulk pull/push, exists/list/create/delete.",
     "tags": [
       "Agent Workspace",
       "Plugin"
@@ -3077,7 +3091,7 @@
   {
     "name": "Israel Agent Skills",
     "url": "https://github.com/danielrosehill/Claude-Israel-Agent-Skills-Plugin",
-    "description": "Claude Code agent skills for Israel-specific workflows: emergency readiness utilities, medicine and drug registry lookups, Kol Zchut rights lookups, municipal and transport information, and regional lookups. For Hebrew correspondence and typography see the rtl-skills plugin.",
+    "description": "Israel utilities for Claude Code: Hebrew and Israel-specific lookups, civic and consumer workflows (including cancelling Israeli subscriptions via netek.co.il), healthcare, travel and emergency-readiness skills.",
     "tags": [
       "Automation",
       "Plugin"
@@ -3147,6 +3161,21 @@
     "added_date": "2026-11-23",
     "slug": "israel-gis",
     "created_date": "2026-11-23"
+  },
+  {
+    "name": "Israel Gov Contact",
+    "url": "https://github.com/danielrosehill/Israel-Gov-Contact-Plugin",
+    "description": "Contact Israeli government and municipal offices through their own channels: Hebrew letters, official web forms with fields mapped, reference numbers recorded. Starts with the Jerusalem Mayor's office.",
+    "tags": [
+      "Documentation",
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-10",
+    "slug": "israel-gov-contact",
+    "created_date": "2026-12-10"
   },
   {
     "name": "Israel Medication Research Skills",
@@ -3338,7 +3367,7 @@
   {
     "name": "Kaizen",
     "url": "https://github.com/danielrosehill/Claude-Kaizen",
-    "description": "Kaizen for mature codebases: atomic improvements, one commit each, tracked pass by pass from a baseline. Init, intake, step, pass skills.",
+    "description": "Kaizen for any project, code or not: break work into small steps, take them one at a time, keep a shared journal and review progress, with a code track that ships each improvement to a working codebase as one verified commit.",
     "tags": [
       "Plugin"
     ],
@@ -3348,36 +3377,6 @@
     "added_date": "2026-10-08",
     "slug": "kaizen",
     "created_date": "2026-10-08"
-  },
-  {
-    "name": "Kaizen Please",
-    "url": "https://github.com/danielrosehill/Kaizen-Please",
-    "description": "Kaizen for any project, not just code: small steps, a shared journal, reviews, the agent's Kaizen thoughts as PDF.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-10-25",
-    "slug": "kaizen-please",
-    "created_date": "2026-10-24"
-  },
-  {
-    "name": "Kde Agent Workspace",
-    "url": "https://github.com/danielrosehill/Claude-KDE-Agent-Workspace-Plugin",
-    "description": "Give Claude its own KDE Plasma virtual desktop, or a headless sandbox KWin on a private bus: list desktops, create a \"Claude\" or \"AI Agents\" desktop, launch and test GUI or terminal apps there without taking over the user's screen (AT-SPI input, KWin window capture), bind the agent desktop to its own display output. Plasma 6 on Wayland.",
-    "tags": [
-      "Agent Workspace",
-      "Plugin",
-      "Tool"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-10-19",
-    "slug": "kde-agent-workspace",
-    "created_date": "2026-10-19"
   },
   {
     "name": "KDE Claude Runner",
@@ -3396,9 +3395,11 @@
   {
     "name": "Kde Plasma",
     "url": "https://github.com/danielrosehill/Claude-KDE-Plasma-Plugin",
-    "description": "KDE Plasma (Wayland) runtime utilities \u2014 KWin scripting, plasmoid management, panel layout backup, virtual desktops & activities, KGlobalAccel shortcuts, theme/look-and-feel switching, KDE Connect, Klipper, Baloo, kwriteconfig safe-edit, plasma-restart helpers, qdbus introspection, kscreen save/apply, KWallet ops. Complements generic Linux desktop-management plugins.",
+    "description": "WORK IN PROGRESS \u2014 KDE Plasma (Wayland) runtime utilities plus an agent workspace: operate the desktop (KWin scripting, plasmoids, panels, virtual desktops & activities, shortcuts, themes, KDE Connect, Klipper, Baloo, KWallet, kwriteconfig, qdbus) and give Claude its own virtual desktop or headless sandbox KWin to launch and test GUI apps without taking over the user's screen. Pairs with a distro-layer plugin. Many runtime skills are unverified; global-shortcut writes are known not to apply on Plasma 6 Wayland.",
     "tags": [
-      "Plugin"
+      "Agent Workspace",
+      "Plugin",
+      "Tool"
     ],
     "category": "Plugins",
     "category_slug": "plugins",
@@ -3527,21 +3528,6 @@
     "created_date": "2026-10-21"
   },
   {
-    "name": "Linux Debugging",
-    "url": "https://github.com/danielrosehill/Linux-Debugging-Plugin",
-    "description": "Linux desktop debugging toolkit \u2014 targeted journal/boot/log inspection skills plus proactive logging instrumentation (persistent journald, kdump, sysstat, OOM protection) so AI agents can analyze hard crashes, freezes, and runtime issues. Targets Ubuntu + Wayland; forkable for other distros.",
-    "tags": [
-      "Plugin",
-      "Template"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-04-28",
-    "slug": "linux-debugging",
-    "created_date": "2026-04-17"
-  },
-  {
     "name": "Linux Desktop ClaudeMD Seeder",
     "url": "https://github.com/danielrosehill/Linux-Desktop-ClaudeMD-Seeder",
     "description": "Automatically generates contextual CLAUDE.md files across a Linux desktop filesystem.",
@@ -3557,25 +3543,26 @@
     "created_date": "2025-10-25"
   },
   {
-    "name": "Linux Packaging",
-    "url": "https://github.com/danielrosehill/Linux-Packaging-Plugin",
-    "description": "Linux packaging and release workflows \u2014 Debian/.deb builds, npm publishing, GitHub release creation, agent deploy scripts, and local debugging",
+    "name": "Linux Disk Space",
+    "url": "https://github.com/danielrosehill/Claude-Linux-Disk-Space-Plugin",
+    "description": "Disk-full SOS and routine reclaim for Linux. `needspace` frees regenerable caches in seconds before the box locks up, then starts Claude in emergency mode. Read-only scanner plus skills for caches, Docker, duplicate/idle Python envs, node_modules, stale git clones, big files, duplicates, snap/flatpak/kernels; btrfs-aware.",
     "tags": [
-      "Automation",
+      "Agent Workspace",
       "Plugin"
     ],
     "category": "Plugins",
     "category_slug": "plugins",
     "category_group": "Technical",
-    "added_date": "2026-04-27",
-    "slug": "linux-packaging",
-    "created_date": "2026-04-27"
+    "added_date": "2026-12-10",
+    "slug": "linux-disk-space",
+    "created_date": "2026-12-10"
   },
   {
     "name": "Linux System Optimisation",
     "url": "https://github.com/danielrosehill/Claude-Linux-System-Optimisation-Plugin",
-    "description": "Performance and space optimisation for Linux desktops \u2014 hardware-aware CPU/GPU/disk/memory benchmarks with governor / I/O scheduler / sysctl tuning, plus disk-usage analysis (BTRFS-aware), duplicate-file detection, package audit, and dev-clutter pruning (venvs, node_modules, caches).",
+    "description": "Linux desktop toolkit: hardware-aware benchmarks and tuning, installed-package audit, crash/journal/boot/OOM debugging with proactive logging instrumentation, and Debian/npm packaging and release workflows. Disk-space work lives in linux-disk-space.",
     "tags": [
+      "Automation",
       "Plugin"
     ],
     "category": "Plugins",
@@ -3770,6 +3757,21 @@
     "created_date": "2026-11-17"
   },
   {
+    "name": "MCP Development",
+    "url": "https://github.com/danielrosehill/MCP-Development-Plugin",
+    "description": "MCP server development: build, maintain and test MCP servers. First track: unofficial servers for third-party APIs that don't ship one, generated from the vendor's docs, verified against the live API with the user's own key, kept in sync as the upstream drifts, smoke-tested against real operations and published to npm.",
+    "tags": [
+      "MCP",
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-10",
+    "slug": "mcp-development",
+    "created_date": "2026-12-10"
+  },
+  {
     "name": "MCPM Claude Code Docs",
     "url": "https://github.com/danielrosehill/MCPM-Claude-Code-Docs",
     "description": "Documentation for integrating Claude Code with MCPM external MCP server manager.",
@@ -3783,6 +3785,20 @@
     "added_date": "2026-03-06",
     "slug": "mcpm-claude-code-docs",
     "created_date": "2025-12-09"
+  },
+  {
+    "name": "Media Context",
+    "url": "https://github.com/danielrosehill/Media-Context",
+    "description": "Prepare photos, video and audio for AI analysis at the smallest viable size: token-budgeted image presets, contact sheets, frame picks, speech-ready audio.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-10",
+    "slug": "media-context",
+    "created_date": "2026-12-10"
   },
   {
     "name": "Media Library",
@@ -3843,34 +3859,6 @@
     "created_date": "2026-10-19"
   },
   {
-    "name": "Mqtt Observability",
-    "url": "https://github.com/danielrosehill/mqtt-observability-plugin",
-    "description": "Observe and interact with an MQTT broker \u2014 monitor all payloads, watch a specific topic, and publish messages. Stores broker credentials once and reuses them.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-10-08",
-    "slug": "mqtt-observability",
-    "created_date": "2026-04-18"
-  },
-  {
-    "name": "Multisession",
-    "url": "https://github.com/danielrosehill/Multisession",
-    "description": "Run many Claude sessions: handover, layouts, crash restore, notify and remote machines. Start sessions, hand work over with a confirmed receipt, tile Konsole, restore after a crash, guard against losing windows, reach the user by desktop or phone, and work on other machines.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-11-02",
-    "slug": "multisession",
-    "created_date": "2026-11-09"
-  },
-  {
     "name": "My Tone Of Voice",
     "url": "https://github.com/danielrosehill/My-Tone-Of-Voice",
     "description": "Annotated corpus of writing samples used as ground truth for a personal writing style, with reusable methodology for building a tone-of-voice reference for AI agents.",
@@ -3899,20 +3887,6 @@
     "added_date": "2026-11-21",
     "slug": "narrated-video-context",
     "created_date": "2026-11-21"
-  },
-  {
-    "name": "Netek Disconnect",
-    "url": "https://github.com/danielrosehill/netek-disconnect-plugin",
-    "description": "Cancel Israeli service subscriptions (\u05e0\u05d9\u05ea\u05d5\u05e7) through netek.co.il \u2014 mobile, internet, landline, TV, international calling, water bars, newspapers and credit cards across 55 providers. Resolves the provider and exact Hebrew service string, validates the Israeli ID checksum and address, shows the exact request before sending, and submits only on explicit confirmation. Falls back to filling the form in Chrome when the API changes. Uses Netek's own private, undocumented backend \u2014 not a published API.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-08-03",
-    "slug": "netek-disconnect",
-    "created_date": "2026-07-30"
   },
   {
     "name": "Network Forensics",
@@ -3955,20 +3929,6 @@
     "added_date": "2026-10-22",
     "slug": "network-tmp",
     "created_date": "2026-10-21"
-  },
-  {
-    "name": "New Task Split",
-    "url": "https://github.com/danielrosehill/New-Task-Split",
-    "description": "Auto-/clear on a new task: local ONNX classifier moves unrelated prompts to a fresh session. claudehook trial launcher, install, toggle, update-model, remove.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-10-25",
-    "slug": "new-task-split",
-    "created_date": "2026-10-24"
   },
   {
     "name": "New Turn Claude Hook",
@@ -4085,20 +4045,6 @@
     "created_date": "2026-08-16"
   },
   {
-    "name": "Obfuscation Tools",
-    "url": "https://github.com/danielrosehill/Obfuscation-Tools",
-    "description": "Obfuscate logs, bug reports and sensitive documents: swap identifying details for plausible stand-ins at a chosen closeness.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-11-06",
-    "slug": "obfuscation-tools",
-    "created_date": "2024-12-16"
-  },
-  {
     "name": "Obs Mgmt",
     "url": "https://github.com/danielrosehill/Claude-OBS-Plugin",
     "description": "Manage OBS Studio on Linux: detect install type, enable obs-websocket, bundled obs-mcp server, config backups, third-party plugin installs, declarative scenes and hotkeys (KDE global shortcuts on Wayland), health and update checks, one multi-machine config workspace.",
@@ -4208,35 +4154,6 @@
     "created_date": "2025-11-17"
   },
   {
-    "name": "Passive Aggressive Pa",
-    "url": "https://github.com/danielrosehill/Claude-PA",
-    "description": "Passive-aggressive PA system. Claude barks status updates over a speaker; if ignored, escalates across the house via Home Assistant or MQTT. Includes pre-recorded voice packs, RGB signal bulb, full-screen flash overlay, and a quiet-mode skill that translates natural-language pause/schedule requests.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-10-19",
-    "slug": "passive-aggressive-pa",
-    "created_date": "2026-04-30"
-  },
-  {
-    "name": "Personal Context",
-    "url": "https://github.com/danielrosehill/Claude-Personal-Context-Plugin",
-    "description": "Builds and maintains a persistent, portable background context layer about the user \u2014 intake interview, ingestion of material they already have, gap analysis, scoped retrieval, maintenance and export. Plain markdown entries in a store the user owns, read through declared scopes and sensitivity levels; explicitly does not use model-managed memory. Ships the Portable Context Contract so issue-scoped workspaces can read it without re-asking who the person is.",
-    "tags": [
-      "Agent Workspace",
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-08-20",
-    "slug": "personal-context",
-    "created_date": "2026-08-14"
-  },
-  {
     "name": "Perspective Finder Prompt",
     "url": "https://github.com/danielrosehill/Perspective-Finder-Prompt",
     "description": "Claude Code workspace for finding people who hold specific viewpoints within a policy debate, surfacing voices that keyword search misses.",
@@ -4325,6 +4242,20 @@
     "created_date": "2026-11-17"
   },
   {
+    "name": "Privacy",
+    "url": "https://github.com/danielrosehill/Privacy-Plugin",
+    "description": "Privacy tools for sharing real material without the real details. First part, obfuscation: swap identifying details in logs, bug reports and sensitive documents for plausible stand-ins at a chosen closeness.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-10",
+    "slug": "privacy",
+    "created_date": "2026-12-10"
+  },
+  {
     "name": "Private And Public Claude MD",
     "url": "https://github.com/danielrosehill/Private-And-Public-Claude-MD",
     "description": "Tools for managing public and private CLAUDE.md files with security-focused git configuration.",
@@ -4355,6 +4286,23 @@
     "created_date": "2026-04-19"
   },
   {
+    "name": "Professional Development",
+    "url": "https://github.com/danielrosehill/Professional-Development-Plugin",
+    "description": "Professional development decisions run as structured, evidence-led workflows. First use case, spec-led certification: choose a professional certification specification-first rather than market-first. Intake writes dated profile files (subject, current position read from evidence, learning preferences, objectives, money and time); a weighted scorecard is derived from those alone and frozen before any credential is looked up; candidates are then scored against it with a source tier and confidence tag on every number, hard requirements excluding rather than scoring down. start-search, rerun-search and update-profile cover first runs, market re-sweeps and profile changes; create-workspace keeps each search in a private GitHub repo from the Spec-Led-Certification template. Emits a ranked comparison and a Typst PDF computed from the CSVs. All state lives in the working directory, never in an agent memory store.",
+    "tags": [
+      "Agent Workspace",
+      "Automation",
+      "Documentation",
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-10",
+    "slug": "professional-development",
+    "created_date": "2026-12-10"
+  },
+  {
     "name": "Programmatic Doc Generation",
     "url": "https://github.com/danielrosehill/Claude-Programmatic-Doc-Generation-Plugin",
     "description": "Build programmatic document generation pipelines \u2014 Typst templates for local batch rendering, plus integration scaffolding for n8n and cloud rendering services (Carbone, PDFMonkey, APITemplate, DocRaptor, Docmosis, Adobe Doc Gen).",
@@ -4382,23 +4330,6 @@
     "added_date": "2026-11-29",
     "slug": "prompt-engineering-library",
     "created_date": "2026-11-29"
-  },
-  {
-    "name": "Proxmox Mgmt",
-    "url": "https://github.com/danielrosehill/Proxmox-Mgmt-Plugin",
-    "description": "Manage a Proxmox VE host via SSH and the Proxmox API \u2014 guided first-run onboarding, VM/CT lifecycle, storage and ZFS inspection, log review, and update workflows. Per-host config is stored outside the plugin so the same install works across multiple Proxmox environments.",
-    "tags": [
-      "Automation",
-      "Documentation",
-      "Plugin",
-      "Tool"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-04-28",
-    "slug": "proxmox-mgmt",
-    "created_date": "2026-04-27"
   },
   {
     "name": "Pseudospam Filter",
@@ -4444,36 +4375,6 @@
     "added_date": "2026-11-13",
     "slug": "public-private-overlay",
     "created_date": "2026-08-08"
-  },
-  {
-    "name": "Rclone Manager",
-    "url": "https://github.com/danielrosehill/Rclone-Manager",
-    "description": "Routine rclone admin: install/update, add/list/edit/delete remotes, add/list/edit/remove mounts as systemd user units, config backup (one-off or automatic to a private git repo on a timer), migrate config between machines with path rewriting, and docs lookup.",
-    "tags": [
-      "Agent Workspace",
-      "Automation",
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-10-29",
-    "slug": "rclone-manager",
-    "created_date": "2026-10-29"
-  },
-  {
-    "name": "Remote Video Editing",
-    "url": "https://github.com/danielrosehill/Remote-Video-Editing",
-    "description": "Video editing and rendering on rented cloud GPUs (Modal): offload heavy jobs like AI voice cleanup from a local machine.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-11-13",
-    "slug": "remote-video-editing",
-    "created_date": "2026-11-13"
   },
   {
     "name": "Repo To Content",
@@ -4608,20 +4509,6 @@
     "created_date": "2026-10-16"
   },
   {
-    "name": "Rudder",
-    "url": "https://github.com/danielrosehill/Claude-Rudder",
-    "description": "Collection of utilities to smoothen Claude Code UX: log/blocker capture, plugin/MCP primitives, repo and docs spawning, and the canonical user-data storage convention. (Context skills moved to Context-Mgmt, session-hopping skills to Claude-Hopper.)",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-10-19",
-    "slug": "rudder",
-    "created_date": "2026-04-19"
-  },
-  {
     "name": "Saas Data Export",
     "url": "https://github.com/danielrosehill/SaaS-Data-Export-Plugin",
     "description": "Request your data exports from SaaS providers (ChatGPT, Reddit, X, Facebook, LinkedIn) by browser or guided steps, and track them until the download arrives.",
@@ -4696,6 +4583,20 @@
     "added_date": "2026-10-19",
     "slug": "server-management-plugin",
     "created_date": "2025-11-15"
+  },
+  {
+    "name": "Shell Aliases",
+    "url": "https://github.com/danielrosehill/Shell-Aliases-Plugin",
+    "description": "Bash aliases and z (zoxide) jump aliases via zalias: add, list, remove; setup installs zoxide + zalias.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-10",
+    "slug": "shell-aliases",
+    "created_date": "2026-12-10"
   },
   {
     "name": "Shopping",
@@ -4789,7 +4690,7 @@
   {
     "name": "Smart Home",
     "url": "https://github.com/danielrosehill/Claude-Smart-Home-Plugin",
-    "description": "Smart home \u2014 Home Assistant and Plex media server ops, with HA/media-server workspace variants. Multi-room audio is in home-audio.",
+    "description": "Smart home primitives: Home Assistant health and maintenance, Plex+NAS media server, MQTT broker monitoring and publishing, Zigbee network onboarding, plus a skill that scaffolds a smart-home workspace. Multi-room audio lives in home-audio.",
     "tags": [
       "Agent Workspace",
       "Plugin"
@@ -4870,23 +4771,6 @@
     "added_date": "2026-11-29",
     "slug": "spd-helper",
     "created_date": "2026-11-29"
-  },
-  {
-    "name": "Spec Led Certification",
-    "url": "https://github.com/danielrosehill/spec-led-certification-plugin",
-    "description": "Choose a professional certification specification-first rather than market-first. create-workspace stands the search up as a private GitHub repo instantiated from the Spec-Led-Certification template, so it survives the machine and its git history shows when the scorecard was frozen relative to when the research ran. Three entry points for the three situations \u2014 start-search onboards and runs the full intake, rerun-search archives the previous run and reports what moved in the market, update-profile changes what is stored about you and marks the scorecard stale. Intake writes five dated profile files \u2014 subject, current position read from evidence, learning preferences, objectives and standing positions, money and time \u2014 a weighted scorecard is derived from those alone and frozen before any credential is looked up, then candidates are scored against it with a source tier and confidence tag on every number. Hard requirements exclude rather than score down. Emits a ranked comparison and a Typst PDF whose figures are computed from the CSVs at compile time. All state is written to the working directory, never to an agent memory store.",
-    "tags": [
-      "Agent Workspace",
-      "Documentation",
-      "Plugin",
-      "Research"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-08-10",
-    "slug": "spec-led-certification",
-    "created_date": "2026-08-08"
   },
   {
     "name": "Spec Starter",
@@ -5102,20 +4986,6 @@
     "created_date": "2026-04-30"
   },
   {
-    "name": "Teach This Repo",
-    "url": "https://github.com/danielrosehill/Claude-Teach-This-Repo-Plugin",
-    "description": "Uses a real code repository in reverse for developer education: assesses the learner's profile, builds a teaching plan grounded in the repo, writes lessons and file-by-file analyses with code samples drawn from the source, supports interactive Q&A, and typesets any of it as a PDF via Typst.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-04-20",
-    "slug": "teach-this-repo",
-    "created_date": "2026-04-20"
-  },
-  {
     "name": "Tech Comms Diagrams",
     "url": "https://github.com/danielrosehill/Tech-Comms-Diagrams",
     "description": "Tech diagrams for blogs and docs: Mermaid, text-to-image and image-to-image on fal, Replicate, ComfyUI or your own route, with label and arrow checks.",
@@ -5132,8 +5002,10 @@
   {
     "name": "Technical Docs",
     "url": "https://github.com/danielrosehill/Claude-Technical-Docs-Plugin",
-    "description": "Technical documentation \u2014 READMEs, reference docs, changelogs, environment docs, with api-reference/code-docs/environment-docs/dev-notebook variants.",
+    "description": "Technical documentation workflow: README authoring, reference docs, changelogs, tech-stack capture, markdown conversion, fix-note archival, licensing, badges and human-AI attribution notes, with api-reference/code-docs/environment-docs/dev-notebook workspace variants.",
     "tags": [
+      "Agent Workspace",
+      "Automation",
       "Documentation",
       "Plugin"
     ],
@@ -5351,24 +5223,9 @@
     "created_date": "2026-10-23"
   },
   {
-    "name": "Unofficial MCP Builder",
-    "url": "https://github.com/danielrosehill/Unofficial-MCP-Builder-Plugin",
-    "description": "Author and maintain unofficial MCP servers for third-party APIs that don't ship one. Generate a server from the vendor's API docs verified against the live API with your own key, detect upstream drift on a schedule, and smoke-test against real operations. Bound by a committed api-surface.yaml recording what the API actually does versus what its docs claim. Publishes to npm.",
-    "tags": [
-      "MCP",
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-08-03",
-    "slug": "unofficial-mcp-builder",
-    "created_date": "2026-07-25"
-  },
-  {
     "name": "Useful User Manuals",
     "url": "https://github.com/danielrosehill/Useful-User-Manuals",
-    "description": "Product manuals cut to what you need: your language, no warranty boilerplate, or a one-task how-to PDF. Fetches the official PDF, trims pages, rewrites via OCR, and cites the original in every output; also turns photos of a foreign-language booklet into a simple English step-by-step manual.",
+    "description": "Product manuals cut to what you need: your language, no warranty boilerplate, a one-task how-to, a dead-simple step-by-step version with redrawn English diagrams, or a narrated audio manual with one track per task. Fetches the official PDF and cites it in every output.",
     "tags": [
       "Plugin"
     ],
@@ -5378,20 +5235,6 @@
     "added_date": "2026-11-04",
     "slug": "useful-user-manuals",
     "created_date": "2026-11-02"
-  },
-  {
-    "name": "User Context File",
-    "url": "https://github.com/danielrosehill/User-Claude-MD-Plugin",
-    "description": "Manage the user-level ~/.claude/CLAUDE.md and its chunked ~/.claude/context/ directory \u2014 audit, chunk, list, and edit global Claude Code user context for token efficiency.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-10-19",
-    "slug": "user-context-file",
-    "created_date": "2026-04-21"
   },
   {
     "name": "User Manual",
@@ -5409,33 +5252,18 @@
     "created_date": "2025-12-31"
   },
   {
-    "name": "User Memory",
-    "url": "https://github.com/danielrosehill/Claude-User-Memory-Plugin",
-    "description": "Backend-agnostic persistent user memory for Claude Code. Ships a save/recall/commit contract with personal/work context routing; defaults to the `memory` upstream on an MCP gateway, or bring your own memory MCP via a workspace memory-config.md.",
-    "tags": [
-      "Agent Workspace",
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-10-19",
-    "slug": "user-memory",
-    "created_date": "2026-04-16"
-  },
-  {
-    "name": "Userscript Development",
-    "url": "https://github.com/danielrosehill/Claude-Userscript-Development-Plugin",
-    "description": "Develop, test, and publish Tampermonkey userscripts \u2014 scaffolding, in-browser validation via Claude in Chrome, README generation, and version bumping.",
+    "name": "User Scripts",
+    "url": "https://github.com/danielrosehill/User-Scripts-Plugin",
+    "description": "Develop, test, install and publish browser user scripts. Tampermonkey (and Greasemonkey/Violentmonkey-compatible) skills cover scaffolding, in-browser validation via Claude in Chrome, README generation and version bumping.",
     "tags": [
       "Plugin"
     ],
     "category": "Plugins",
     "category_slug": "plugins",
     "category_group": "Technical",
-    "added_date": "2026-05-02",
-    "slug": "userscript-development",
-    "created_date": "2026-05-02"
+    "added_date": "2026-12-10",
+    "slug": "user-scripts",
+    "created_date": "2026-12-10"
   },
   {
     "name": "Vendor Liaison",
@@ -5454,10 +5282,8 @@
   {
     "name": "Video Editing",
     "url": "https://github.com/danielrosehill/Claude-Video-Editor-Plugin",
-    "description": "Video editing, transcoding, video processing, and multimedia workflow automation. Two-tier workspace (index + project), per-user data store, and a growing set of ffmpeg/MLT/Kdenlive primitives.",
+    "description": "Video editing on the local machine (Kdenlive, melt, ffmpeg render profiles, transcodes, silence cutting, subtitles, loudness, NAS sync) plus GPU-heavy and long jobs offloaded to Modal (AI voice cleanup with Sidon, intro/outro renders) with a reusable job-script library.",
     "tags": [
-      "Agent Workspace",
-      "Automation",
       "Plugin"
     ],
     "category": "Plugins",
@@ -5499,18 +5325,18 @@
     "created_date": "2026-10-16"
   },
   {
-    "name": "Voicenotes",
-    "url": "https://github.com/danielrosehill/Voicenotes-Plugin",
-    "description": "Voicenotes.com: search, read, create; unofficial text and date-range export, tags, audio import. Not affiliated.",
+    "name": "Vpn Ops",
+    "url": "https://github.com/danielrosehill/VPN-Ops-Plugin",
+    "description": "VPN and Tor egress proxies for agent tools and browsing: fail-closed WireGuard containers (Windscribe, any provider), several countries per container, plus Tor.",
     "tags": [
       "Plugin"
     ],
     "category": "Plugins",
     "category_slug": "plugins",
     "category_group": "Technical",
-    "added_date": "2026-10-25",
-    "slug": "voicenotes",
-    "created_date": "2026-10-25"
+    "added_date": "2026-12-10",
+    "slug": "vpn-ops",
+    "created_date": "2026-12-10"
   },
   {
     "name": "Whatsapp Waha",
@@ -5556,19 +5382,5 @@
     "added_date": "2026-10-19",
     "slug": "writing-editing-plugin",
     "created_date": "2025-11-15"
-  },
-  {
-    "name": "Zigbee Home Maintenance",
-    "url": "https://github.com/danielrosehill/Claude-Zigbee-Home-Maintenance-Plugin",
-    "description": "Maintain a home Zigbee network \u2014 onboard MQTT broker, coordinator (SMLight / Sonoff / ConBee / etc.), and Home Assistant; manage credentials, network exports, and routine maintenance.",
-    "tags": [
-      "Plugin"
-    ],
-    "category": "Plugins",
-    "category_slug": "plugins",
-    "category_group": "Technical",
-    "added_date": "2026-05-03",
-    "slug": "zigbee-home-maintenance",
-    "created_date": "2026-05-03"
   }
 ]
