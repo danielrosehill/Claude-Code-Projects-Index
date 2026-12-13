@@ -3334,6 +3334,20 @@
     "created_date": "2026-04-20"
   },
   {
+    "name": "Israel Supermarket Benchmark",
+    "url": "https://github.com/danielrosehill/Israel-Supermarket-Benchmark",
+    "description": "Benchmark Israeli supermarket prices: fetch the price-transparency feeds per branch, add online stores, price a household basket, publish reports and datasets.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-13",
+    "slug": "israel-supermarket-benchmark",
+    "created_date": "2026-12-13"
+  },
+  {
     "name": "Jewish Texts Reference",
     "url": "https://github.com/danielrosehill/Jewish-Texts-Reference-Plugin",
     "description": "Look up Jewish texts and references through Sefaria's public REST API (no key, no MCP) \u2014 Tanakh, Talmud, Mishnah, Halakha, Kabbalah, commentary, dictionaries, and topics. Includes nikkud add/strip skills (Dicta nakdan + removenikud APIs, offline regex, unikud fallback).",

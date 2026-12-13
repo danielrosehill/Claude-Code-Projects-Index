@@ -6,6 +6,7 @@ Every repository in the index, ordered by GitHub creation date (newest first). F
 
 | Created | Repository | Category | Description |
 | --- | --- | --- | --- |
+| 2026-12-13 | [Israel Supermarket Benchmark](https://github.com/danielrosehill/Israel-Supermarket-Benchmark) | Plugins | Benchmark Israeli supermarket prices: fetch the price-transparency feeds per branch, add online stores, price a household basket, publish reports and datasets. |
 | 2026-12-10 | [Vpn Ops](https://github.com/danielrosehill/VPN-Ops-Plugin) | Plugins | VPN and Tor egress proxies for agent tools and browsing: fail-closed WireGuard containers (Windscribe, any provider), several countries per container, plus Tor. |
 | 2026-12-10 | [User Scripts](https://github.com/danielrosehill/User-Scripts-Plugin) | Plugins | Develop, test, install and publish browser user scripts. Tampermonkey (and Greasemonkey/Violentmonkey-compatible) skills cover scaffolding, in-browser validation via Claude in Chrome, README generation and version bumping. |
 | 2026-12-10 | [Shell Aliases](https://github.com/danielrosehill/Shell-Aliases-Plugin) | Plugins | Bash aliases and z (zoxide) jump aliases via zalias: add, list, remove; setup installs zoxide + zalias. |

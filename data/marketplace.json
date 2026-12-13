@@ -332,7 +332,7 @@
       },
       "description": "Career planning \u2014 log roles, compare offers, track applications, salary benchmark, with planning/job-search/salary variants.",
       "category": "Staging",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5038,7 +5038,7 @@
       },
       "description": "Prepare photos, video and audio for AI analysis at the smallest viable size: token-budgeted image presets, contact sheets, frame picks, speech-ready audio.",
       "category": "Media Editing",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5052,6 +5052,32 @@
         "token-efficiency",
         "video-frames",
         "audio"
+      ]
+    },
+    {
+      "name": "israel-supermarket-benchmark",
+      "displayName": "Israel Supermarket Benchmark",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Israel-Supermarket-Benchmark"
+      },
+      "description": "Benchmark Israeli supermarket prices: fetch the price-transparency feeds per branch, add online stores, price a household basket, publish reports and datasets.",
+      "category": "Regional",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "israel",
+        "supermarket",
+        "groceries",
+        "prices",
+        "cost-of-living",
+        "kosher",
+        "dataset"
       ]
     }
   ]

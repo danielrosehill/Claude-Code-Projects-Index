@@ -1,6 +1,6 @@
 {
-  "last_built": "2026-12-10T14:42:18",
-  "total_repos": 362,
+  "last_built": "2026-12-13T20:13:44",
+  "total_repos": 363,
   "total_tags": 22,
   "repo_manifest": {
     "Adb Ops": "eac6b257680fdf22edc3aab5756d5735",
@@ -227,6 +227,7 @@
     "Israel Property Research Skills": "88ce078357d5850cb071ee0b22c7e34c",
     "Israel Research Skills": "a6eb328bce649ef1e9c3516e0d451450",
     "Israel Shopping": "48c57005eb5036c509d3b13ad968fd5b",
+    "Israel Supermarket Benchmark": "886afe5576ffb8c8faa5161c69d3aaf5",
     "Jewish Texts Reference": "c21fa42033876f7dff243b19c9bb1048",
     "Jewish Utilities": "c2e1de5b4b64159c3bceadc6e5e7fde9",
     "Kaizen": "218cad859d10a593b0678452eb1329ce",
@@ -367,18 +368,6 @@
     "Writing Editing Plugin": "a9cfbaaecb10f5014e1ea1add4a6cc04"
   },
   "history": [
-    {
-      "date": "2026-10-19T14:31:44",
-      "changes": [
-        {
-          "type": "added",
-          "repos": [
-            "Claude KDE Agent Workspace Plugin"
-          ]
-        }
-      ],
-      "total_repos": 323
-    },
     {
       "date": "2026-10-19T14:32:36",
       "changes": [
@@ -1563,6 +1552,18 @@
         }
       ],
       "total_repos": 362
+    },
+    {
+      "date": "2026-12-13T20:13:44",
+      "changes": [
+        {
+          "type": "added",
+          "repos": [
+            "Israel Supermarket Benchmark"
+          ]
+        }
+      ],
+      "total_repos": 363
     }
   ]
 }

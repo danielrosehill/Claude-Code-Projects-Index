@@ -1878,6 +1878,13 @@ Israeli shopping workflows — find-product orchestrator that runs every channel
 
 ---
 
+### Israel Supermarket Benchmark
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Israel-Supermarket-Benchmark) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Benchmark Israeli supermarket prices: fetch the price-transparency feeds per branch, add online stores, price a household basket, publish reports and datasets.
+
+---
+
 ### Maccabi Online Skills
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Maccabi-Online-Skills) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
