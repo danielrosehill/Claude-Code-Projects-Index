@@ -732,6 +732,23 @@
     "created_date": "2026-11-29"
   },
   {
+    "name": "Brand Identity",
+    "url": "https://github.com/danielrosehill/Brand-Identity-Plugin",
+    "description": "Logo ideas, fonts and colours, then a brand guidelines PDF. Generates 20 or so logo concepts on fal, sets the name in 20 to 30 Google Fonts, compares palettes, builds the font stack, exports square, transparent and 16:9 logo versions, and bundles it all into a shareable brand folder.",
+    "tags": [
+      "Documentation",
+      "Plugin",
+      "Research",
+      "Tool"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-15",
+    "slug": "brand-identity",
+    "created_date": "2026-12-15"
+  },
+  {
     "name": "Browser Data Capture",
     "url": "https://github.com/danielrosehill/Claude-Browser-Data-Capture-Plugin",
     "description": "Streamline programmatic data ingestion against sites and apps that don't ship a documented API \u2014 capture network traffic (HAR, mitmproxy, or live tab via claude-in-chrome), map endpoints, infer schemas, and produce a draft OpenAPI spec you can build a stable client against. Ships skills for per-domain map documents, version-controlled storage in a private GitHub repo, and good-faith vulnerability disclosure if a finding turns up incidentally. White-hat use only.",
@@ -4597,6 +4614,23 @@
     "added_date": "2026-10-19",
     "slug": "server-management-plugin",
     "created_date": "2025-11-15"
+  },
+  {
+    "name": "Session Recap",
+    "url": "https://github.com/danielrosehill/Claude-Session-Recap-Plugin",
+    "description": "Recap your last day of Claude Code sessions as PDF or podcast. Gathers the last N hours of transcripts (subagents included) into a topic digest of what was asked, found, decided and left open, shapes a brief, then renders a PDF report and/or a TTS-safe two-host podcast script. Transcripts stay local; personal settings live in a user profile.",
+    "tags": [
+      "Configuration",
+      "Documentation",
+      "Multi-Agent",
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-15",
+    "slug": "session-recap",
+    "created_date": "2026-12-15"
   },
   {
     "name": "Shell Aliases",

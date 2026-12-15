@@ -424,6 +424,15 @@ Brainstorm N ideas grounded in your context, then tick which to pursue: general,
 
 ---
 
+## Brand
+
+### Brand Identity
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Brand-Identity-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Logo ideas, fonts and colours, then a brand guidelines PDF. Generates 20 or so logo concepts on fal, sets the name in 20 to 30 Google Fonts, compares palettes, builds the font stack, exports square, transparent and 16:9 logo versions, and bundles it all into a shareable brand folder.
+
+---
+
 ## Browser
 
 ### Agent Browsers
@@ -486,6 +495,13 @@ Import a ChatGPT conversation into local files via the browser. Captures the ful
 ---
 
 ## Claude Code
+
+### Session Recap
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Session-Recap-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Recap your last day of Claude Code sessions as PDF or podcast. Gathers the last N hours of transcripts (subagents included) into a topic digest of what was asked, found, decided and left open, shapes a brief, then renders a PDF report and/or a TTS-safe two-host podcast script. Transcripts stay local; personal settings live in a user profile.
+
+---
 
 ### Style Switcher
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Style-Switcher) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)

@@ -1,6 +1,6 @@
 {
-  "last_built": "2026-12-13T20:13:44",
-  "total_repos": 363,
+  "last_built": "2026-12-15T13:37:14",
+  "total_repos": 365,
   "total_tags": 22,
   "repo_manifest": {
     "Adb Ops": "eac6b257680fdf22edc3aab5756d5735",
@@ -52,6 +52,7 @@
     "Bios Tuning": "c0640470089d86ad89b54a4347a42f29",
     "Book Recs": "0cf9cc5448931c1c6c609bf2ae7e7454",
     "Brainstorm": "febc50c1447c4f2cc4623af47205147f",
+    "Brand Identity": "7ed2d739a7e03b981cc4b616f209589f",
     "Browser Data Capture": "bd7083920f101b9f308f5d04399ce8a1",
     "Budgeting": "2193f4976f2a4df7f415553d39fb508a",
     "Buttondown Mgmt": "8daa989cbe344cb51805b8af1654d62e",
@@ -312,6 +313,7 @@
     "Screenshotting": "9dfd927e8551ae151da6a2e5dbff9b01",
     "Security Auditor": "77317fdc048c7c0e5682c6980b34894a",
     "Server Management Plugin": "f1f0f1f09e8834f41cb0a8e80657c04a",
+    "Session Recap": "8bd12dd5af7dada5cdb721882e37509f",
     "Shell Aliases": "0624e98e67b30b97f28eb941acbd468d",
     "Shopping": "9ad3cc28e0b3c7ae74431d3d5a717d5d",
     "Site Skill Builder": "3e2174a83c1a8818efaa688ae19b2136",
@@ -368,24 +370,6 @@
     "Writing Editing Plugin": "a9cfbaaecb10f5014e1ea1add4a6cc04"
   },
   "history": [
-    {
-      "date": "2026-10-19T14:32:36",
-      "changes": [
-        {
-          "type": "added",
-          "repos": [
-            "Kde Agent Workspace"
-          ]
-        },
-        {
-          "type": "removed",
-          "repos": [
-            "Claude KDE Agent Workspace Plugin"
-          ]
-        }
-      ],
-      "total_repos": 323
-    },
     {
       "date": "2026-10-21T18:54:19",
       "changes": [
@@ -1564,6 +1548,19 @@
         }
       ],
       "total_repos": 363
+    },
+    {
+      "date": "2026-12-15T13:37:14",
+      "changes": [
+        {
+          "type": "added",
+          "repos": [
+            "Brand Identity",
+            "Session Recap"
+          ]
+        }
+      ],
+      "total_repos": 365
     }
   ]
 }
