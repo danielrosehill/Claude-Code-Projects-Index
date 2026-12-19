@@ -197,9 +197,9 @@
         "source": "github",
         "repo": "danielrosehill/Claude-Image-Production-Plugin"
       },
-      "description": "Image production \u2014 editing, format conversion, batch ops, and filesystem organisation by resolution, aspect ratio, orientation, format, EXIF time, camera, plus dedupe and metadata scrubbing.",
+      "description": "Image production \u2014 editing, format conversion, batch ops, and filesystem organisation by resolution, aspect ratio, orientation, format, EXIF time, camera, plus panorama stitching, dedupe and metadata scrubbing.",
       "category": "Media Editing",
-      "version": "2.5.0",
+      "version": "2.6.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -638,7 +638,7 @@
       },
       "description": "Israeli shopping workflows \u2014 find-product orchestrator that runs every channel at once (Zap vendor tables, trusted vendors per category, .co.il search, Amazon-to-Israel and AliExpress landed cost, KSP/Ivory branch stock); tech retailers (Ivory, KSP, Bug, TMS, Plonter), pro-audio specialists (KZPro, Speed of Sound, Halilit, Kley Zemer), Hebrew term resolution, ILS conversion, RRP checks, PN cross-reference, brand identification, and compare-to-local for AliExpress items (AliExpress itself: companion plugin aliexpress-shopper).",
       "category": "Personal Productivity",
-      "version": "1.14.2",
+      "version": "1.18.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -4206,9 +4206,9 @@
         "source": "github",
         "repo": "danielrosehill/Feedback"
       },
-      "description": "Voice-first feedback on a PDF, list or diagram: talk, get anchored, structured feedback. Click a spot on a document and speak (or type); comments are pinned to page, line and paragraph, transcribed through any OpenAI-compatible ASR endpoint (self-hosted Whisper/Parakeet or hosted) and returned to the agent in reading order, with per-comment outcomes and rounds. Also list forms (one answer per item, notes, autosave) and clickable Graphviz diagram review. Formerly feedback-panel.",
+      "description": "Voice-first feedback on a PDF, list or diagram: talk, get anchored, structured feedback. Click a spot on a document and speak (or type); comments are pinned to page, line and paragraph, transcribed through any OpenAI-compatible ASR endpoint (self-hosted Whisper/Parakeet or hosted) and returned to the agent in reading order, with per-comment outcomes and rounds. Also list forms (one answer per item, notes, autosave) and clickable Graphviz diagram review, and visual proofing of fonts, logos and images (Pick / Maybe / No, spots and areas). Formerly feedback-panel.",
       "category": "AI & Context",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5129,6 +5129,32 @@
         "brand-guidelines",
         "typst",
         "fal"
+      ]
+    },
+    {
+      "name": "israel-restaurant-reservations",
+      "displayName": "Israel Restaurant Reservations",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Israel-Restaurant-Reservations"
+      },
+      "description": "Book restaurants in Israel: Ontopo, Tabit and Rest searched together, options compared, booked after you confirm (\u05d4\u05d6\u05de\u05e0\u05ea \u05de\u05e7\u05d5\u05dd \u05d1\u05de\u05e1\u05e2\u05d3\u05d4).",
+      "category": "Regional",
+      "version": "0.1.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "israel",
+        "restaurants",
+        "reservations",
+        "ontopo",
+        "tabit",
+        "kosher",
+        "hebrew"
       ]
     }
   ]

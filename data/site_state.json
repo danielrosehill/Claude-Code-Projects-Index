@@ -1,6 +1,6 @@
 {
-  "last_built": "2026-12-15T13:37:14",
-  "total_repos": 365,
+  "last_built": "2026-12-19T22:18:36",
+  "total_repos": 366,
   "total_tags": 22,
   "repo_manifest": {
     "Adb Ops": "eac6b257680fdf22edc3aab5756d5735",
@@ -169,7 +169,7 @@
     "Email Toolkit": "5c03a250f8773a34267848f100e459e8",
     "Family Systems Context": "3839bfa4566af747df7a1c0bf22b6673",
     "Favorite Plugins Installers": "37d8b975768462a89afc0f122599194e",
-    "Feedback": "34993560192839d922a09dad3718e858",
+    "Feedback": "2c642fcfca7428bb9c8d5216a8ef1c2f",
     "FeedCoin": "c1ff917c1bd23bb4cb3ddb2a1ae237fa",
     "Filesystem Organiser": "77017bd64020cd801ec153cb8bd43b8f",
     "Find My Device": "4210d36c83da32d83d6ab0417bd4193c",
@@ -209,7 +209,7 @@
     "Ideation Planning": "cce213dee7e20f23ecf74b51ace6c18b",
     "Ikea Israel": "6007b18ce7c9d22d95a9bc53178871ee",
     "Image Osint": "1cfd0eacfb385de42edf11e4deff9f42",
-    "Image Production": "2565e454e2cb5552695464cdcc23f726",
+    "Image Production": "678d463c9063f104ecd06fe428fd4584",
     "Imagemeter": "9c89a30117fdc0bb82b962d6c4b780be",
     "IP Cam Lockdown": "ede0175dcd89233cd62ebab3a6043cb8",
     "Israel Agent Skills": "a168effac1c1ffb5122505fcc1cfdf55",
@@ -227,6 +227,7 @@
     "Israel Post": "9f491d0aea21042f4f0bf704db788d72",
     "Israel Property Research Skills": "88ce078357d5850cb071ee0b22c7e34c",
     "Israel Research Skills": "a6eb328bce649ef1e9c3516e0d451450",
+    "Israel Restaurant Reservations": "2553236a94347c8b7fcf017a8dfadd88",
     "Israel Shopping": "48c57005eb5036c509d3b13ad968fd5b",
     "Israel Supermarket Benchmark": "886afe5576ffb8c8faa5161c69d3aaf5",
     "Jewish Texts Reference": "c21fa42033876f7dff243b19c9bb1048",
@@ -370,21 +371,6 @@
     "Writing Editing Plugin": "a9cfbaaecb10f5014e1ea1add4a6cc04"
   },
   "history": [
-    {
-      "date": "2026-10-21T18:54:19",
-      "changes": [
-        {
-          "type": "added",
-          "repos": [
-            "Gh Ops",
-            "Linux Bt",
-            "Maccabi Online Skills",
-            "Marketplace Guide"
-          ]
-        }
-      ],
-      "total_repos": 327
-    },
     {
       "date": "2026-10-22T22:02:01",
       "changes": [
@@ -1561,6 +1547,25 @@
         }
       ],
       "total_repos": 365
+    },
+    {
+      "date": "2026-12-19T22:18:36",
+      "changes": [
+        {
+          "type": "added",
+          "repos": [
+            "Israel Restaurant Reservations"
+          ]
+        },
+        {
+          "type": "modified",
+          "repos": [
+            "Feedback",
+            "Image Production"
+          ]
+        }
+      ],
+      "total_repos": 366
     }
   ]
 }

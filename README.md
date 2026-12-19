@@ -1793,7 +1793,7 @@ Unofficial Hugging Face publisher skills for AI agents: create datasets, models 
 ### Image Production
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Image-Production-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Image production — editing, format conversion, batch ops, and filesystem organisation by resolution, aspect ratio, orientation, format, EXIF time, camera, plus dedupe and metadata scrubbing.
+Image production — editing, format conversion, batch ops, and filesystem organisation by resolution, aspect ratio, orientation, format, EXIF time, camera, plus panorama stitching, dedupe and metadata scrubbing.
 
 ---
 
@@ -1884,6 +1884,13 @@ Israeli company research from public records: registry, court cases, media, fili
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Israel-Post-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Israel Post (דואר ישראל) operations: send registered letters online (מכתב דיגיטלי), book, check and cancel branch appointments, add them to your calendar, track parcels.
+
+---
+
+### Israel Restaurant Reservations
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Israel-Restaurant-Reservations) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Book restaurants in Israel: Ontopo, Tabit and Rest searched together, options compared, booked after you confirm (הזמנת מקום במסעדה).
 
 ---
 
@@ -2236,7 +2243,7 @@ The one email plugin: turn .eml exports into threaded PDFs (correct right-to-lef
 ### Feedback
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Feedback) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Voice-first feedback on a PDF, list or diagram: talk, get anchored, structured feedback. Click a spot on a document and speak (or type); comments are pinned to page, line and paragraph, transcribed through any OpenAI-compatible ASR endpoint (self-hosted Whisper/Parakeet or hosted) and returned to the agent in reading order, with per-comment outcomes and rounds. Also list forms (one answer per item, notes, autosave) and clickable Graphviz diagram review. Formerly feedback-panel.
+Voice-first feedback on a PDF, list or diagram: talk, get anchored, structured feedback. Click a spot on a document and speak (or type); comments are pinned to page, line and paragraph, transcribed through any OpenAI-compatible ASR endpoint (self-hosted Whisper/Parakeet or hosted) and returned to the agent in reading order, with per-comment outcomes and rounds. Also list forms (one answer per item, notes, autosave) and clickable Graphviz diagram review, and visual proofing of fonts, logos and images (Pick / Maybe / No, spots and areas). Formerly feedback-panel.
 
 ---
 
