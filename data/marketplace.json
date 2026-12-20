@@ -638,7 +638,7 @@
       },
       "description": "Israeli shopping workflows \u2014 find-product orchestrator that runs every channel at once (Zap vendor tables, trusted vendors per category, .co.il search, Amazon-to-Israel and AliExpress landed cost, KSP/Ivory branch stock); tech retailers (Ivory, KSP, Bug, TMS, Plonter), pro-audio specialists (KZPro, Speed of Sound, Halilit, Kley Zemer), Hebrew term resolution, ILS conversion, RRP checks, PN cross-reference, brand identification, and compare-to-local for AliExpress items (AliExpress itself: companion plugin aliexpress-shopper).",
       "category": "Personal Productivity",
-      "version": "1.18.0",
+      "version": "1.21.1",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5155,6 +5155,30 @@
         "tabit",
         "kosher",
         "hebrew"
+      ]
+    },
+    {
+      "name": "taste-elicitation",
+      "displayName": "Taste Elicitation",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Taste-Elicitation-Pattern"
+      },
+      "description": "Teach an agent your taste by reacting to examples in a form: 50 cards, one at a time, then it writes a preference document any agent can load. Films, books, courses, UI design, AI reply style.",
+      "category": "AI & Context",
+      "version": "0.1.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "preferences",
+        "personalization",
+        "context",
+        "recommendations",
+        "taste"
       ]
     }
   ]

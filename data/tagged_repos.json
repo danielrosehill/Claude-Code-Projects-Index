@@ -5033,6 +5033,21 @@
     "created_date": "2026-11-18"
   },
   {
+    "name": "Taste Elicitation",
+    "url": "https://github.com/danielrosehill/Taste-Elicitation-Pattern",
+    "description": "Teach an agent your taste by reacting to examples in a form: 50 cards, one at a time, then it writes a preference document any agent can load. Films, books, courses, UI design, AI reply style.",
+    "tags": [
+      "Documentation",
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-20",
+    "slug": "taste-elicitation",
+    "created_date": "2026-12-20"
+  },
+  {
     "name": "Taxonomy Creation",
     "url": "https://github.com/danielrosehill/Claude-Taxonomy-Creation-Plugin",
     "description": "Generate taxonomy and lookup tables (countries, currencies, languages, US states, timezones, custom domain taxonomies) and load them into Postgres, SQLite, MySQL, or export to CSV/JSON/SQL seed files. For data engineers, CMS builders, and eval pipeline authors.",

@@ -1,6 +1,6 @@
 {
-  "last_built": "2026-12-19T22:18:36",
-  "total_repos": 366,
+  "last_built": "2026-12-20T12:43:56",
+  "total_repos": 367,
   "total_tags": 22,
   "repo_manifest": {
     "Adb Ops": "eac6b257680fdf22edc3aab5756d5735",
@@ -341,6 +341,7 @@
     "Synthetic Data": "f6f6ff4c3f38e289240204a5d41384b6",
     "System Recovery Mode": "e4b1bf9ffc77ed4ee768e4d57e2ef632",
     "Tasker Adb": "1b9e52a8cf7a1591031af7ff8d57917b",
+    "Taste Elicitation": "a989cfad6c0616fd71423434632a865d",
     "Taxonomy Creation": "e057e1a0d53bc9ee8ecb3404080856ea",
     "Tech Comms Diagrams": "52b3298f1ea5d5e47ffb353791c7ebec",
     "Technical Docs": "2fce50fda87bc2576356ea054acef649",
@@ -371,44 +372,6 @@
     "Writing Editing Plugin": "a9cfbaaecb10f5014e1ea1add4a6cc04"
   },
   "history": [
-    {
-      "date": "2026-10-22T22:02:01",
-      "changes": [
-        {
-          "type": "added",
-          "repos": [
-            "Agent Exchange",
-            "Avp Music Video",
-            "Dead Drop",
-            "Hotkey Builder",
-            "Network Tmp",
-            "Onepassword Feedback",
-            "Planning Docs",
-            "Pseudospam Filter",
-            "Skill Or Not",
-            "Start Here"
-          ]
-        },
-        {
-          "type": "removed",
-          "repos": [
-            "Agent Relay",
-            "Context Toolkit",
-            "HP5200 Printer",
-            "Idea Breakout",
-            "Repo Mgmt",
-            "Spamhole"
-          ]
-        },
-        {
-          "type": "modified",
-          "repos": [
-            "User Memory"
-          ]
-        }
-      ],
-      "total_repos": 331
-    },
     {
       "date": "2026-10-25T12:32:20",
       "changes": [
@@ -1566,6 +1529,18 @@
         }
       ],
       "total_repos": 366
+    },
+    {
+      "date": "2026-12-20T12:43:56",
+      "changes": [
+        {
+          "type": "added",
+          "repos": [
+            "Taste Elicitation"
+          ]
+        }
+      ],
+      "total_repos": 367
     }
   ]
 }

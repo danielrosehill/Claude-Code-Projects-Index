@@ -1422,6 +1422,15 @@ The Public Plugin, Private Overlay standard for agent plugins, aligned with Anth
 
 ---
 
+## Preferences
+
+### Taste Elicitation
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Taste-Elicitation-Pattern) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Teach an agent your taste by reacting to examples in a form: 50 cards, one at a time, then it writes a preference document any agent can load. Films, books, courses, UI design, AI reply style.
+
+---
+
 ## Productivity
 
 ### Schedule Manager
