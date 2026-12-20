@@ -311,6 +311,21 @@
     "created_date": "2026-04-12"
   },
   {
+    "name": "AI Interaction Preferences",
+    "url": "https://github.com/danielrosehill/AI-Interaction-Preference-Elicitation",
+    "description": "Pick the better of two AI replies, get your own system prompt. Blind form tests length, tone, structure, pushback and more, writes a preference document and system prompt, then tests it against the default.",
+    "tags": [
+      "Documentation",
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-20",
+    "slug": "ai-interaction-preferences",
+    "created_date": "2026-12-20"
+  },
+  {
     "name": "AI Memory Planning 0426",
     "url": "https://github.com/danielrosehill/AI-Memory-Planning-0426",
     "description": "Planning notes and architecture diagrams exploring three complementary methods for building a personal AI memory system over a vector store \u2014 passive distillation from chat, agentic interviews, and manual curation.",
@@ -5035,7 +5050,7 @@
   {
     "name": "Taste Elicitation",
     "url": "https://github.com/danielrosehill/Taste-Elicitation-Pattern",
-    "description": "Teach an agent your taste by reacting to examples in a form: 50 cards, one at a time, then it writes a preference document any agent can load. Films, books, courses, UI design, AI reply style.",
+    "description": "Teach an agent your taste by reacting to examples in a form: 50 cards, one at a time, then it writes a preference document any agent can load. Films, books, courses, UI design.",
     "tags": [
       "Documentation",
       "Plugin"

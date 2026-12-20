@@ -1,6 +1,6 @@
 {
-  "last_built": "2026-12-20T12:43:56",
-  "total_repos": 367,
+  "last_built": "2026-12-20T12:53:56",
+  "total_repos": 368,
   "total_tags": 22,
   "repo_manifest": {
     "Adb Ops": "eac6b257680fdf22edc3aab5756d5735",
@@ -24,6 +24,7 @@
     "AI Engineering": "20b7851e3856d0169723c13ad66e145a",
     "AI Eval": "2e3f5f06b85e68df8f950ae7203d95eb",
     "AI Ideation Runs": "17b4c53b21b64df832783c7e2e5096cd",
+    "AI Interaction Preferences": "c7626ce19095e737eb0d416c32c2f06d",
     "AI Memory Planning 0426": "f146329ba0aca22fa2f180de117094a5",
     "AI Model Development": "d2b5822f565bae5739029f74b48d5d7c",
     "AI Model Research": "9c45e1524394a7002ed5e6b137964a43",
@@ -341,7 +342,7 @@
     "Synthetic Data": "f6f6ff4c3f38e289240204a5d41384b6",
     "System Recovery Mode": "e4b1bf9ffc77ed4ee768e4d57e2ef632",
     "Tasker Adb": "1b9e52a8cf7a1591031af7ff8d57917b",
-    "Taste Elicitation": "a989cfad6c0616fd71423434632a865d",
+    "Taste Elicitation": "bc69bb1497456659c39fba20457962ee",
     "Taxonomy Creation": "e057e1a0d53bc9ee8ecb3404080856ea",
     "Tech Comms Diagrams": "52b3298f1ea5d5e47ffb353791c7ebec",
     "Technical Docs": "2fce50fda87bc2576356ea054acef649",
@@ -372,38 +373,6 @@
     "Writing Editing Plugin": "a9cfbaaecb10f5014e1ea1add4a6cc04"
   },
   "history": [
-    {
-      "date": "2026-10-25T12:32:20",
-      "changes": [
-        {
-          "type": "added",
-          "repos": [
-            "Comparison Artifacts",
-            "Habits",
-            "Kaizen Please",
-            "New Task Split",
-            "Ubuntu Admin",
-            "Ubuntu Security",
-            "Vendor Liaison"
-          ]
-        },
-        {
-          "type": "removed",
-          "repos": [
-            "Feedback Filer",
-            "Gh Ops",
-            "Linux Av Manager",
-            "Linux Desktop Mgmt",
-            "Linux Server Mgmt",
-            "Onepassword Feedback",
-            "Security Checkup",
-            "Sop Library",
-            "Sysadmin Homelab"
-          ]
-        }
-      ],
-      "total_repos": 329
-    },
     {
       "date": "2026-10-25T15:38:47",
       "changes": [
@@ -1541,6 +1510,24 @@
         }
       ],
       "total_repos": 367
+    },
+    {
+      "date": "2026-12-20T12:53:56",
+      "changes": [
+        {
+          "type": "added",
+          "repos": [
+            "AI Interaction Preferences"
+          ]
+        },
+        {
+          "type": "modified",
+          "repos": [
+            "Taste Elicitation"
+          ]
+        }
+      ],
+      "total_repos": 368
     }
   ]
 }

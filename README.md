@@ -2339,7 +2339,7 @@ The Public Plugin, Private Overlay standard for agent plugins, aligned with Anth
 ### Taste Elicitation
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Taste-Elicitation-Pattern) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Teach an agent your taste by reacting to examples in a form: 50 cards, one at a time, then it writes a preference document any agent can load. Films, books, courses, UI design, AI reply style.
+Teach an agent your taste by reacting to examples in a form: 50 cards, one at a time, then it writes a preference document any agent can load. Films, books, courses, UI design.
 
 ---
 
@@ -2498,6 +2498,15 @@ Manage a Synology NAS via SSH — guided first-run onboarding, share/volume insp
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Synthetic-Data-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 General-purpose synthetic data generation: varied LLM-written text (training pairs, eval inputs, personas, records, read-aloud sentences) on any model route, plus tabular fit-and-sample, schema generation, PII swap, real-to-synthetic conversion, diversity and quality checks. Private preferences live in a user-data overlay.
+
+---
+
+## System Prompt
+
+### AI Interaction Preferences
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/AI-Interaction-Preference-Elicitation) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Pick the better of two AI replies, get your own system prompt. Blind form tests length, tone, structure, pushback and more, writes a preference document and system prompt, then tests it against the default.
 
 ---
 

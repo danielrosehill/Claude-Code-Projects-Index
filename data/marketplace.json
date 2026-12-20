@@ -5164,9 +5164,9 @@
         "source": "github",
         "repo": "danielrosehill/Taste-Elicitation-Pattern"
       },
-      "description": "Teach an agent your taste by reacting to examples in a form: 50 cards, one at a time, then it writes a preference document any agent can load. Films, books, courses, UI design, AI reply style.",
+      "description": "Teach an agent your taste by reacting to examples in a form: 50 cards, one at a time, then it writes a preference document any agent can load. Films, books, courses, UI design.",
       "category": "AI & Context",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5179,6 +5179,30 @@
         "context",
         "recommendations",
         "taste"
+      ]
+    },
+    {
+      "name": "ai-interaction-preferences",
+      "displayName": "AI Interaction Preferences",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/AI-Interaction-Preference-Elicitation"
+      },
+      "description": "Pick the better of two AI replies, get your own system prompt. Blind form tests length, tone, structure, pushback and more, writes a preference document and system prompt, then tests it against the default.",
+      "category": "AI & Context",
+      "version": "0.1.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "system-prompt",
+        "preferences",
+        "personalization",
+        "tone",
+        "response-style"
       ]
     }
   ]
