@@ -638,7 +638,7 @@
       },
       "description": "Israeli shopping workflows \u2014 find-product orchestrator that runs every channel at once (Zap vendor tables, trusted vendors per category, .co.il search, Amazon-to-Israel and AliExpress landed cost, KSP/Ivory branch stock); tech retailers (Ivory, KSP, Bug, TMS, Plonter), pro-audio specialists (KZPro, Speed of Sound, Halilit, Kley Zemer), Hebrew term resolution, ILS conversion, RRP checks, PN cross-reference, brand identification, and compare-to-local for AliExpress items (AliExpress itself: companion plugin aliexpress-shopper).",
       "category": "Personal Productivity",
-      "version": "1.21.1",
+      "version": "1.22.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -2596,7 +2596,7 @@
       },
       "description": "Freight volume arithmetic from a product's external dimensions \u2014 retrieves and cross-checks dimensions from a supplier listing, then pallet quantity across 11 pallet standards, container loads palletised or floor-loaded for 20 ft / 40 ft / HC / reefer / 13.6 m trailer with stated buffers and payload limits, master-carton permutations ranked by units per container, and freight cost per unit from rates you supply. Reproduces published trade figures; holds no rate data and makes no network call.",
       "category": "Marketing & Shopping",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -3878,9 +3878,9 @@
         "source": "github",
         "repo": "danielrosehill/Network-Playbook"
       },
-      "description": "Document a home network so it can be rebuilt after a move: scan and probe it, then keep a printable PDF playbook and an agent-readable JSON definition.",
+      "description": "Document a home network so it can be rebuilt after a move: scan and probe it, then keep a printable PDF playbook, an agent-readable JSON definition and an editable network diagram.",
       "category": "Network & Smart Home",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -4399,7 +4399,7 @@
       },
       "description": "ImageMeter photos on Drive: find dimensions, export JSON/CSV, tidy sync folders.",
       "category": "Hardware & Maker",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -4767,9 +4767,9 @@
         "source": "github",
         "repo": "danielrosehill/Skill-Packaging"
       },
-      "description": "Skill packaging: gather agent skills from other people's plugins and repos, or your own, into your own public or private plugin, with licence checks, attribution and provenance.",
+      "description": "Skill packaging: gather agent skills from other people's plugins and repos, or your own, into your own public or private plugin, or integrate open source software as a skill, with licence checks, attribution and provenance.",
       "category": "AI & Context",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5203,6 +5203,55 @@
         "personalization",
         "tone",
         "response-style"
+      ]
+    },
+    {
+      "name": "legal-reference-notes",
+      "displayName": "Legal Reference Notes",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Legal-Reference-Notes"
+      },
+      "description": "Plain-English legal reference notes with sources (Israeli consumer and tenancy law so far), and skills to look them up, research new ones, keep them current and contribute changes by pull request.",
+      "category": "Regional",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "law",
+        "legal",
+        "consumer-rights",
+        "tenancy",
+        "israel"
+      ]
+    },
+    {
+      "name": "israel-standards",
+      "displayName": "Israel Standards",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Israel-Standards-Plugin"
+      },
+      "description": "Israeli standards (teken, \u05ea\"\u05d9): binding or not, editions, amendments. Write English and Hebrew summaries, contribute them, load them into a knowledge store.",
+      "category": "Regional",
+      "version": "0.1.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "israel",
+        "standards",
+        "teken",
+        "sii",
+        "hebrew",
+        "compliance"
       ]
     }
   ]

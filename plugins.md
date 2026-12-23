@@ -991,6 +991,13 @@ Israeli shopping workflows — find-product orchestrator that runs every channel
 
 ---
 
+### Israel Standards
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Israel-Standards-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Israeli standards (teken, ת"י): binding or not, editions, amendments. Write English and Hebrew summaries, contribute them, load them into a knowledge store.
+
+---
+
 ### Israel Supermarket Benchmark
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Israel-Supermarket-Benchmark) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
@@ -1052,6 +1059,15 @@ Amazon KDP paperback production with Typst — choose a standard trim, typeset t
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/label-printer-plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
 Design and print labels from Claude Code. Turns "four labels for the wine bottles with a wine icon" into a finished label: Iconify icon search (filled icons first), fonts by name with automatic download (IBM Plex Sans Bold by default), auto two-line wrap, icon-left/icon-top/QR layouts and saved styles, sized to the loaded media (Brother DK and TZe, NIIMBOT die-cut; live tape detection on bridge and hub printers). Prints through pluggable backends: CUPS, ptouch-print, brother_ql, a USB print bridge (P-touch or niimblue-node for NIIMBOT) or a LAN Print Hub. Printers, styles and templates live in the user's own Label-Templates repo, created from a public template. Also bundles the original P-touch MCP server.
+
+---
+
+## Law
+
+### Legal Reference Notes
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Legal-Reference-Notes) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Plain-English legal reference notes with sources (Israeli consumer and tenancy law so far), and skills to look them up, research new ones, keep them current and contribute changes by pull request.
 
 ---
 
@@ -1178,7 +1194,7 @@ Two agents in one repo? Message the other, agree who owns which files and git op
 ### Network Playbook
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Network-Playbook) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Document a home network so it can be rebuilt after a move: scan and probe it, then keep a printable PDF playbook and an agent-readable JSON definition.
+Document a home network so it can be rebuilt after a move: scan and probe it, then keep a printable PDF playbook, an agent-readable JSON definition and an editable network diagram.
 
 ---
 
@@ -1535,7 +1551,7 @@ Proactive skill development inside a live workflow. Ask 'should this become a sk
 ### Skill Packaging
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Skill-Packaging) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Skill packaging: gather agent skills from other people's plugins and repos, or your own, into your own public or private plugin, with licence checks, attribution and provenance.
+Skill packaging: gather agent skills from other people's plugins and repos, or your own, into your own public or private plugin, or integrate open source software as a skill, with licence checks, attribution and provenance.
 
 ---
 

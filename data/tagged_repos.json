@@ -3380,6 +3380,20 @@
     "created_date": "2026-04-20"
   },
   {
+    "name": "Israel Standards",
+    "url": "https://github.com/danielrosehill/Israel-Standards-Plugin",
+    "description": "Israeli standards (teken, \u05ea\"\u05d9): binding or not, editions, amendments. Write English and Hebrew summaries, contribute them, load them into a knowledge store.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-23",
+    "slug": "israel-standards",
+    "created_date": "2026-12-23"
+  },
+  {
     "name": "Israel Supermarket Benchmark",
     "url": "https://github.com/danielrosehill/Israel-Supermarket-Benchmark",
     "description": "Benchmark Israeli supermarket prices: fetch the price-transparency feeds per branch, add online stores, price a household basket, publish reports and datasets.",
@@ -3558,6 +3572,22 @@
     "added_date": "2026-04-19",
     "slug": "legal-investigative",
     "created_date": "2026-04-19"
+  },
+  {
+    "name": "Legal Reference Notes",
+    "url": "https://github.com/danielrosehill/Legal-Reference-Notes",
+    "description": "Plain-English legal reference notes with sources (Israeli consumer and tenancy law so far), and skills to look them up, research new ones, keep them current and contribute changes by pull request.",
+    "tags": [
+      "Documentation",
+      "Plugin",
+      "Research"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-23",
+    "slug": "legal-reference-notes",
+    "created_date": "2026-12-23"
   },
   {
     "name": "License Populator",
@@ -3965,7 +3995,7 @@
   {
     "name": "Network Playbook",
     "url": "https://github.com/danielrosehill/Network-Playbook",
-    "description": "Document a home network so it can be rebuilt after a move: scan and probe it, then keep a printable PDF playbook and an agent-readable JSON definition.",
+    "description": "Document a home network so it can be rebuilt after a move: scan and probe it, then keep a printable PDF playbook, an agent-readable JSON definition and an editable network diagram.",
     "tags": [
       "Plugin"
     ],
@@ -4739,7 +4769,7 @@
   {
     "name": "Skill Packaging",
     "url": "https://github.com/danielrosehill/Skill-Packaging",
-    "description": "Skill packaging: gather agent skills from other people's plugins and repos, or your own, into your own public or private plugin, with licence checks, attribution and provenance.",
+    "description": "Skill packaging: gather agent skills from other people's plugins and repos, or your own, into your own public or private plugin, or integrate open source software as a skill, with licence checks, attribution and provenance.",
     "tags": [
       "Plugin"
     ],

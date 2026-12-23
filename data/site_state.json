@@ -1,6 +1,6 @@
 {
-  "last_built": "2026-12-20T12:53:56",
-  "total_repos": 368,
+  "last_built": "2026-12-23T11:56:54",
+  "total_repos": 370,
   "total_tags": 22,
   "repo_manifest": {
     "Adb Ops": "eac6b257680fdf22edc3aab5756d5735",
@@ -230,6 +230,7 @@
     "Israel Research Skills": "a6eb328bce649ef1e9c3516e0d451450",
     "Israel Restaurant Reservations": "2553236a94347c8b7fcf017a8dfadd88",
     "Israel Shopping": "48c57005eb5036c509d3b13ad968fd5b",
+    "Israel Standards": "99bab317d881e2ee2f62e7a4f7a5112f",
     "Israel Supermarket Benchmark": "886afe5576ffb8c8faa5161c69d3aaf5",
     "Jewish Texts Reference": "c21fa42033876f7dff243b19c9bb1048",
     "Jewish Utilities": "c2e1de5b4b64159c3bceadc6e5e7fde9",
@@ -242,6 +243,7 @@
     "Laptop Search 1126": "c9049229df39f4595ea929f193a87abe",
     "Learning": "bdd5fc3bf3541fd8ce6c699c6bbd7dcc",
     "Legal Investigative": "81e63590037a6a40de7d2185dfcc215b",
+    "Legal Reference Notes": "2d18179d739cec7432fe333bcaf654f1",
     "License Populator": "fcf20414f2c6e6a22d4f0ca60aa0915b",
     "Linux Bt": "0ebe576de91d8a5df495f3f57fa90958",
     "Linux Desktop ClaudeMD Seeder": "1027aa4623a63f0aee7a92e8a94d82fe",
@@ -269,7 +271,7 @@
     "My Tone Of Voice": "f650c30dbe7652b88ec9bd3bf99ebfab",
     "Narrated Video Context": "ce81a65184d73a2e1f3e93b1490789a0",
     "Network Forensics": "662c53320d1bbd8854399cabb8e5d959",
-    "Network Playbook": "7e7602d79205e777440a764bbc56101a",
+    "Network Playbook": "2b4f3c019d4236ee0e39a0e72c1c46ab",
     "Network Tmp": "65119529dd414d25393e0cb889bcd850",
     "New Turn Claude Hook": "69e06775261d47a540621131a3097e03",
     "News Brief": "692eb6b57bc00f73f30ed8ed9878ee12",
@@ -321,7 +323,7 @@
     "Site Skill Builder": "3e2174a83c1a8818efaa688ae19b2136",
     "Skill Creation Research": "88f0c50ab8e90e60823d055a1fcf2523",
     "Skill Genie": "9a720cec3f6e60f3b57abe8c52f42895",
-    "Skill Packaging": "7da21bc6eda22858bd85ac9b46b2b90f",
+    "Skill Packaging": "a6cb08eedccdb6b031f55a8bc81a5a78",
     "Skills Pusher": "0eeaa8252f7bdbb184fbb30bff141fac",
     "Smart Home": "ac6d05c814dd067e0b134e4c1d3890e5",
     "Smithery Claude Code MCP Jumpstarter": "01f067df002274e3998e42b9d019b8f5",
@@ -373,24 +375,6 @@
     "Writing Editing Plugin": "a9cfbaaecb10f5014e1ea1add4a6cc04"
   },
   "history": [
-    {
-      "date": "2026-10-25T15:38:47",
-      "changes": [
-        {
-          "type": "added",
-          "repos": [
-            "Session Restore"
-          ]
-        },
-        {
-          "type": "modified",
-          "repos": [
-            "Kde Agent Workspace"
-          ]
-        }
-      ],
-      "total_repos": 330
-    },
     {
       "date": "2026-10-25T15:48:45",
       "changes": [
@@ -1528,6 +1512,26 @@
         }
       ],
       "total_repos": 368
+    },
+    {
+      "date": "2026-12-23T11:56:54",
+      "changes": [
+        {
+          "type": "added",
+          "repos": [
+            "Israel Standards",
+            "Legal Reference Notes"
+          ]
+        },
+        {
+          "type": "modified",
+          "repos": [
+            "Network Playbook",
+            "Skill Packaging"
+          ]
+        }
+      ],
+      "total_repos": 370
     }
   ]
 }
