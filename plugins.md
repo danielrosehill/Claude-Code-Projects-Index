@@ -1571,6 +1571,15 @@ Brainstorm new agent skills and plugins: complementary skills for your plugins, 
 
 ---
 
+## Sms
+
+### Google Messages
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Google-Messages-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Read SMS, put pickup codes in your calendar, bin old texts and opt out of marketing SMS, through Google Messages for web.
+
+---
+
 ## Sop
 
 ### Sop Writer

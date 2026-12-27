@@ -7,6 +7,7 @@ Every repository in the index, ordered by GitHub creation date (newest first). F
 | Created | Repository | Category | Description |
 | --- | --- | --- | --- |
 | 2026-12-27 | [Pexels](https://github.com/danielrosehill/Pexels-Plugin) | Plugins | Upload photos to Pexels and organise collections: batch upload from local files or Google Photos, create, edit, sort and describe collections. |
+| 2026-12-27 | [Google Messages](https://github.com/danielrosehill/Google-Messages-Plugin) | Plugins | Read SMS, put pickup codes in your calendar, bin old texts and opt out of marketing SMS, through Google Messages for web. |
 | 2026-12-23 | [Legal Reference Notes](https://github.com/danielrosehill/Legal-Reference-Notes) | Plugins | Plain-English legal reference notes with sources (Israeli consumer and tenancy law so far), and skills to look them up, research new ones, keep them current and contribute changes by pull request. |
 | 2026-12-23 | [Israel Standards](https://github.com/danielrosehill/Israel-Standards-Plugin) | Plugins | Israeli standards (teken, ת"י): binding or not, editions, amendments. Write English and Hebrew summaries, contribute them, load them into a knowledge store. |
 | 2026-12-20 | [Taste Elicitation](https://github.com/danielrosehill/Taste-Elicitation-Pattern) | Plugins | Teach an agent your taste by reacting to examples in a form: 50 cards, one at a time, then it writes a preference document any agent can load. Films, books, courses, UI design. |

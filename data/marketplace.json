@@ -5277,6 +5277,30 @@
         "upload"
       ],
       "category": "Media Editing"
+    },
+    {
+      "name": "google-messages",
+      "displayName": "Google Messages",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Google-Messages-Plugin"
+      },
+      "description": "Read SMS, put pickup codes in your calendar, bin old texts and opt out of marketing SMS, through Google Messages for web.",
+      "category": "Personal Productivity",
+      "version": "0.1.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "sms",
+        "google-messages",
+        "parcels",
+        "calendar",
+        "unsubscribe"
+      ]
     }
   ]
 }

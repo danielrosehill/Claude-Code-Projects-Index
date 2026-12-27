@@ -2767,6 +2767,20 @@
     "created_date": "2026-04-09"
   },
   {
+    "name": "Google Messages",
+    "url": "https://github.com/danielrosehill/Google-Messages-Plugin",
+    "description": "Read SMS, put pickup codes in your calendar, bin old texts and opt out of marketing SMS, through Google Messages for web.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-27",
+    "slug": "google-messages",
+    "created_date": "2026-12-27"
+  },
+  {
     "name": "Google Photos",
     "url": "https://github.com/danielrosehill/Claude-Google-Photos-Plugin",
     "description": "Google Photos: albums, picker downloads, album backup. Create albums and upload into them (Library API), download photos the user picks (Picker API), drive a signed-in Chrome for what the APIs dropped in 2025 (download or share any album, add to app-made albums), and incremental deduplicated album backup to disk, NAS or rclone with add-only offsite and M-Disc volumes. Per-account profiles.",
