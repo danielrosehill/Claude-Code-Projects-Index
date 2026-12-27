@@ -4260,6 +4260,20 @@
     "created_date": "2026-03-04"
   },
   {
+    "name": "Pexels",
+    "url": "https://github.com/danielrosehill/Pexels-Plugin",
+    "description": "Upload photos to Pexels and organise collections: batch upload from local files or Google Photos, create, edit, sort and describe collections.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-27",
+    "slug": "pexels",
+    "created_date": "2026-12-27"
+  },
+  {
     "name": "Pipewire Audio",
     "url": "https://github.com/danielrosehill/Claude-Pipewire-Skills-plugin",
     "description": "Claude Code skills for taming Pipewire/Wireplumber audio on Linux \u2014 manage default devices, persistent device-priority rules, per-app routing, mic level checks, and EasyEffects bindings.",

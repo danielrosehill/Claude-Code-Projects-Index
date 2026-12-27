@@ -1395,6 +1395,15 @@ Print shops from your agent: PDF prep, a printing folder by date/subject/printer
 
 ---
 
+## Pexels
+
+### Pexels
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Pexels-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Upload photos to Pexels and organise collections: batch upload from local files or Google Photos, create, edit, sort and describe collections.
+
+---
+
 ## Pipewire
 
 ### Pipewire Audio

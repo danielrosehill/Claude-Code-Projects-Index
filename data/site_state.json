@@ -1,6 +1,6 @@
 {
-  "last_built": "2026-12-23T11:56:54",
-  "total_repos": 370,
+  "last_built": "2026-12-27T14:57:36",
+  "total_repos": 371,
   "total_tags": 22,
   "repo_manifest": {
     "Adb Ops": "eac6b257680fdf22edc3aab5756d5735",
@@ -289,6 +289,7 @@
     "Ops Notebook Template": "acec08db1f07a3f2389eefd8fb07fb24",
     "Panel Of Claude": "1cf459e6224c37aac761a65e21de2c54",
     "Perspective Finder Prompt": "4d4cfbac30d8f064e291934e8e32ca4a",
+    "Pexels": "7daaceeaa19398c4defde3c1d1eebee8",
     "Pipewire Audio": "579c0230ef9b687b967a9619063c1e00",
     "Plugin Vault": "f087cc7a66bec4e08c1e3f63b1d52a97",
     "Podcast Light Edit Chain": "545d589f3998083e170da9504860974c",
@@ -375,43 +376,6 @@
     "Writing Editing Plugin": "a9cfbaaecb10f5014e1ea1add4a6cc04"
   },
   "history": [
-    {
-      "date": "2026-10-25T15:48:45",
-      "changes": [
-        {
-          "type": "added",
-          "repos": [
-            "Claude Pad",
-            "Claude Spend Approval Limit"
-          ]
-        },
-        {
-          "type": "removed",
-          "repos": [
-            "Claude Macropad V2"
-          ]
-        },
-        {
-          "type": "modified",
-          "repos": [
-            "Agent Exchange",
-            "Dead Drop",
-            "Habits",
-            "Kaizen Please",
-            "Network Tmp",
-            "New Task Split",
-            "Pseudospam Filter",
-            "Session Restore",
-            "Skill Or Not",
-            "Start Here",
-            "Ubuntu Admin",
-            "Ubuntu Security",
-            "Vendor Liaison"
-          ]
-        }
-      ],
-      "total_repos": 331
-    },
     {
       "date": "2026-10-25T17:19:29",
       "changes": [
@@ -1532,6 +1496,18 @@
         }
       ],
       "total_repos": 370
+    },
+    {
+      "date": "2026-12-27T14:57:36",
+      "changes": [
+        {
+          "type": "added",
+          "repos": [
+            "Pexels"
+          ]
+        }
+      ],
+      "total_repos": 371
     }
   ]
 }
