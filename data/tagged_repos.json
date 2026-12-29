@@ -4823,6 +4823,20 @@
     "created_date": "2026-11-29"
   },
   {
+    "name": "Small Hardware Procurement",
+    "url": "https://github.com/danielrosehill/Small-Hardware-Procurement",
+    "description": "Find gaps in screws, nuts and anchors; print a buy list. Turns needs into exact fasteners, plans covering orders by thread, head and length, estimates drawer levels from photos, and writes stock levels back to your inventory.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-29",
+    "slug": "small-hardware-procurement",
+    "created_date": "2026-12-29"
+  },
+  {
     "name": "Smart Home",
     "url": "https://github.com/danielrosehill/Claude-Smart-Home-Plugin",
     "description": "Smart home primitives: Home Assistant health and maintenance, Plex+NAS media server, MQTT broker monitoring and publishing, Zigbee network onboarding, plus a skill that scaffolds a smart-home workspace. Multi-room audio lives in home-audio.",
@@ -5375,7 +5389,7 @@
   {
     "name": "Useful User Manuals",
     "url": "https://github.com/danielrosehill/Useful-User-Manuals",
-    "description": "Product manuals cut to what you need: your language, no warranty boilerplate, a one-task how-to, a dead-simple step-by-step version with redrawn English diagrams, or a narrated audio manual with one track per task. Fetches the official PDF and cites it in every output.",
+    "description": "Product manuals cut to what you need: your language, no warranty boilerplate, a quick start, a summary, a one-task how-to, several documents combined into one PDF, a manual written from the product page when none exists, a dead-simple step-by-step version with redrawn English diagrams, or a narrated audio manual with one track per task. Fetches the official PDF and cites it in every output.",
     "tags": [
       "Plugin"
     ],

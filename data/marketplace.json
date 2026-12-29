@@ -3680,9 +3680,9 @@
         "source": "github",
         "repo": "danielrosehill/Useful-User-Manuals"
       },
-      "description": "Product manuals cut to what you need: your language, no warranty boilerplate, a one-task how-to, a dead-simple step-by-step version with redrawn English diagrams, or a narrated audio manual with one track per task. Fetches the official PDF and cites it in every output.",
+      "description": "Product manuals cut to what you need: your language, no warranty boilerplate, a quick start, a summary, a one-task how-to, several documents combined into one PDF, a manual written from the product page when none exists, a dead-simple step-by-step version with redrawn English diagrams, or a narrated audio manual with one track per task. Fetches the official PDF and cites it in every output.",
       "category": "Documentation & Writing",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5262,7 +5262,7 @@
         "repo": "danielrosehill/Pexels-Plugin"
       },
       "description": "Upload photos to Pexels and organise collections: batch upload from local files or Google Photos, create, edit, sort and describe collections.",
-      "version": "1.0.0",
+      "version": "1.3.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5287,7 +5287,7 @@
       },
       "description": "Read SMS, put pickup codes in your calendar, bin old texts and opt out of marketing SMS, through Google Messages for web.",
       "category": "Personal Productivity",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5300,6 +5300,30 @@
         "parcels",
         "calendar",
         "unsubscribe"
+      ]
+    },
+    {
+      "name": "small-hardware-procurement",
+      "displayName": "Small Hardware Procurement",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Small-Hardware-Procurement"
+      },
+      "description": "Find gaps in screws, nuts and anchors; print a buy list. Turns needs into exact fasteners, plans covering orders by thread, head and length, estimates drawer levels from photos, and writes stock levels back to your inventory.",
+      "category": "Hardware & Maker",
+      "version": "0.1.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "fasteners",
+        "hardware",
+        "procurement",
+        "inventory",
+        "diy"
       ]
     }
   ]

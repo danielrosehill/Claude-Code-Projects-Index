@@ -688,6 +688,15 @@ Two-way file exchange between you and Claude: from-human/ and from-agent/ folder
 
 ---
 
+## Fasteners
+
+### Small Hardware Procurement
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Small-Hardware-Procurement) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Find gaps in screws, nuts and anchors; print a buy list. Turns needs into exact fasteners, plans covering orders by thread, head and length, estimates drawer levels from photos, and writes stock levels back to your inventory.
+
+---
+
 ## Fine Tuning
 
 ### AI Model Development
@@ -1755,7 +1764,7 @@ Host security for Ubuntu desktops and servers: ufw firewall (setup, status, scop
 ### Useful User Manuals
 [![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Useful-User-Manuals) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
 
-Product manuals cut to what you need: your language, no warranty boilerplate, a one-task how-to, a dead-simple step-by-step version with redrawn English diagrams, or a narrated audio manual with one track per task. Fetches the official PDF and cites it in every output.
+Product manuals cut to what you need: your language, no warranty boilerplate, a quick start, a summary, a one-task how-to, several documents combined into one PDF, a manual written from the product page when none exists, a dead-simple step-by-step version with redrawn English diagrams, or a narrated audio manual with one track per task. Fetches the official PDF and cites it in every output.
 
 ---
 

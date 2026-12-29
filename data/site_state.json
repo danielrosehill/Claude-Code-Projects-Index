@@ -1,6 +1,6 @@
 {
-  "last_built": "2026-12-27T15:06:06",
-  "total_repos": 372,
+  "last_built": "2026-12-29T14:21:33",
+  "total_repos": 373,
   "total_tags": 22,
   "repo_manifest": {
     "Adb Ops": "eac6b257680fdf22edc3aab5756d5735",
@@ -327,6 +327,7 @@
     "Skill Genie": "9a720cec3f6e60f3b57abe8c52f42895",
     "Skill Packaging": "a6cb08eedccdb6b031f55a8bc81a5a78",
     "Skills Pusher": "0eeaa8252f7bdbb184fbb30bff141fac",
+    "Small Hardware Procurement": "4c876d15afc4b5de0b64f9997a1c8843",
     "Smart Home": "ac6d05c814dd067e0b134e4c1d3890e5",
     "Smithery Claude Code MCP Jumpstarter": "01f067df002274e3998e42b9d019b8f5",
     "Snap It": "8870924ec11cff9758a741ae306599c0",
@@ -364,7 +365,7 @@
     "Typst Document Generator": "27140972f6bef7e57ccf498058f77e07",
     "Ubuntu Admin": "f9a393fac4497641a4e57d35eeee9d86",
     "Ubuntu Security": "f3508b23ecd832aacb71b29dc8067398",
-    "Useful User Manuals": "92a560b04e4299fe0e718bd09c644c40",
+    "Useful User Manuals": "cc5a2afc109529cf62ebd1eda85a436b",
     "User Manual": "034955400a0aca14580b1248ca4f1d2b",
     "User Scripts": "fc51a93d49f81dbb87276365764dea1f",
     "Vendor Liaison": "5b841e07c8342265c41fff681bef7337",
@@ -377,18 +378,6 @@
     "Writing Editing Plugin": "a9cfbaaecb10f5014e1ea1add4a6cc04"
   },
   "history": [
-    {
-      "date": "2026-10-25T19:11:26",
-      "changes": [
-        {
-          "type": "added",
-          "repos": [
-            "Voicenotes"
-          ]
-        }
-      ],
-      "total_repos": 333
-    },
     {
       "date": "2026-10-25T19:27:50",
       "changes": [
@@ -1509,6 +1498,24 @@
         }
       ],
       "total_repos": 372
+    },
+    {
+      "date": "2026-12-29T14:21:33",
+      "changes": [
+        {
+          "type": "added",
+          "repos": [
+            "Small Hardware Procurement"
+          ]
+        },
+        {
+          "type": "modified",
+          "repos": [
+            "Useful User Manuals"
+          ]
+        }
+      ],
+      "total_repos": 373
     }
   ]
 }
