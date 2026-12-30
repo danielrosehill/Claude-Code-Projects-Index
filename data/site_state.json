@@ -1,6 +1,6 @@
 {
-  "last_built": "2026-12-29T14:21:33",
-  "total_repos": 373,
+  "last_built": "2026-12-30T18:06:30",
+  "total_repos": 374,
   "total_tags": 22,
   "repo_manifest": {
     "Adb Ops": "eac6b257680fdf22edc3aab5756d5735",
@@ -189,6 +189,7 @@
     "Github Index Maintainer": "fc20f8222734e4a78fb6efdbeaed1ec3",
     "Github Ops": "c02ee467ece1151ad1b6995edc6254ab",
     "Github Repo Org Question": "1d5822a132a2d1d3411b0106e4400438",
+    "Google Maps Lists": "c8ed844d2858b20e694b2f068a388808",
     "Google Messages": "cccd4b123a677059f23ac1998a7a4da1",
     "Google Photos": "5af0bcb2fbd47d451ad4357c297c1cbc",
     "Gpg Ops": "6de7fedde850480ce5555fc272982baa",
@@ -378,18 +379,6 @@
     "Writing Editing Plugin": "a9cfbaaecb10f5014e1ea1add4a6cc04"
   },
   "history": [
-    {
-      "date": "2026-10-25T19:27:50",
-      "changes": [
-        {
-          "type": "modified",
-          "repos": [
-            "Voicenotes"
-          ]
-        }
-      ],
-      "total_repos": 333
-    },
     {
       "date": "2026-10-25T19:33:08",
       "changes": [
@@ -1516,6 +1505,18 @@
         }
       ],
       "total_repos": 373
+    },
+    {
+      "date": "2026-12-30T18:06:30",
+      "changes": [
+        {
+          "type": "added",
+          "repos": [
+            "Google Maps Lists"
+          ]
+        }
+      ],
+      "total_repos": 374
     }
   ]
 }

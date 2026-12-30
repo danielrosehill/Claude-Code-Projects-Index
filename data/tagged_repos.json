@@ -2767,6 +2767,20 @@
     "created_date": "2026-04-09"
   },
   {
+    "name": "Google Maps Lists",
+    "url": "https://github.com/danielrosehill/Google-Maps-Lists-Plugin",
+    "description": "Manage your Google Maps saved lists: see them all, back them up, add places in bulk, merge, rename and clean up. Works through your own signed-in Chrome, because Google has no public API for saved lists.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-30",
+    "slug": "google-maps-lists",
+    "created_date": "2026-12-30"
+  },
+  {
     "name": "Google Messages",
     "url": "https://github.com/danielrosehill/Google-Messages-Plugin",
     "description": "Read SMS, put pickup codes in your calendar, bin old texts and opt out of marketing SMS, through Google Messages for web.",

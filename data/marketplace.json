@@ -5325,6 +5325,30 @@
         "inventory",
         "diy"
       ]
+    },
+    {
+      "name": "google-maps-lists",
+      "displayName": "Google Maps Lists",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Google-Maps-Lists-Plugin"
+      },
+      "description": "Manage your Google Maps saved lists: see them all, back them up, add places in bulk, merge, rename and clean up. Works through your own signed-in Chrome, because Google has no public API for saved lists.",
+      "category": "Personal Productivity",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "google-maps",
+        "saved-places",
+        "lists",
+        "places",
+        "browser-automation"
+      ]
     }
   ]
 }

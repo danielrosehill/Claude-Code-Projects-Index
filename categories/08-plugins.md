@@ -797,6 +797,15 @@ Google AI Studio Build apps: write the spec prompt, create and iterate the app i
 
 ---
 
+## Google Maps
+
+### Google Maps Lists
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Google-Maps-Lists-Plugin) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Manage your Google Maps saved lists: see them all, back them up, add places in bulk, merge, rename and clean up. Works through your own signed-in Chrome, because Google has no public API for saved lists.
+
+---
+
 ## Google Photos
 
 ### Google Photos
