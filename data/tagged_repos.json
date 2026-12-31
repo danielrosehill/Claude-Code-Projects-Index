@@ -2087,6 +2087,20 @@
     "created_date": "2026-04-30"
   },
   {
+    "name": "Custom Signage",
+    "url": "https://github.com/danielrosehill/Custom-Signage",
+    "description": "Design, proof and order custom signs and stickers. English, Hebrew and bilingual layouts, open-source sign fonts, safety colours and fluorescent stock, numbered proofs with an approval lock, vendor search and artwork hand-off for AliExpress or any sign maker.",
+    "tags": [
+      "Plugin"
+    ],
+    "category": "Plugins",
+    "category_slug": "plugins",
+    "category_group": "Technical",
+    "added_date": "2026-12-31",
+    "slug": "custom-signage",
+    "created_date": "2026-12-31"
+  },
+  {
     "name": "Data Transformations",
     "url": "https://github.com/danielrosehill/Data-Transformations",
     "description": "30 data-transformation prompts (CSV/JSON/SQL conversion, analysis, extraction, schema design, visualisation) applied to any data or file.",

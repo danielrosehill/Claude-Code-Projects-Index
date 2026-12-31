@@ -2476,6 +2476,15 @@ Seed a machine with Daniel Rosehill's public channels: Claude Code marketplaces,
 
 ---
 
+## Signage
+
+### Custom Signage
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Custom-Signage) ![Plugin](https://img.shields.io/badge/Plugin-purple?style=flat-square)
+
+Design, proof and order custom signs and stickers. English, Hebrew and bilingual layouts, open-source sign fonts, safety colours and fluorescent stock, numbered proofs with an approval lock, vendor search and artwork hand-off for AliExpress or any sign maker.
+
+---
+
 ## Skills
 
 ### Skill Genie

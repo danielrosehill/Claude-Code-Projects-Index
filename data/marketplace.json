@@ -5349,6 +5349,32 @@
         "places",
         "browser-automation"
       ]
+    },
+    {
+      "name": "custom-signage",
+      "displayName": "Custom Signage",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Custom-Signage"
+      },
+      "description": "Design, proof and order custom signs and stickers. English, Hebrew and bilingual layouts, open-source sign fonts, safety colours and fluorescent stock, numbered proofs with an approval lock, vendor search and artwork hand-off for AliExpress or any sign maker.",
+      "category": "Media Editing",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "signage",
+        "stickers",
+        "metal-signs",
+        "proofing",
+        "hebrew",
+        "rtl",
+        "aliexpress"
+      ]
     }
   ]
 }

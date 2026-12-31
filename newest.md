@@ -6,6 +6,7 @@ Every repository in the index, ordered by GitHub creation date (newest first). F
 
 | Created | Repository | Category | Description |
 | --- | --- | --- | --- |
+| 2026-12-31 | [Custom Signage](https://github.com/danielrosehill/Custom-Signage) | Plugins | Design, proof and order custom signs and stickers. English, Hebrew and bilingual layouts, open-source sign fonts, safety colours and fluorescent stock, numbered proofs with an approval lock, vendor search and artwork hand-off for AliExpress or any sign maker. |
 | 2026-12-30 | [Google Maps Lists](https://github.com/danielrosehill/Google-Maps-Lists-Plugin) | Plugins | Manage your Google Maps saved lists: see them all, back them up, add places in bulk, merge, rename and clean up. Works through your own signed-in Chrome, because Google has no public API for saved lists. |
 | 2026-12-29 | [Small Hardware Procurement](https://github.com/danielrosehill/Small-Hardware-Procurement) | Plugins | Find gaps in screws, nuts and anchors; print a buy list. Turns needs into exact fasteners, plans covering orders by thread, head and length, estimates drawer levels from photos, and writes stock levels back to your inventory. |
 | 2026-12-27 | [Pexels](https://github.com/danielrosehill/Pexels-Plugin) | Plugins | Upload photos to Pexels and organise collections: batch upload from local files or Google Photos, create, edit, sort and describe collections. |
